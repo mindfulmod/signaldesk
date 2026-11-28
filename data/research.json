@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "d0b5cb58-1742-47a1-9fc3-0446d2c8ffab",
-  "generatedAt": "2026-11-28T14:29:27.745Z",
-  "sourceCheckedAt": "2026-11-28T14:29:27.745Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46154884943",
+  "collectionId": "1ecc1587-8787-4756-b3b0-2b1202ed4db9",
+  "generatedAt": "2026-11-28T22:56:11.119Z",
+  "sourceCheckedAt": "2026-11-28T22:56:11.119Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46199075543",
   "documents": [
     {
       "id": "01a75bf54a7c380edfa4eda4",
@@ -156393,8 +156393,8 @@
         "form": "6-K",
         "accession": "0001193125-26-479077"
       },
-      "factsAttemptAt": "2026-11-27T15:33:18.535Z",
-      "factsCheckedAt": "2026-11-27T15:33:18.535Z",
+      "factsAttemptAt": "2026-11-28T22:56:11.119Z",
+      "factsCheckedAt": "2026-11-28T22:56:11.119Z",
       "factsAccession": "0001193125-26-479077",
       "factsError": null,
       "quoteAttemptAt": "2026-11-28T14:29:27.745Z",
@@ -172033,7 +172033,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-11-28T14:29:27.745Z",
+    "generatedAt": "2026-11-28T22:56:11.119Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -173508,7 +173508,7 @@
           "039aeb0b603e2c0cb6558189",
           "b0c2c43300bad5e72789deab"
         ],
-        "documentCount": 1955,
+        "documentCount": 1953,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -174053,7 +174053,7 @@
       "b0a950722ef7c216064fe274",
       "bb82b0855d90ae6e0417ddb4"
     ],
-    "unmatchedDocuments": 956,
+    "unmatchedDocuments": 949,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -176981,8 +176981,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1955,
-    "comparableDays": 26,
+    "datedDocuments": 1953,
+    "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {

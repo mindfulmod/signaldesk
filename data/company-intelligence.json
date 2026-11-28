@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:29:27.745Z",
+  "generatedAt": "2026-11-28T22:56:11.119Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -5259,8 +5259,8 @@
         "form": "6-K",
         "accession": "0001193125-26-479077"
       },
-      "factsAttemptAt": "2026-11-27T15:33:18.535Z",
-      "factsCheckedAt": "2026-11-27T15:33:18.535Z",
+      "factsAttemptAt": "2026-11-28T22:56:11.119Z",
+      "factsCheckedAt": "2026-11-28T22:56:11.119Z",
       "factsAccession": "0001193125-26-479077",
       "factsError": null,
       "quoteAttemptAt": "2026-11-28T14:29:27.745Z",
