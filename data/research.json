@@ -1,10 +1,44 @@
 {
   "schemaVersion": 1,
-  "collectionId": "03e40df2-9eb1-422d-835c-51949f2c017d",
-  "generatedAt": "2026-11-29T14:31:21.230Z",
-  "sourceCheckedAt": "2026-11-29T14:31:21.230Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46273243229",
+  "collectionId": "7ddaf440-0bb6-4cfe-a38b-a8c27f3d4528",
+  "generatedAt": "2026-11-29T23:19:13.269Z",
+  "sourceCheckedAt": "2026-11-29T23:19:13.269Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46322627015",
   "documents": [
+    {
+      "id": "13c6fbc406e690122e319bba",
+      "sourceId": "nature-research",
+      "url": "https://www.nature.com/articles/d41586-026-03333-3",
+      "title": "Just eight universities dominate economics Nobel and other top prizes in the field",
+      "excerpt": null,
+      "owner": "Nature",
+      "tier": "research",
+      "storyId": "e66381ae5c356412afdf3f3e",
+      "originalPublishedAt": "2026-11-25",
+      "linkedUrl": null,
+      "dateKind": "publication",
+      "engagement": null,
+      "firstSeenAt": "2026-11-26T01:08:25.215Z",
+      "announcementAt": "2026-11-25",
+      "researchPublishedAt": null,
+      "researchUrl": null,
+      "metadataOnly": true,
+      "themes": [],
+      "associatedThemes": [],
+      "filingItems": [],
+      "reportDate": null,
+      "acceptedAt": null,
+      "exhibitsIndexUrl": null,
+      "publishedAt": "2026-11-25",
+      "detectedAt": "2026-11-29T23:19:13.269Z",
+      "changeType": "revision",
+      "previousId": "b2f1fbca847b36f679947bda",
+      "previousExcerpt": null,
+      "previousTitle": "Just eight universities dominate Nobel and other top economics prizes",
+      "discovery": true,
+      "headlineSignal": "Announcement / reporting",
+      "verification": "unreviewed"
+    },
     {
       "id": "0a0c223ac0f15158033b2815",
       "sourceId": "hn-discovery",
@@ -151161,9 +151195,10 @@
       "sourceId": "nature-research",
       "originalPublishedAt": "2026-11-25",
       "firstSeenAt": "2026-11-26T01:08:25.215Z",
-      "latestId": "b2f1fbca847b36f679947bda",
+      "latestId": "13c6fbc406e690122e319bba",
       "versions": {
-        "b2f1fbca847b36f679947bda": "2026-11-26T01:08:25.215Z"
+        "b2f1fbca847b36f679947bda": "2026-11-26T01:08:25.215Z",
+        "13c6fbc406e690122e319bba": "2026-11-29T23:19:13.269Z"
       }
     },
     "4fe489c127dba2f10641b0c4": {
@@ -154906,7 +154941,7 @@
       "factsCheckedAt": "2026-11-29T03:55:10.944Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 3,
         "currency": "USD",
@@ -154916,7 +154951,7 @@
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -157173,7 +157208,7 @@
       "factsCheckedAt": "2026-11-29T03:55:10.944Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 1.43,
         "currency": "USD",
@@ -157183,7 +157218,7 @@
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -158935,11 +158970,11 @@
         "form": "6-K",
         "accession": "0001193125-26-479077"
       },
-      "factsAttemptAt": "2026-11-28T22:56:11.119Z",
-      "factsCheckedAt": "2026-11-28T22:56:11.119Z",
+      "factsAttemptAt": "2026-11-29T23:19:13.269Z",
+      "factsCheckedAt": "2026-11-29T23:19:13.269Z",
       "factsAccession": "0001193125-26-479077",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 215.01,
         "currency": "USD",
@@ -158949,7 +158984,7 @@
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -161360,7 +161395,7 @@
       "factsCheckedAt": "2026-11-29T03:55:10.944Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 170.19,
         "currency": "USD",
@@ -161370,7 +161405,7 @@
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -163823,7 +163858,7 @@
       "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 26.85,
         "currency": "USD",
@@ -163833,7 +163868,7 @@
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -165834,7 +165869,7 @@
       "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 628.96,
         "currency": "USD",
@@ -165844,7 +165879,7 @@
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -168238,7 +168273,7 @@
       "factsCheckedAt": "2026-11-29T03:55:10.944Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 492.85,
         "currency": "USD",
@@ -168248,7 +168283,7 @@
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -170849,7 +170884,7 @@
       "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
-      "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
+      "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
       "quote": {
         "price": 274.96,
         "currency": "USD",
@@ -170859,7 +170894,7 @@
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-11-29T03:55:10.944Z",
+      "quoteCheckedAt": "2026-11-29T23:19:13.269Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -174575,7 +174610,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-11-29T14:31:21.230Z",
+    "generatedAt": "2026-11-29T23:19:13.269Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -176073,6 +176108,64 @@
             "checkedAt": "2026-11-28T14:29:27.745Z"
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "topics": [
+          "e748f8750672ca8b04b242be",
+          "ee662f0a4316976d226a3faf",
+          "038eb8b917707f28b8e99178",
+          "31a85e22a24a7a4fba06c2c6",
+          "a2345ee38432c1bdbae545c4",
+          "b2a020128954e58413112e4c",
+          "dea167a347a7e010f327afe1",
+          "5f834ef2aaa53aa47b23e77c",
+          "a0d86d718320e6921d60d00b",
+          "d6633cb315f3e129180e0399",
+          "98f7b48e8e171dc1fac243e9",
+          "ccb3220d78200104bcf5459c",
+          "b0cc8add943575eadd520692",
+          "2674e5a82b80bb81eb9ab79a",
+          "a9b2d461ea198ca0b702b90e",
+          "1f8f82dc0e1f7233d143ef11",
+          "25ce80b2ac32f4764ad2dbc7",
+          "5c3c30cec1b20238c051a0cf",
+          "2ae5d50d3ac0bfa00f3dab75",
+          "6b19a8d479482b8b87bcf639",
+          "f469c7b3455eed49f1057662",
+          "4b22e201927ffadf4876dbe9",
+          "50bfcf92dd6e0b69ef71b715",
+          "0d267393a33d167029a121bc",
+          "4e23c7e335b2bee22bb8f2c8",
+          "b27ce828c6c0a2af9226db61",
+          "2e0ef21db4be8e01a9d070eb",
+          "10b02e6101c2cfdcff39f50b",
+          "0375d8ac67459bdef31eccd7",
+          "d0b32e62b86c910585834f80"
+        ],
+        "documentCount": 1999,
+        "sourceChecks": [
+          {
+            "id": "nsf-research",
+            "checkedAt": "2026-11-29T14:31:21.230Z"
+          },
+          {
+            "id": "mit-research",
+            "checkedAt": "2026-11-29T14:31:21.230Z"
+          },
+          {
+            "id": "nature-research",
+            "checkedAt": "2026-11-29T23:19:13.269Z"
+          },
+          {
+            "id": "nist-research",
+            "checkedAt": "2026-11-29T14:31:21.230Z"
+          },
+          {
+            "id": "hn-discovery",
+            "checkedAt": "2026-11-29T14:31:21.230Z"
+          }
+        ]
       }
     ],
     "legacyHistory": [
@@ -176434,11 +176527,11 @@
         "id": "nature-research",
         "owner": "Nature",
         "lane": "research",
-        "fresh": false,
+        "fresh": true,
         "quiet": false,
         "sampleUsable": true,
-        "collectedToday": false,
-        "lastSuccessAt": "2026-11-28T14:29:27.745Z",
+        "collectedToday": true,
+        "lastSuccessAt": "2026-11-29T23:19:13.269Z",
         "newestPublicationAt": "2026-11-27",
         "matchedItems": 75,
         "datedItems": 75
@@ -176470,8 +176563,8 @@
         "datedItems": 56
       }
     ],
-    "healthy": false,
-    "collectedToday": false,
+    "healthy": true,
+    "collectedToday": true,
     "discoveryTruncated": false,
     "openScan": [
       "bea81ea4c9ca5dbf84b01a46",
@@ -176521,81 +176614,81 @@
       "db6d4d587186f98792b2da2d",
       "6c461b10a4c00f09ba209716",
       "9026cbe8697ff6f8c0066076",
-      "3e29da5e85b9e8d502bca838",
+      "13c6fbc406e690122e319bba",
       "ff69d82aaf24ecc367997026",
       "cd6bc4cc341a6b0a761f1284",
-      "11b12cad67e0b78b1381715b",
+      "3e29da5e85b9e8d502bca838",
       "f404191ded64728f355b3d92",
       "f030ba82a1d59238bd6449a1",
-      "196d548c112b4ecf4ab7919a",
+      "11b12cad67e0b78b1381715b",
       "b75b05ea38476337a1dca0f1",
       "c3dc3977289c163c5ff6aed4",
-      "1ce249d20c6e3dcb767044f7",
+      "196d548c112b4ecf4ab7919a",
       "4e23fb35e1baa3a2c89eb261",
       "a2ab83b5e6fb56ca51626915",
-      "1fa7451f84831fb27c145fc9",
+      "1ce249d20c6e3dcb767044f7",
       "1c2b854e6747cb1735cc206e",
       "44cac19ae206c1c7a8d30bab",
-      "25f0c180c72f16d823c21d08",
+      "1fa7451f84831fb27c145fc9",
       "5962a52db254d64787fcb8d6",
-      "260ef82a95c7f78e4091703a",
+      "25f0c180c72f16d823c21d08",
       "3f61d62bdb50b8665ad66a3e",
-      "2a28ee2629d319ec01647435",
+      "260ef82a95c7f78e4091703a",
       "bb9222921ed2de5f69530165",
-      "2be52deeaeb05be20798f959",
+      "2a28ee2629d319ec01647435",
       "f819261e04fed380ceeaee1d",
-      "2fc9f1b3bce343d6ec64010a",
+      "2be52deeaeb05be20798f959",
       "d48daad89a8e7cfbf0287cd7",
-      "345d8f67b676ab20323a29ae",
+      "2fc9f1b3bce343d6ec64010a",
       "7fc4c9dffb55a72be3d9e151",
-      "34b22df2207650ee089d787e",
+      "345d8f67b676ab20323a29ae",
       "bda1fa0078e3180ad737c8ad",
-      "3992435be18eea2653f169a1",
+      "34b22df2207650ee089d787e",
       "9c771b7a554c28ca1b884ba8",
-      "3a2043509d80f92df6d91bea",
+      "3992435be18eea2653f169a1",
       "d4dc15f41276883a10a36bfb",
-      "3e627d5c257120f7ebe85d13",
+      "3a2043509d80f92df6d91bea",
       "dbb2022c318b0a406a97738a",
-      "4435153b381f864452aa95fb",
+      "3e627d5c257120f7ebe85d13",
       "9572a3941fe18dda98cce9c4",
-      "46bf5c1563564aa1b985e46d",
+      "4435153b381f864452aa95fb",
       "59bab3fe145f27d3bc3ee17a",
-      "46cee0fb99f181868d939f27",
+      "46bf5c1563564aa1b985e46d",
       "4e4389213ba172dedaa2894b",
-      "54b6d766de45ed33ba824165",
+      "46cee0fb99f181868d939f27",
       "659c32a3545fc337a0bd11c3",
-      "56a62f433f81bb32723e426e",
+      "54b6d766de45ed33ba824165",
       "bc384e4620b96cfb0c876dd0",
-      "5d189f6b990c7195945e80f2",
+      "56a62f433f81bb32723e426e",
       "65de43a3e3fe476498386a9d",
-      "5e9921cd2cf9100a9b571e11",
+      "5d189f6b990c7195945e80f2",
       "caed5fc0189e060caa2bb17f",
-      "625abb946e269e8f166b1ec8",
+      "5e9921cd2cf9100a9b571e11",
       "2f4bfc2605bd692cbbfe9103",
-      "7f9b2838228b996c1d88e2b4",
+      "625abb946e269e8f166b1ec8",
       "c5bc034b5575ddb9b941ff46",
-      "80c2d813a852cb3c7c9a5bb8",
+      "7f9b2838228b996c1d88e2b4",
       "9c821c1ca827b27aac696b45",
-      "83302a342e6e875b9b96b4d8",
+      "80c2d813a852cb3c7c9a5bb8",
       "adbcfecfa01fbe80adeebf54",
-      "8c0193e3269bad0640530a97",
+      "83302a342e6e875b9b96b4d8",
       "9a85cab43ed9c15d1fc7464f",
-      "9022aafae12dd162a1d806bd",
+      "8c0193e3269bad0640530a97",
       "b7a511f449c4d87cd90efa50",
-      "91130c5728bbd57f9c974b77",
+      "9022aafae12dd162a1d806bd",
       "3cec64a6ea7e8871c3f36d09",
-      "96721a52e75af2a3f6272bd8",
+      "91130c5728bbd57f9c974b77",
       "c05cb1dca0b470c7ff020d1a",
-      "96b80f984057a604a9791657",
+      "96721a52e75af2a3f6272bd8",
       "0d18c36e66ee63d85413d33e",
-      "9c9ba7e58dfda964b8255201",
+      "96b80f984057a604a9791657",
       "9f158ca182fbb4c7d652606a",
-      "a706bc66d18952d0b4d01251",
+      "9c9ba7e58dfda964b8255201",
       "dc0be8ada5efde6df959956d",
-      "b0a950722ef7c216064fe274",
+      "a706bc66d18952d0b4d01251",
       "ce1b2025174a7ee09c51a86d"
     ],
-    "unmatchedDocuments": 968,
+    "unmatchedDocuments": 953,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -179575,13 +179668,13 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 2003,
+    "datedDocuments": 1999,
     "comparableDays": 27,
-    "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Coverage is incomplete, quiet, undated or overdue; comparable history is paused. Older history without compatible per-source check receipts is retained for audit, not comparisons."
+    "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
     "totalSources": 24,
-    "readableSources": 19,
+    "readableSources": 20,
     "companies": 8
   }
 }
