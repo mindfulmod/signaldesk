@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:55:10.944Z",
+  "generatedAt": "2026-11-29T14:31:21.230Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -10143,8 +10143,8 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-11-28T14:29:27.745Z",
-      "factsCheckedAt": "2026-11-28T14:29:27.745Z",
+      "factsAttemptAt": "2026-11-29T14:31:21.230Z",
+      "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
@@ -12154,8 +12154,8 @@
         "form": "8-K",
         "accession": "0001628280-26-075541"
       },
-      "factsAttemptAt": "2026-11-28T14:29:27.745Z",
-      "factsCheckedAt": "2026-11-28T14:29:27.745Z",
+      "factsAttemptAt": "2026-11-29T14:31:21.230Z",
+      "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
@@ -17169,8 +17169,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-11-28T14:29:27.745Z",
-      "factsCheckedAt": "2026-11-28T14:29:27.745Z",
+      "factsAttemptAt": "2026-11-29T14:31:21.230Z",
+      "factsCheckedAt": "2026-11-29T14:31:21.230Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T03:55:10.944Z",
