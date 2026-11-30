@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "7ddaf440-0bb6-4cfe-a38b-a8c27f3d4528",
-  "generatedAt": "2026-11-29T23:19:13.269Z",
+  "collectionId": "bcd77544-2f21-4fa5-b8f5-fa9b409b805c",
+  "generatedAt": "2026-11-30T04:29:52.677Z",
   "sourceCheckedAt": "2026-11-29T23:19:13.269Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46322627015",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/46353582520",
   "documents": [
     {
       "id": "13c6fbc406e690122e319bba",
@@ -154937,8 +154937,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-11-29T03:55:10.944Z",
-      "factsCheckedAt": "2026-11-29T03:55:10.944Z",
+      "factsAttemptAt": "2026-11-30T04:29:52.677Z",
+      "factsCheckedAt": "2026-11-30T04:29:52.677Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
@@ -157204,8 +157204,8 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-11-29T03:55:10.944Z",
-      "factsCheckedAt": "2026-11-29T03:55:10.944Z",
+      "factsAttemptAt": "2026-11-30T04:29:52.677Z",
+      "factsCheckedAt": "2026-11-30T04:29:52.677Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
@@ -161391,8 +161391,8 @@
         "form": "10-Q",
         "accession": "0001283699-26-000129"
       },
-      "factsAttemptAt": "2026-11-29T03:55:10.944Z",
-      "factsCheckedAt": "2026-11-29T03:55:10.944Z",
+      "factsAttemptAt": "2026-11-30T04:29:52.677Z",
+      "factsCheckedAt": "2026-11-30T04:29:52.677Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
@@ -168269,8 +168269,8 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-11-29T03:55:10.944Z",
-      "factsCheckedAt": "2026-11-29T03:55:10.944Z",
+      "factsAttemptAt": "2026-11-30T04:29:52.677Z",
+      "factsCheckedAt": "2026-11-30T04:29:52.677Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
       "quoteAttemptAt": "2026-11-29T23:19:13.269Z",
@@ -174610,7 +174610,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-11-29T23:19:13.269Z",
+    "generatedAt": "2026-11-30T04:29:52.677Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -176115,8 +176115,8 @@
           "e748f8750672ca8b04b242be",
           "ee662f0a4316976d226a3faf",
           "038eb8b917707f28b8e99178",
-          "31a85e22a24a7a4fba06c2c6",
           "a2345ee38432c1bdbae545c4",
+          "31a85e22a24a7a4fba06c2c6",
           "b2a020128954e58413112e4c",
           "dea167a347a7e010f327afe1",
           "5f834ef2aaa53aa47b23e77c",
@@ -176143,7 +176143,7 @@
           "0375d8ac67459bdef31eccd7",
           "d0b32e62b86c910585834f80"
         ],
-        "documentCount": 1999,
+        "documentCount": 1982,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -176688,7 +176688,7 @@
       "a706bc66d18952d0b4d01251",
       "ce1b2025174a7ee09c51a86d"
     ],
-    "unmatchedDocuments": 953,
+    "unmatchedDocuments": 932,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -176720,7 +176720,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "ee662f0a4316976d226a3faf",
@@ -176748,7 +176748,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-02",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "038eb8b917707f28b8e99178",
@@ -176775,34 +176775,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "id": "31a85e22a24a7a4fba06c2c6",
-        "phrase": "coding agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 3,
-        "priorDocuments": 7,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "f3acecf0d4121c513cfa574d",
-          "5e5dcfb8d6c5f420efdc4bb6",
-          "5540c7b01605b78f664203a2"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 9,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-10-13",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a2345ee38432c1bdbae545c4",
@@ -176828,7 +176801,33 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-16",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "id": "31a85e22a24a7a4fba06c2c6",
+        "phrase": "coding agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 2,
+        "priorDocuments": 8,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "f3acecf0d4121c513cfa574d",
+          "5e5dcfb8d6c5f420efdc4bb6"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 4,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-10-13",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b2a020128954e58413112e4c",
@@ -176854,7 +176853,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-25",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "dea167a347a7e010f327afe1",
@@ -176879,7 +176878,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-21",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "5f834ef2aaa53aa47b23e77c",
@@ -176904,7 +176903,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-27",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a0d86d718320e6921d60d00b",
@@ -176929,7 +176928,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "d6633cb315f3e129180e0399",
@@ -176954,7 +176953,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "98f7b48e8e171dc1fac243e9",
@@ -176979,7 +176978,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "ccb3220d78200104bcf5459c",
@@ -177004,7 +177003,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-18",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b0cc8add943575eadd520692",
@@ -177029,7 +177028,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "2674e5a82b80bb81eb9ab79a",
@@ -177054,7 +177053,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-20",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a9b2d461ea198ca0b702b90e",
@@ -177079,7 +177078,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "1f8f82dc0e1f7233d143ef11",
@@ -177104,7 +177103,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-25",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "25ce80b2ac32f4764ad2dbc7",
@@ -177129,7 +177128,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "5c3c30cec1b20238c051a0cf",
@@ -177154,7 +177153,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-28",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "2ae5d50d3ac0bfa00f3dab75",
@@ -177179,7 +177178,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "6b19a8d479482b8b87bcf639",
@@ -177204,7 +177203,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-27",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "f469c7b3455eed49f1057662",
@@ -177229,7 +177228,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "4b22e201927ffadf4876dbe9",
@@ -177254,7 +177253,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-16",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "50bfcf92dd6e0b69ef71b715",
@@ -177279,7 +177278,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "0d267393a33d167029a121bc",
@@ -177304,7 +177303,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-21",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "4e23c7e335b2bee22bb8f2c8",
@@ -177329,7 +177328,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b27ce828c6c0a2af9226db61",
@@ -177354,7 +177353,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "2e0ef21db4be8e01a9d070eb",
@@ -177379,7 +177378,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "10b02e6101c2cfdcff39f50b",
@@ -177404,7 +177403,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "0375d8ac67459bdef31eccd7",
@@ -177429,7 +177428,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "d0b32e62b86c910585834f80",
@@ -177454,7 +177453,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       }
     ],
     "archive": [
@@ -177488,7 +177487,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "ee662f0a4316976d226a3faf",
@@ -177516,7 +177515,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-02",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "31a85e22a24a7a4fba06c2c6",
@@ -177524,8 +177523,8 @@
         "owners": [
           "Hacker News"
         ],
-        "recentDocuments": 3,
-        "priorDocuments": 7,
+        "recentDocuments": 2,
+        "priorDocuments": 8,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -177533,17 +177532,16 @@
         ],
         "documentIds": [
           "f3acecf0d4121c513cfa574d",
-          "5e5dcfb8d6c5f420efdc4bb6",
-          "5540c7b01605b78f664203a2"
+          "5e5dcfb8d6c5f420efdc4bb6"
         ],
         "lanes": [
           "community"
         ],
-        "spanDays": 9,
+        "spanDays": 4,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "4e23c7e335b2bee22bb8f2c8",
@@ -177568,7 +177566,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "038eb8b917707f28b8e99178",
@@ -177595,7 +177593,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "4b22e201927ffadf4876dbe9",
@@ -177620,7 +177618,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-16",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a2345ee38432c1bdbae545c4",
@@ -177646,7 +177644,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-16",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a0d86d718320e6921d60d00b",
@@ -177671,7 +177669,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "d6633cb315f3e129180e0399",
@@ -177696,7 +177694,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "a9b2d461ea198ca0b702b90e",
@@ -177721,7 +177719,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "25ce80b2ac32f4764ad2dbc7",
@@ -177746,7 +177744,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "f469c7b3455eed49f1057662",
@@ -177771,7 +177769,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "ccb3220d78200104bcf5459c",
@@ -177796,7 +177794,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-18",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b0cc8add943575eadd520692",
@@ -177821,7 +177819,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "10b02e6101c2cfdcff39f50b",
@@ -177846,7 +177844,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "2674e5a82b80bb81eb9ab79a",
@@ -177871,7 +177869,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-20",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "dea167a347a7e010f327afe1",
@@ -177896,7 +177894,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-21",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "0d267393a33d167029a121bc",
@@ -177921,7 +177919,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-21",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "98f7b48e8e171dc1fac243e9",
@@ -177946,7 +177944,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b27ce828c6c0a2af9226db61",
@@ -177971,7 +177969,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "2ae5d50d3ac0bfa00f3dab75",
@@ -177996,7 +177994,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "50bfcf92dd6e0b69ef71b715",
@@ -178021,7 +178019,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "d0b32e62b86c910585834f80",
@@ -178046,7 +178044,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "b2a020128954e58413112e4c",
@@ -178072,7 +178070,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-25",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "1f8f82dc0e1f7233d143ef11",
@@ -178097,7 +178095,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-25",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "5f834ef2aaa53aa47b23e77c",
@@ -178122,7 +178120,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-27",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "6b19a8d479482b8b87bcf639",
@@ -178147,7 +178145,82 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-27",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "id": "5c3c30cec1b20238c051a0cf",
+        "phrase": "running many ai agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "61a956480376dac53d1a4c88"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-11-28",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "id": "2e0ef21db4be8e01a9d070eb",
+        "phrase": "crowdsourcing ai agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "dfc047150d5f1ff63d35b28c"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-11-29",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "id": "0375d8ac67459bdef31eccd7",
+        "phrase": "guarded ai agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "6c461b10a4c00f09ba209716"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-11-29",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-11-30"
       },
       {
         "id": "039aeb0b603e2c0cb6558189",
@@ -178175,31 +178248,6 @@
         "lastSeenAt": "2026-11-29"
       },
       {
-        "id": "5c3c30cec1b20238c051a0cf",
-        "phrase": "running many ai agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "61a956480376dac53d1a4c88"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-11-28",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
-      },
-      {
         "id": "b0c2c43300bad5e72789deab",
         "phrase": "nvidia blackwell chips",
         "owners": [
@@ -178221,56 +178269,6 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-28",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "id": "2e0ef21db4be8e01a9d070eb",
-        "phrase": "crowdsourcing ai agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "dfc047150d5f1ff63d35b28c"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-11-29",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "id": "0375d8ac67459bdef31eccd7",
-        "phrase": "guarded ai agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "6c461b10a4c00f09ba209716"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-11-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-11-29"
       },
@@ -179668,8 +179666,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1999,
-    "comparableDays": 27,
+    "datedDocuments": 1982,
+    "comparableDays": 28,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
