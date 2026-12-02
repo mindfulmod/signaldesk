@@ -1,1 +1,1 @@
-window.SIGNALDESK_HOT_MONITOR = {"generatedAt":"2026-12-01T04:47:06.797Z","evidenceVersion":3,"tickers":{}};
+window.SIGNALDESK_HOT_MONITOR = {"generatedAt":"2026-12-02T12:33:32.356Z","evidenceVersion":3,"tickers":{}};
