@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:23:18.267Z",
+  "generatedAt": "2026-12-03T13:49:00.016Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -1226,22 +1226,22 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 3.06,
+        "price": 3.18,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:00.000Z",
+        "asOf": "2026-12-02T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 4.57,
@@ -1598,6 +1598,15 @@
           "price": 3.06,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/QS/",
+          "marketCap": null
+        },
+        {
+          "price": 3.18,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/QS/",
@@ -3502,22 +3511,22 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 1.47,
+        "price": 1.685,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:00.000Z",
+        "asOf": "2026-12-02T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 2.33,
@@ -3874,6 +3883,15 @@
           "price": 1.47,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/SLDP/",
+          "marketCap": null
+        },
+        {
+          "price": 1.685,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/SLDP/",
@@ -5266,33 +5284,33 @@
         ]
       },
       "latestFiling": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526479077/d85142d6k.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/d61385d6k.htm",
         "title": "Toyota · 6-K · REPORT OF FOREIGN PRIVATE ISSUER",
-        "publishedAt": "2026-11-27",
-        "reportDate": "2026-11-27",
-        "acceptedAt": "2026-11-27T11:03:54.000Z",
+        "publishedAt": "2026-12-03",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-03T11:57:54.000Z",
         "filingItems": [],
-        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526479077/0001193125-26-479077-index.html",
+        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/0001193125-26-485908-index.html",
         "excerpt": "Company-filed disclosure. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
         "form": "6-K",
-        "accession": "0001193125-26-479077"
+        "accession": "0001193125-26-485908"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
-      "factsAccession": "0001193125-26-479077",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAccession": "0001193125-26-485908",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 212.51,
+        "price": 212.03,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:02.000Z",
+        "asOf": "2026-12-02T21:00:02.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 181.49,
@@ -5649,6 +5667,15 @@
           "price": 212.51,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:02.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TM/",
+          "marketCap": null
+        },
+        {
+          "price": 212.03,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:02.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TM/",
@@ -7707,22 +7734,22 @@
         "form": "10-Q",
         "accession": "0001283699-26-000129"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 169.1,
+        "price": 173.62,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:01.000Z",
+        "asOf": "2026-12-02T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 163.64,
@@ -8079,6 +8106,15 @@
           "price": 169.1,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TMUS/",
+          "marketCap": null
+        },
+        {
+          "price": 173.62,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TMUS/",
@@ -10179,22 +10215,22 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 28.59,
+        "price": 30.13,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:01.000Z",
+        "asOf": "2026-12-02T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 58.45,
@@ -10551,6 +10587,15 @@
           "price": 28.59,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/ASTS/",
+          "marketCap": null
+        },
+        {
+          "price": 30.13,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/ASTS/",
@@ -12199,22 +12244,22 @@
         "form": "8-K",
         "accession": "0001628280-26-075541"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 633.47,
+        "price": 646.3,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:00.000Z",
+        "asOf": "2026-12-02T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 728.08,
@@ -12571,6 +12616,15 @@
           "price": 633.47,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/META/",
+          "marketCap": null
+        },
+        {
+          "price": 646.3,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/META/",
@@ -14612,22 +14666,22 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 487.2,
+        "price": 476.54,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:01.000Z",
+        "asOf": "2026-12-02T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 517.53,
@@ -14984,6 +15038,15 @@
           "price": 487.2,
           "currency": "USD",
           "asOf": "2026-11-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/MSFT/",
+          "marketCap": null
+        },
+        {
+          "price": 476.54,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/MSFT/",
@@ -17232,22 +17295,22 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-02T09:23:18.267Z",
-      "factsCheckedAt": "2026-12-02T09:23:18.267Z",
+      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
+      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-02T09:23:18.267Z",
+      "quoteAttemptAt": "2026-12-03T13:49:00.016Z",
       "quote": {
-        "price": 295.16,
+        "price": 291.63,
         "currency": "USD",
-        "asOf": "2026-11-30T21:00:01.000Z",
+        "asOf": "2026-12-02T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-01T07:54:11.216Z",
-      "quoteError": "Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
+      "quoteCheckedAt": "2026-12-03T13:49:00.016Z",
+      "quoteError": null,
       "quoteHistory": [
         {
           "price": 343.5,
@@ -17608,20 +17671,20 @@
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/GOOGL/",
           "marketCap": null
+        },
+        {
+          "price": 291.63,
+          "currency": "USD",
+          "asOf": "2026-12-02T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/GOOGL/",
+          "marketCap": null
         }
       ],
       "valuation": null,
       "factsVersion": 4
     }
   },
-  "errors": [
-    "QS: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "SLDP: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "TM: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "TMUS: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "ASTS: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "META: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "MSFT: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout",
-    "GOOGL: Yahoo: HTTP 429; Stooq: The operation was aborted due to timeout"
-  ]
+  "errors": []
 }
