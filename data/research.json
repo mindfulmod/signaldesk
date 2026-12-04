@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "c62db7d0-b44d-4806-8fda-e1d56df76aaf",
-  "generatedAt": "2026-12-04T09:17:28.249Z",
+  "collectionId": "5b66a252-6fd7-445f-a1de-0c62ce0a87b1",
+  "generatedAt": "2026-12-04T19:53:04.605Z",
   "sourceCheckedAt": "2026-12-04T09:17:28.249Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/47305068401",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/47412821341",
   "documents": [
     {
       "id": "04991fac75a99cd3b7915df5",
@@ -172254,8 +172254,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -174548,8 +174548,8 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -176341,8 +176341,8 @@
         "form": "6-K",
         "accession": "0001193125-26-485908"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001193125-26-485908",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -178789,8 +178789,8 @@
         "form": "10-Q",
         "accession": "0001283699-26-000129"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -181279,8 +181279,8 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -183317,8 +183317,8 @@
         "form": "8-K",
         "accession": "0001628280-26-075541"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -185748,8 +185748,8 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -188386,8 +188386,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-03T13:49:00.016Z",
-      "factsCheckedAt": "2026-12-03T13:49:00.016Z",
+      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
+      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-12-04T09:17:28.249Z",
@@ -192143,7 +192143,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-04T09:17:28.249Z",
+    "generatedAt": "2026-12-04T19:53:04.605Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -193828,7 +193828,6 @@
           "5f834ef2aaa53aa47b23e77c",
           "906475478e5004934d97b023",
           "98f7b48e8e171dc1fac243e9",
-          "2674e5a82b80bb81eb9ab79a",
           "1f8f82dc0e1f7233d143ef11",
           "5c3c30cec1b20238c051a0cf",
           "2ae5d50d3ac0bfa00f3dab75",
@@ -193848,9 +193847,10 @@
           "7f8432d8129d27964fba6e11",
           "039aeb0b603e2c0cb6558189",
           "b0c2c43300bad5e72789deab",
-          "e2ad32276952f330dae377db"
+          "e2ad32276952f330dae377db",
+          "1a9f8b2856079cb2b381e563"
         ],
-        "documentCount": 1963,
+        "documentCount": 1918,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -194395,7 +194395,7 @@
       "cd7e977d40f74f53f87d8c29",
       "77c6aedfbc141a19d7717d2c"
     ],
-    "unmatchedDocuments": 969,
+    "unmatchedDocuments": 930,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -194404,7 +194404,7 @@
           "Hacker News"
         ],
         "recentDocuments": 11,
-        "priorDocuments": 8,
+        "priorDocuments": 6,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -194637,31 +194637,6 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-23",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-04"
-      },
-      {
-        "id": "2674e5a82b80bb81eb9ab79a",
-        "phrase": "hn heterogeneous distributed computing",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "02120bc88f647339c15e72d3"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-11-20",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-04"
       },
@@ -195162,6 +195137,31 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-26",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-04"
+      },
+      {
+        "id": "1a9f8b2856079cb2b381e563",
+        "phrase": "autonomous agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "ece3b6851f6268ac36bcecd6"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-04",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-04"
       }
@@ -195174,7 +195174,7 @@
           "Hacker News"
         ],
         "recentDocuments": 11,
-        "priorDocuments": 8,
+        "priorDocuments": 6,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -195932,6 +195932,31 @@
         "spanDays": 3,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-04"
+      },
+      {
+        "id": "1a9f8b2856079cb2b381e563",
+        "phrase": "autonomous agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "ece3b6851f6268ac36bcecd6"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-04",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-04"
       },
@@ -197604,8 +197629,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1963,
-    "comparableDays": 27,
+    "datedDocuments": 1918,
+    "comparableDays": 28,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
