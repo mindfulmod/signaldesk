@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "639e5961-0dbd-4c2f-9c79-fec7a530d042",
-  "generatedAt": "2026-12-05T14:40:46.301Z",
+  "collectionId": "4a49d8af-d91e-4452-b4d4-17c83e81948b",
+  "generatedAt": "2026-12-05T23:27:23.506Z",
   "sourceCheckedAt": "2026-12-05T14:40:46.301Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/47531839757",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/47582481792",
   "documents": [
     {
       "id": "02d67562b57c839e77178fc8",
@@ -175363,11 +175363,11 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 3.2,
         "currency": "USD",
@@ -175377,7 +175377,7 @@
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -177666,11 +177666,11 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 1.74,
         "currency": "USD",
@@ -177680,7 +177680,7 @@
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -179468,11 +179468,11 @@
         "form": "6-K",
         "accession": "0001193125-26-485908"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001193125-26-485908",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 217.22,
         "currency": "USD",
@@ -179482,7 +179482,7 @@
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -181925,11 +181925,11 @@
         "form": "10-Q",
         "accession": "0001283699-26-000129"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 168.17,
         "currency": "USD",
@@ -181939,7 +181939,7 @@
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -184424,11 +184424,11 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 27.94,
         "currency": "USD",
@@ -184438,7 +184438,7 @@
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -186471,11 +186471,11 @@
         "form": "8-K",
         "accession": "0001628280-26-075541"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 625.7,
         "currency": "USD",
@@ -186485,7 +186485,7 @@
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -188911,11 +188911,11 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 450,
         "currency": "USD",
@@ -188925,7 +188925,7 @@
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -191558,11 +191558,11 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-04T19:53:04.605Z",
-      "factsCheckedAt": "2026-12-04T19:53:04.605Z",
+      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
+      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-05T04:42:43.013Z",
+      "quoteAttemptAt": "2026-12-05T23:27:23.506Z",
       "quote": {
         "price": 285.39,
         "currency": "USD",
@@ -191572,7 +191572,7 @@
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-05T04:42:43.013Z",
+      "quoteCheckedAt": "2026-12-05T23:27:23.506Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -195324,7 +195324,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-05T14:40:46.301Z",
+    "generatedAt": "2026-12-05T23:27:23.506Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -197089,7 +197089,7 @@
           "2ebf788ed622449c2011be9d",
           "dd0ffe56c51e1e4963343ca0"
         ],
-        "documentCount": 1946,
+        "documentCount": 1931,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -197634,7 +197634,7 @@
       "987acc1b8b9ada788bc12592",
       "3cf9a7166eb0e9abe1cb9607"
     ],
-    "unmatchedDocuments": 946,
+    "unmatchedDocuments": 939,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -197642,8 +197642,8 @@
         "owners": [
           "Hacker News"
         ],
-        "recentDocuments": 10,
-        "priorDocuments": 7,
+        "recentDocuments": 9,
+        "priorDocuments": 8,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -197658,13 +197658,12 @@
           "b5708d4f44d64294ea0a67cf",
           "e1bc45924d64ee80859e651c",
           "92ba2da8f70dce53b633724f",
-          "1d5397ba140e8c93a95796e2",
-          "5515f261bdad81d7a548a3b5"
+          "1d5397ba140e8c93a95796e2"
         ],
         "lanes": [
           "community"
         ],
-        "spanDays": 12,
+        "spanDays": 10,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
@@ -198409,8 +198408,8 @@
         "owners": [
           "Hacker News"
         ],
-        "recentDocuments": 10,
-        "priorDocuments": 7,
+        "recentDocuments": 9,
+        "priorDocuments": 8,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -198425,13 +198424,12 @@
           "b5708d4f44d64294ea0a67cf",
           "e1bc45924d64ee80859e651c",
           "92ba2da8f70dce53b633724f",
-          "1d5397ba140e8c93a95796e2",
-          "5515f261bdad81d7a548a3b5"
+          "1d5397ba140e8c93a95796e2"
         ],
         "lanes": [
           "community"
         ],
-        "spanDays": 12,
+        "spanDays": 10,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
@@ -200912,8 +200910,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1946,
-    "comparableDays": 27,
+    "datedDocuments": 1931,
+    "comparableDays": 28,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
