@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T14:40:11.682Z",
+  "generatedAt": "2026-12-06T23:37:55.885Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -1226,8 +1226,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -3529,8 +3529,8 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -5331,8 +5331,8 @@
         "form": "6-K",
         "accession": "0001193125-26-485908"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001193125-26-485908",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -7788,8 +7788,8 @@
         "form": "10-Q",
         "accession": "0001283699-26-000129"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001283699-26-000129",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -10287,8 +10287,8 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -12334,8 +12334,8 @@
         "form": "8-K",
         "accession": "0001628280-26-075541"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001628280-26-075541",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -14774,8 +14774,8 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
@@ -17421,8 +17421,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-05T23:27:23.506Z",
-      "factsCheckedAt": "2026-12-05T23:27:23.506Z",
+      "factsAttemptAt": "2026-12-06T23:37:55.885Z",
+      "factsCheckedAt": "2026-12-06T23:37:55.885Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-12-06T14:40:11.682Z",
