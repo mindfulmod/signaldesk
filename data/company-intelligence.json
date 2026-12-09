@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:37:01.521Z",
+  "generatedAt": "2026-12-09T07:53:47.012Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -1226,8 +1226,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
@@ -3547,8 +3547,8 @@
         "form": "10-Q",
         "accession": "0001104659-26-122310"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
       "factsAccession": "0001104659-26-122310",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
@@ -5356,20 +5356,20 @@
         ]
       },
       "latestFiling": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/d61385d6k.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526490197/d182016d6k.htm",
         "title": "Toyota · 6-K · REPORT OF FOREIGN PRIVATE ISSUER",
-        "publishedAt": "2026-12-03",
-        "reportDate": "2026-12-03",
-        "acceptedAt": "2026-12-03T11:57:54.000Z",
+        "publishedAt": "2026-12-08",
+        "reportDate": "2026-12-08",
+        "acceptedAt": "2026-12-08T11:08:08.000Z",
         "filingItems": [],
-        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/0001193125-26-485908-index.html",
+        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526490197/0001193125-26-490197-index.html",
         "excerpt": "Company-filed disclosure. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
         "form": "6-K",
-        "accession": "0001193125-26-485908"
+        "accession": "0001193125-26-490197"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
-      "factsAccession": "0001193125-26-485908",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
+      "factsAccession": "0001193125-26-490197",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
       "quote": {
@@ -7831,20 +7831,22 @@
         ]
       },
       "latestFiling": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000129/tmus-20260930.htm",
-        "title": "T-Mobile US · 10-Q · TMUS FORM 10-Q",
-        "publishedAt": "2026-10-28",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-10-28T20:05:54.000Z",
-        "filingItems": [],
-        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000129/0001283699-26-000129-index.html",
-        "excerpt": "Company-filed disclosure. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
-        "form": "10-Q",
-        "accession": "0001283699-26-000129"
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm",
+        "title": "T-Mobile US · 8-K · 8-K",
+        "publishedAt": "2026-12-08",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-08T21:05:17.000Z",
+        "filingItems": [
+          "5.02"
+        ],
+        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/0001193125-26-491005-index.html",
+        "excerpt": "Company-filed disclosure; reported items 5.02. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
+        "form": "8-K",
+        "accession": "0001193125-26-491005"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
-      "factsAccession": "0001283699-26-000129",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
+      "factsAccession": "0001193125-26-491005",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
       "quote": {
@@ -10359,8 +10361,8 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
@@ -12411,22 +12413,22 @@
         ]
       },
       "latestFiling": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
         "title": "Meta Platforms · 8-K · 8-K",
-        "publishedAt": "2026-11-23",
-        "reportDate": "2026-11-18",
-        "acceptedAt": "2026-11-23T21:54:12.000Z",
+        "publishedAt": "2026-12-08",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-08T21:38:52.000Z",
         "filingItems": [
-          "8.01"
+          "5.02"
         ],
-        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/0001628280-26-075541-index.html",
-        "excerpt": "Company-filed disclosure; reported items 8.01. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
+        "exhibitsIndexUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.html",
+        "excerpt": "Company-filed disclosure; reported items 5.02. Review the filing and exhibit index; filing type alone does not establish an adoption milestone.",
         "form": "8-K",
-        "accession": "0001628280-26-075541"
+        "accession": "0001628280-26-077948"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
-      "factsAccession": "0001628280-26-075541",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
+      "factsAccession": "0001628280-26-077948",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
       "quote": {
@@ -14882,8 +14884,8 @@
         "form": "8-K",
         "accession": "0001193125-26-448357"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
       "factsAccession": "0001193125-26-448357",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
@@ -17547,8 +17549,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-08T05:47:07.256Z",
-      "factsCheckedAt": "2026-12-08T05:47:07.256Z",
+      "factsAttemptAt": "2026-12-09T07:53:47.012Z",
+      "factsCheckedAt": "2026-12-09T07:53:47.012Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-12-08T22:37:01.521Z",
