@@ -1,1 +1,1 @@
-window.SIGNALDESK_PHRASE_RADAR = {"generatedAt":"2026-12-08T03:37:05.012Z","phrases":[]};
+window.SIGNALDESK_PHRASE_RADAR = {"generatedAt":"2026-12-09T00:48:12.349Z","phrases":[{"phrase":"of jensen","weekCount":3,"tickers":["NVDA"],"domains":2,"gdelt":null,"edgar":null,"gdeltChecked":false,"edgarChecked":false,"confirmed":false},{"phrase":"of jensen huang","weekCount":3,"tickers":["NVDA"],"domains":2,"gdelt":null,"edgar":null,"gdeltChecked":false,"edgarChecked":false,"confirmed":false}]};
