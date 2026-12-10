@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T07:53:47.012Z",
+  "generatedAt": "2026-12-10T01:43:12.868Z",
   "sources": {
     "tmobile-network": {
       "id": "tmobile-network",
@@ -69,12 +69,12 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"qs-news\",\"https://ir.quantumscape.com/news-events/news-releases\",\"html\",\"links\",[\"ir.quantumscape.com\"],[\"quantumscape\"],\"/news-releases/news-release-details/\",null,false,false,\"QuantumScape\",\"QuantumScape news releases\",[\"solid-state-batteries\"],\"company\",false]",
       "status": "error",
-      "lastAttemptAt": "2026-12-09T07:53:47.012Z",
+      "lastAttemptAt": "2026-12-10T01:43:12.868Z",
       "lastSuccessAt": "2026-12-05T14:40:46.301Z",
       "baselineAt": "2026-11-15T12:56:36.411Z",
       "lastChangedAt": null,
-      "nextAttemptAt": "2026-12-09T13:53:47.012Z",
-      "failureStreak": 7,
+      "nextAttemptAt": "2026-12-10T07:43:12.868Z",
+      "failureStreak": 8,
       "error": "HTTP 403",
       "matchedItems": 10,
       "datedItems": 0,
