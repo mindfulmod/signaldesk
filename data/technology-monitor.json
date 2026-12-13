@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:56:39.604Z",
+  "generatedAt": "2026-12-13T03:16:30.100Z",
   "sources": {
     "tmobile-network": {
       "id": "tmobile-network",
@@ -68,14 +68,14 @@
       "sourceUrl": "https://ir.quantumscape.com/news-events/news-releases",
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"qs-news\",\"https://ir.quantumscape.com/news-events/news-releases\",\"html\",\"links\",[\"ir.quantumscape.com\"],[\"quantumscape\"],\"/news-releases/news-release-details/\",null,false,false,\"QuantumScape\",\"QuantumScape news releases\",[\"solid-state-batteries\"],\"company\",false]",
-      "status": "error",
-      "lastAttemptAt": "2026-12-12T08:56:39.604Z",
-      "lastSuccessAt": "2026-12-05T14:40:46.301Z",
+      "status": "ok",
+      "lastAttemptAt": "2026-12-13T03:16:30.100Z",
+      "lastSuccessAt": "2026-12-13T03:16:30.100Z",
       "baselineAt": "2026-11-15T12:56:36.411Z",
       "lastChangedAt": null,
-      "nextAttemptAt": "2026-12-12T14:56:39.604Z",
-      "failureStreak": 11,
-      "error": "HTTP 403",
+      "nextAttemptAt": null,
+      "failureStreak": 0,
+      "error": null,
       "matchedItems": 10,
       "datedItems": 0,
       "extractedEntries": 10,
@@ -85,8 +85,7 @@
       "announcementAt": null,
       "researchUrl": null,
       "researchPublishedAt": null,
-      "title": "News Releases | QuantumScape",
-      "attemptContract": "[1,5,\"qs-news\",\"https://ir.quantumscape.com/news-events/news-releases\",\"html\",\"links\",[\"ir.quantumscape.com\"],[\"quantumscape\"],\"/news-releases/news-release-details/\",null,false,false,\"QuantumScape\",\"QuantumScape news releases\",[\"solid-state-batteries\"],\"company\",false]"
+      "title": "News Releases | QuantumScape"
     },
     "toyota-news": {
       "id": "toyota-news",
