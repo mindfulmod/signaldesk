@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "974e24f7-37a8-471c-a4f4-4fba1a400849",
-  "generatedAt": "2026-12-17T11:53:41.232Z",
-  "sourceCheckedAt": "2026-12-17T11:53:41.232Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50046589014",
+  "collectionId": "4241ca7a-a8bf-4c09-aa37-675ed6f21cab",
+  "generatedAt": "2026-12-17T21:29:00.483Z",
+  "sourceCheckedAt": "2026-12-17T21:29:00.483Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50161922215",
   "documents": [
     {
       "id": "013b2dd71531e3b309ab8c70",
@@ -190819,8 +190819,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -193197,8 +193197,8 @@
         "form": "8-K",
         "accession": "0001104659-26-136584"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001104659-26-136584",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -195071,8 +195071,8 @@
         "form": "6-K",
         "accession": "0001193125-26-490197"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001193125-26-490197",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -197602,8 +197602,8 @@
         "form": "8-K",
         "accession": "0001193125-26-491005"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001193125-26-491005",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -200173,8 +200173,8 @@
         "form": "8-K",
         "accession": "0001493152-26-053080"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001493152-26-053080",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -202292,8 +202292,8 @@
         "form": "8-K",
         "accession": "0001628280-26-077948"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001628280-26-077948",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -204804,8 +204804,8 @@
         "form": "8-K",
         "accession": "0001193125-26-492053"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001193125-26-492053",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -207523,8 +207523,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-16T16:18:06.882Z",
-      "factsCheckedAt": "2026-12-16T16:18:06.882Z",
+      "factsAttemptAt": "2026-12-17T21:29:00.483Z",
+      "factsCheckedAt": "2026-12-17T21:29:00.483Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-12-17T11:53:41.232Z",
@@ -211361,7 +211361,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-17T11:53:41.232Z",
+    "generatedAt": "2026-12-17T21:29:00.483Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -213762,9 +213762,9 @@
           "1fc3843d109b571be585935e",
           "fccf23f08c21594b478a8eba",
           "a8e97e7cb890798869f5fc8e",
-          "51390425ab1133cbd1293f67"
+          "3be9007f1789a9a863b3005f"
         ],
-        "documentCount": 1982,
+        "documentCount": 1941,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -214218,7 +214218,6 @@
       "46f6b0f96b49ea8def99c6b2",
       "193a0399fb0f6e05bd3de0e1",
       "f52e471c3685fcedf111f09d",
-      "8261fa74e46cc2f0039298c3",
       "86d963feb9412735284012b5",
       "1a53be51f9cc71cbf13cbd88",
       "4ca9cdca8e39b450f19e400f",
@@ -214307,9 +214306,10 @@
       "5d8349d92bdeef61d587a189",
       "debf8c936c2a2e7199be2dfe",
       "e6424804fb483768dac02a1e",
-      "e0a0c5d254f44f2eb4727e72"
+      "e0a0c5d254f44f2eb4727e72",
+      "c796d588425b9a93280a6473"
     ],
-    "unmatchedDocuments": 988,
+    "unmatchedDocuments": 944,
     "candidates": [
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -215055,8 +215055,8 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "id": "51390425ab1133cbd1293f67",
-        "phrase": "hacking agent",
+        "id": "3be9007f1789a9a863b3005f",
+        "phrase": "humanoid robot",
         "owners": [
           "Hacker News"
         ],
@@ -215068,7 +215068,7 @@
           "Announcement / reporting"
         ],
         "documentIds": [
-          "514cce718fa68b12b11fa323"
+          "5bc21c7226a6410ec52430d6"
         ],
         "lanes": [
           "community"
@@ -218269,8 +218269,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1982,
-    "comparableDays": 26,
+    "datedDocuments": 1941,
+    "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
