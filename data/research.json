@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "0642b10a-d0c6-4ca3-bcf9-4eef3313ae5c",
-  "generatedAt": "2026-12-18T16:54:48.870Z",
-  "sourceCheckedAt": "2026-12-18T11:35:47.074Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50343240549",
+  "collectionId": "06436144-d944-4271-84a7-5c1f5198d593",
+  "generatedAt": "2026-12-18T21:17:54.048Z",
+  "sourceCheckedAt": "2026-12-18T21:17:54.048Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50390263281",
   "documents": [
     {
       "id": "009f7934d62a8c16328520d1",
@@ -210946,7 +210946,7 @@
       },
       "delayed": {
         "status": "error",
-        "lastAttemptAt": "2026-12-18T11:35:47.074Z",
+        "lastAttemptAt": "2026-12-18T21:17:54.048Z",
         "lastSuccessAt": "2026-12-17T11:53:41.232Z",
         "error": "Conflicting procurement records share an award/modification identity",
         "snapshot": {
@@ -212621,7 +212621,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-18T16:54:48.870Z",
+    "generatedAt": "2026-12-18T21:17:54.048Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -215082,7 +215082,7 @@
           "5f9e29f0526837ec856501bd",
           "1fc3843d109b571be585935e"
         ],
-        "documentCount": 1952,
+        "documentCount": 1940,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -215627,7 +215627,7 @@
       "1e49460df0325f21e733e2cd",
       "ae97dc9bddc3457a550f5352"
     ],
-    "unmatchedDocuments": 962,
+    "unmatchedDocuments": 957,
     "candidates": [
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -219662,7 +219662,7 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1952,
+    "datedDocuments": 1940,
     "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
