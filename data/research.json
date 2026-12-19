@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "b84a6eec-780f-48ce-a291-6f9ccc81336a",
-  "generatedAt": "2026-12-19T10:58:40.776Z",
+  "collectionId": "de9b78ac-7a59-4f1b-b579-04a45b489319",
+  "generatedAt": "2026-12-19T16:01:59.540Z",
   "sourceCheckedAt": "2026-12-19T10:58:40.776Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50479001233",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50508356229",
   "documents": [
     {
       "id": "05b87ee97ff8b41e1befe2d2",
@@ -213643,7 +213643,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-19T10:58:40.776Z",
+    "generatedAt": "2026-12-19T16:01:59.540Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -216162,7 +216162,7 @@
           "380bcd518d00de73d0a65103",
           "aa2dda9fece05d30755b7e4b"
         ],
-        "documentCount": 1986,
+        "documentCount": 1960,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -216707,7 +216707,7 @@
       "062b37a251202dbeb80754dd",
       "54f143ff0def78ffb024f4d3"
     ],
-    "unmatchedDocuments": 998,
+    "unmatchedDocuments": 963,
     "candidates": [
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -216745,7 +216745,7 @@
           "Hacker News"
         ],
         "recentDocuments": 7,
-        "priorDocuments": 11,
+        "priorDocuments": 10,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -216776,8 +216776,8 @@
         "owners": [
           "Hacker News"
         ],
-        "recentDocuments": 6,
-        "priorDocuments": 2,
+        "recentDocuments": 5,
+        "priorDocuments": 3,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -216789,13 +216789,12 @@
           "a42fde4b87b40e95b3076f81",
           "93b7d71ac47784f10908f2a8",
           "e73cafb31b547f571e5228be",
-          "b8a4b63a04b854acb5291001",
-          "67ad71629d2b03a033d30fea"
+          "b8a4b63a04b854acb5291001"
         ],
         "lanes": [
           "community"
         ],
-        "spanDays": 10,
+        "spanDays": 8,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
@@ -217491,7 +217490,7 @@
           "Hacker News"
         ],
         "recentDocuments": 7,
-        "priorDocuments": 11,
+        "priorDocuments": 10,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -217550,8 +217549,8 @@
         "owners": [
           "Hacker News"
         ],
-        "recentDocuments": 6,
-        "priorDocuments": 2,
+        "recentDocuments": 5,
+        "priorDocuments": 3,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -217563,13 +217562,12 @@
           "a42fde4b87b40e95b3076f81",
           "93b7d71ac47784f10908f2a8",
           "e73cafb31b547f571e5228be",
-          "b8a4b63a04b854acb5291001",
-          "67ad71629d2b03a033d30fea"
+          "b8a4b63a04b854acb5291001"
         ],
         "lanes": [
           "community"
         ],
-        "spanDays": 10,
+        "spanDays": 8,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
@@ -220827,8 +220825,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1986,
-    "comparableDays": 26,
+    "datedDocuments": 1960,
+    "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
