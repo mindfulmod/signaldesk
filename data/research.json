@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "52fff8a3-056c-4b1c-a85b-bb75bbc2bd87",
-  "generatedAt": "2026-12-20T16:18:17.827Z",
-  "sourceCheckedAt": "2026-12-20T11:06:55.867Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50649231491",
+  "collectionId": "6b3569ef-8e18-4079-b83e-465e61c9d635",
+  "generatedAt": "2026-12-20T20:42:45.456Z",
+  "sourceCheckedAt": "2026-12-20T20:42:45.456Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/50677417491",
   "documents": [
     {
       "id": "005ad11f456b6d08623cc521",
@@ -214386,7 +214386,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-20T16:18:17.827Z",
+    "generatedAt": "2026-12-20T20:42:45.456Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -216963,7 +216963,7 @@
           "97a497ca9d38fd2da64a27e7",
           "228175bf57f0a4f6f6c4f85c"
         ],
-        "documentCount": 1973,
+        "documentCount": 1967,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -217508,7 +217508,7 @@
       "6f96c5ee38abbc23358e908e",
       "54d85c5e1f8e9819a49c4ee3"
     ],
-    "unmatchedDocuments": 965,
+    "unmatchedDocuments": 963,
     "candidates": [
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -221678,7 +221678,7 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1973,
+    "datedDocuments": 1967,
     "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
