@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "3d74c8a3-1173-4024-b7c1-b8a4bd7dbe18",
-  "generatedAt": "2026-12-22T12:57:02.696Z",
-  "sourceCheckedAt": "2026-12-22T12:57:02.696Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/51063042402",
+  "collectionId": "57470bfe-e41c-4e7b-bfa4-b20ee832ef0e",
+  "generatedAt": "2026-12-22T22:25:16.788Z",
+  "sourceCheckedAt": "2026-12-22T22:25:16.788Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/51185852564",
   "documents": [
     {
       "id": "039da3651206e2c9ffa73e6d",
@@ -194951,8 +194951,8 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -197356,8 +197356,8 @@
         "form": "8-K",
         "accession": "0001104659-26-136584"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001104659-26-136584",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -199257,8 +199257,8 @@
         "form": "6-K",
         "accession": "0001193125-26-490197"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001193125-26-490197",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -201815,8 +201815,8 @@
         "form": "8-K",
         "accession": "0001193125-26-491005"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001193125-26-491005",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -204412,8 +204412,8 @@
         "form": "8-K",
         "accession": "0001493152-26-057290"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001493152-26-057290",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -206558,8 +206558,8 @@
         "form": "8-K",
         "accession": "0001628280-26-077948"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001628280-26-077948",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -209097,8 +209097,8 @@
         "form": "8-K",
         "accession": "0001193125-26-492053"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001193125-26-492053",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -211843,8 +211843,8 @@
         "form": "8-K",
         "accession": "0001193125-26-475973"
       },
-      "factsAttemptAt": "2026-12-21T13:29:35.625Z",
-      "factsCheckedAt": "2026-12-21T13:29:35.625Z",
+      "factsAttemptAt": "2026-12-22T22:25:16.788Z",
+      "factsCheckedAt": "2026-12-22T22:25:16.788Z",
       "factsAccession": "0001193125-26-475973",
       "factsError": null,
       "quoteAttemptAt": "2026-12-22T12:57:02.696Z",
@@ -215708,7 +215708,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-22T12:57:02.696Z",
+    "generatedAt": "2026-12-22T22:25:16.788Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -218370,12 +218370,12 @@
       {
         "date": "2026-12-22",
         "topics": [
-          "54de011af7d8c2dd909bdca7",
           "e748f8750672ca8b04b242be",
           "31a85e22a24a7a4fba06c2c6",
           "ee662f0a4316976d226a3faf",
           "53beb385cf69a2c6c9d58738",
           "fccf23f08c21594b478a8eba",
+          "54de011af7d8c2dd909bdca7",
           "d5e1fe002f45439953fcdefb",
           "c13666321bce386c284d50d0",
           "4c86ecf4a14c2b41c2b94ce2",
@@ -218385,7 +218385,6 @@
           "3af9de4c0e4d8c803402d686",
           "c5b8f3f9ebf466d018560116",
           "0046f40494a78660e2b9437d",
-          "c81fafd51c19c02055baec8e",
           "4e23c7e335b2bee22bb8f2c8",
           "1c3994be2343fbfec12b75eb",
           "e87ae6c33454d056da6f5b2e",
@@ -218395,13 +218394,14 @@
           "9649f1b23864b31124db3ce5",
           "606f0c2e23b9627879828611",
           "926e21ae46f9799be62b70ee",
-          "dcadd9d44dfca89946723ca3",
           "97a497ca9d38fd2da64a27e7",
           "228175bf57f0a4f6f6c4f85c",
           "aa2dda9fece05d30755b7e4b",
-          "71a89a38bc380b831e97e764"
+          "71a89a38bc380b831e97e764",
+          "5f9e29f0526837ec856501bd",
+          "6c021d52d27b2d96c5b128fb"
         ],
-        "documentCount": 1974,
+        "documentCount": 1937,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -218844,7 +218844,6 @@
       "d2e9a00a50ef4801eb732332",
       "767cf83d19ce86d23b7c81ce",
       "9f6f7f47d8b102d1bda60bcb",
-      "a262e26c955cda2d363c90ac",
       "dca06c9e4164dc08ad0a5aa1",
       "f3760549fc776b516accd86f",
       "3e5f52e46428f44553cd5d75",
@@ -218944,40 +218943,11 @@
       "1227fa4ab509260504249ed2",
       "1a53be51f9cc71cbf13cbd88",
       "4cd945ea3cf38633227f1b2b",
-      "1ab8d2c0919e20d1987f2acc"
+      "1ab8d2c0919e20d1987f2acc",
+      "26bb61c7a826d2adee5744b4"
     ],
-    "unmatchedDocuments": 939,
+    "unmatchedDocuments": 920,
     "candidates": [
-      {
-        "id": "54de011af7d8c2dd909bdca7",
-        "phrase": "quantum computing",
-        "owners": [
-          "NSF",
-          "Hacker News"
-        ],
-        "recentDocuments": 3,
-        "priorDocuments": 1,
-        "momentumPercent": null,
-        "status": "Repeated across sources",
-        "evidenceTypes": [
-          "Deployment language",
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "a262e26c955cda2d363c90ac",
-          "bbfdb10e3b19b2de92b4d8bc",
-          "6f7096b90f3a0402f63bed5d"
-        ],
-        "lanes": [
-          "research",
-          "community"
-        ],
-        "spanDays": 13,
-        "nextCheck": "Check paying usage, repeat orders or measured deployment—not more headlines.",
-        "firstObservedAt": "2026-12-09",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-22"
-      },
       {
         "id": "e748f8750672ca8b04b242be",
         "phrase": "ai agents",
@@ -219047,7 +219017,7 @@
           "Hacker News"
         ],
         "recentDocuments": 3,
-        "priorDocuments": 6,
+        "priorDocuments": 5,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -219118,6 +219088,32 @@
         "spanDays": 3,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-15",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-22"
+      },
+      {
+        "id": "54de011af7d8c2dd909bdca7",
+        "phrase": "quantum computing",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 2,
+        "priorDocuments": 2,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "bbfdb10e3b19b2de92b4d8bc",
+          "6f7096b90f3a0402f63bed5d"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 2,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-22"
       },
@@ -219347,31 +219343,6 @@
         "lastSeenAt": "2026-12-22"
       },
       {
-        "id": "c81fafd51c19c02055baec8e",
-        "phrase": "tiny open source chip",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "0a708e6094224eb05aa8776a"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-13",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-22"
-      },
-      {
         "id": "4e23c7e335b2bee22bb8f2c8",
         "phrase": "ai coding agent",
         "owners": [
@@ -219597,31 +219568,6 @@
         "lastSeenAt": "2026-12-22"
       },
       {
-        "id": "dcadd9d44dfca89946723ca3",
-        "phrase": "put quantum computing",
-        "owners": [
-          "NSF"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Deployment language"
-        ],
-        "documentIds": [
-          "a262e26c955cda2d363c90ac"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-09",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-22"
-      },
-      {
         "id": "97a497ca9d38fd2da64a27e7",
         "phrase": "quantum magnetic sensor",
         "owners": [
@@ -219718,6 +219664,56 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-18",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-22"
+      },
+      {
+        "id": "5f9e29f0526837ec856501bd",
+        "phrase": "ai sensor",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "86d963feb9412735284012b5"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-12",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-22"
+      },
+      {
+        "id": "6c021d52d27b2d96c5b128fb",
+        "phrase": "green hydrogen",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Deployment language"
+        ],
+        "documentIds": [
+          "aa9807fc63ed1f36f004af2d"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-22",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-22"
       }
@@ -219763,7 +219759,7 @@
           "Hacker News"
         ],
         "recentDocuments": 3,
-        "priorDocuments": 6,
+        "priorDocuments": 5,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -219844,28 +219840,24 @@
         "id": "54de011af7d8c2dd909bdca7",
         "phrase": "quantum computing",
         "owners": [
-          "NSF",
           "Hacker News"
         ],
-        "recentDocuments": 3,
-        "priorDocuments": 1,
+        "recentDocuments": 2,
+        "priorDocuments": 2,
         "momentumPercent": null,
-        "status": "Repeated across sources",
+        "status": "Single-owner lead",
         "evidenceTypes": [
-          "Deployment language",
           "Announcement / reporting"
         ],
         "documentIds": [
-          "a262e26c955cda2d363c90ac",
           "bbfdb10e3b19b2de92b4d8bc",
           "6f7096b90f3a0402f63bed5d"
         ],
         "lanes": [
-          "research",
           "community"
         ],
-        "spanDays": 13,
-        "nextCheck": "Check paying usage, repeat orders or measured deployment—not more headlines.",
+        "spanDays": 2,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-22"
@@ -220489,6 +220481,56 @@
         ],
         "lanes": [
           "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-22",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-22"
+      },
+      {
+        "id": "5f9e29f0526837ec856501bd",
+        "phrase": "ai sensor",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "86d963feb9412735284012b5"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-12",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-22"
+      },
+      {
+        "id": "6c021d52d27b2d96c5b128fb",
+        "phrase": "green hydrogen",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Deployment language"
+        ],
+        "documentIds": [
+          "aa9807fc63ed1f36f004af2d"
+        ],
+        "lanes": [
+          "research"
         ],
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
@@ -220618,31 +220660,6 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-08",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-21"
-      },
-      {
-        "id": "5f9e29f0526837ec856501bd",
-        "phrase": "ai sensor",
-        "owners": [
-          "MIT"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "86d963feb9412735284012b5"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-12",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-21"
       },
@@ -223191,8 +223208,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1974,
-    "comparableDays": 26,
+    "datedDocuments": 1937,
+    "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
