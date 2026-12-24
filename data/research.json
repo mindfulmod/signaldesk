@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "ea861cbc-590c-44f0-8172-a4647bd41cce",
-  "generatedAt": "2026-12-24T12:46:08.463Z",
-  "sourceCheckedAt": "2026-12-24T12:46:08.463Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/51587860668",
+  "collectionId": "dceb3fe2-b318-4274-9a9e-9ec4596df70c",
+  "generatedAt": "2026-12-24T22:10:14.611Z",
+  "sourceCheckedAt": "2026-12-24T22:10:14.611Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/51675841834",
   "documents": [
     {
       "id": "00c0a04d8debbc7a98f78cd8",
@@ -135951,40 +135951,6 @@
       "verification": "unreviewed"
     },
     {
-      "id": "e33b858ae342ae0761ba93eb",
-      "sourceId": "nature-research",
-      "url": "https://www.nature.com/articles/s41586-026-11156-5",
-      "title": "The deep Earth origin of the Great Unconformity",
-      "excerpt": null,
-      "owner": "Nature",
-      "tier": "research",
-      "storyId": "8a84d5813a19d87e6b1914db",
-      "originalPublishedAt": "2026-11-04",
-      "linkedUrl": null,
-      "dateKind": "publication",
-      "engagement": null,
-      "firstSeenAt": "2026-11-05T13:28:11.396Z",
-      "announcementAt": "2026-11-04",
-      "researchPublishedAt": null,
-      "researchUrl": null,
-      "metadataOnly": true,
-      "themes": [],
-      "associatedThemes": [],
-      "filingItems": [],
-      "reportDate": null,
-      "acceptedAt": null,
-      "exhibitsIndexUrl": null,
-      "publishedAt": "2026-11-04",
-      "detectedAt": "2026-11-05T13:28:11.396Z",
-      "changeType": "new-document",
-      "previousId": null,
-      "previousExcerpt": null,
-      "previousTitle": null,
-      "discovery": true,
-      "headlineSignal": "Announcement / reporting",
-      "verification": "unreviewed"
-    },
-    {
       "id": "12996822f935959dd9b1e292",
       "sourceId": "sec-sldp",
       "url": "https://www.sec.gov/Archives/edgar/data/1844862/000110465926122310/sldp-20260930x10q.htm",
@@ -136127,6 +136093,43 @@
       "previousTitle": null,
       "discovery": true,
       "headlineSignal": "Announcement / reporting",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "1d2978ee7bcce479876fe83c",
+      "sourceId": "bmw-news",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-begins-series-production-of-gen6-high-voltage-batteries-in-shenyang/",
+      "title": "BMW GROUP BEGINS SERIES PRODUCTION OF GEN6 HIGH-VOLTAGE BATTERIES IN SHENYANG",
+      "excerpt": null,
+      "owner": "BMW",
+      "tier": "customer",
+      "storyId": "68d2837b76bc2f304ace08f7",
+      "originalPublishedAt": "2026-10-15T06:00:00.000Z",
+      "linkedUrl": null,
+      "dateKind": "publication",
+      "engagement": null,
+      "firstSeenAt": "2026-11-02T16:53:00.446Z",
+      "announcementAt": "2026-10-15T06:00:00.000Z",
+      "researchPublishedAt": null,
+      "researchUrl": null,
+      "metadataOnly": true,
+      "themes": [],
+      "associatedThemes": [
+        "solid-state-batteries"
+      ],
+      "filingItems": [],
+      "reportDate": null,
+      "acceptedAt": null,
+      "exhibitsIndexUrl": null,
+      "publishedAt": "2026-10-15T06:00:00.000Z",
+      "detectedAt": "2026-11-02T16:53:00.446Z",
+      "changeType": "baseline",
+      "previousId": null,
+      "restoredFromArchive": true,
+      "previousExcerpt": null,
+      "previousTitle": null,
+      "discovery": false,
+      "headlineSignal": "Deployment language",
       "verification": "unreviewed"
     },
     {
@@ -217182,7 +217185,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-24T12:46:08.463Z",
+    "generatedAt": "2026-12-24T22:10:14.611Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -219991,7 +219994,7 @@
           "6c021d52d27b2d96c5b128fb",
           "a8e97e7cb890798869f5fc8e"
         ],
-        "documentCount": 1948,
+        "documentCount": 1908,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -220425,7 +220428,6 @@
       "118b834a9c597db3a3aa2aeb",
       "675fd278e858d151e4ccb2bc",
       "1953f743ae18784fdbe77434",
-      "5ff49bb5330763aaa44033cc",
       "4a8c85575d77c07aec7db73d",
       "299ca5283f423c63f198bf0e",
       "c3141a8baa52fe266e80f2c6",
@@ -220465,7 +220467,6 @@
       "39b7e97cbcb8d8aff3915b66",
       "999ae350d36e4ee836163f0a",
       "93bc93aa4c2b7646d6b4ae64",
-      "d41c55d74f43710eceae430c",
       "a6c3ba3e045943c0512d04d3",
       "bee614c75d5186c1827f23c9",
       "aa9c447009a4ef290ae0ef72",
@@ -220534,9 +220535,11 @@
       "b597e81acff9b34602f5d6d5",
       "214c7420b4407c1c9fa09cc0",
       "0b7318655fcb967710d3d939",
-      "29fa6357da2956fa98948b1d"
+      "29fa6357da2956fa98948b1d",
+      "b95f4d0ebf5b6af2fa47484c",
+      "5fdb8e7ab726f6f0552d795f"
     ],
-    "unmatchedDocuments": 952,
+    "unmatchedDocuments": 893,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -220608,7 +220611,7 @@
           "Hacker News"
         ],
         "recentDocuments": 3,
-        "priorDocuments": 5,
+        "priorDocuments": 4,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -221349,7 +221352,7 @@
           "Hacker News"
         ],
         "recentDocuments": 3,
-        "priorDocuments": 5,
+        "priorDocuments": 4,
         "momentumPercent": null,
         "status": "Single-owner lead",
         "evidenceTypes": [
@@ -224946,13 +224949,13 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1948,
-    "comparableDays": 26,
+    "datedDocuments": 1908,
+    "comparableDays": 27,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
     "totalSources": 24,
-    "readableSources": 19,
+    "readableSources": 20,
     "companies": 8
   }
 }
