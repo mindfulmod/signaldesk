@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:09:01.806Z",
+  "generatedAt": "2026-12-24T12:46:08.463Z",
   "sources": {
     "tmobile-network": {
       "id": "tmobile-network",
@@ -165,12 +165,12 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"qs-news\",\"https://ir.quantumscape.com/news-events/news-releases\",\"html\",\"links\",[\"ir.quantumscape.com\"],[\"quantumscape\"],\"/news-releases/news-release-details/\",null,false,false,\"QuantumScape\",\"QuantumScape news releases\",[\"solid-state-batteries\"],\"company\",false]",
       "status": "error",
-      "lastAttemptAt": "2026-12-23T22:09:01.806Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
       "lastSuccessAt": "2026-12-15T08:55:05.463Z",
       "baselineAt": "2026-11-15T12:56:36.411Z",
       "lastChangedAt": null,
-      "nextAttemptAt": "2026-12-24T04:09:01.806Z",
-      "failureStreak": 17,
+      "nextAttemptAt": "2026-12-24T18:46:08.463Z",
+      "failureStreak": 18,
       "error": "HTTP 403",
       "fingerprint": "ab15f647f2be54228020690a6dee95f05c6b3b94792fbe89ec3e821479bd8f91",
       "items": [
@@ -247,8 +247,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"toyota-news\",\"https://global.toyota/en/newsroom/\",\"html\",\"links\",[\"global.toyota\"],[\"batteries\",\"battery\",\"idemitsu\",\"solid-state\"],\"/en/newsroom/.*\\\\.html\",null,false,false,\"Toyota\",\"Toyota global newsroom\",[\"solid-state-batteries\"],\"company\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": null,
       "nextAttemptAt": null,
@@ -275,14 +275,14 @@
       "sourceUrl": "https://newsroom.bmwgroup.com/global/tagfeed/en/tags/focus_news",
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"bmw-news\",\"https://newsroom.bmwgroup.com/global/tagfeed/en/tags/focus_news\",\"rss\",\"links\",[\"newsroom.bmwgroup.com\"],[\"batteries\",\"battery\",\"solid power\",\"solid-state\"],null,null,false,true,\"BMW\",\"BMW selected newsroom releases\",[\"solid-state-batteries\"],\"customer\",false]",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
+      "status": "error",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
       "lastSuccessAt": "2026-12-23T12:39:09.685Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-10T21:18:10.901Z",
-      "nextAttemptAt": null,
-      "failureStreak": 0,
-      "error": null,
+      "nextAttemptAt": "2026-12-24T13:46:08.463Z",
+      "failureStreak": 1,
+      "error": "Expected RSS/Atom, not an HTML error page",
       "fingerprint": "762bc9513b70a47138d166ceeedfccac63fe47356f16b68a98c12eaa1c8f3a0e",
       "items": [
         {
@@ -341,7 +341,8 @@
       "researchPublishedAt": null,
       "title": "BMW selected newsroom releases",
       "etag": null,
-      "lastModified": null
+      "lastModified": null,
+      "attemptContract": "[1,5,\"bmw-news\",\"https://newsroom.bmwgroup.com/global/tagfeed/en/tags/focus_news\",\"rss\",\"links\",[\"newsroom.bmwgroup.com\"],[\"batteries\",\"battery\",\"solid power\",\"solid-state\"],null,null,false,true,\"BMW\",\"BMW selected newsroom releases\",[\"solid-state-batteries\"],\"customer\",false]"
     },
     "rogers-service": {
       "id": "rogers-service",
@@ -349,8 +350,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"rogers-service\",\"https://www.rogers.com/mobility/satellite\",\"html\",\"page\",[\"www.rogers.com\"],[\"satellite\"],null,null,false,false,\"Rogers\",\"Rogers Satellite capabilities\",[\"satellite-phones\"],\"product\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-09T07:53:47.012Z",
       "nextAttemptAt": null,
@@ -381,7 +382,7 @@
       "researchUrl": null,
       "researchPublishedAt": null,
       "title": "Satellite-to-Mobile messaging and satellite-ready apps - Rogers",
-      "etag": "W/\"2a194-zYp7icfydKShV2Hrr2X4pd+mO8A\"",
+      "etag": "W/\"2a17a-HbeOvBsg9Lg7R8/1SPU/B6l4jtA\"",
       "lastModified": null
     },
     "meta-news": {
@@ -390,8 +391,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"meta-news\",\"https://about.fb.com/news/feed/\",\"rss\",\"links\",[\"about.fb.com\"],[\"glasses\",\"wearable\"],null,null,false,false,\"Meta\",\"Meta newsroom\",[\"ai-glasses\"],\"company\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-19T10:58:40.776Z",
       "nextAttemptAt": null,
@@ -432,8 +433,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"microsoft-news\",\"https://blogs.microsoft.com/feed/\",\"rss\",\"links\",[\"blogs.microsoft.com\"],[\"agent\",\"copilot\",\"work\"],null,null,false,false,\"Microsoft\",\"Microsoft company blog\",[\"ai-work\"],\"company\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-11-13T13:24:50.482Z",
       "nextAttemptAt": null,
@@ -495,8 +496,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"waymo-news\",\"https://waymo.com/blog/\",\"html\",\"links\",[\"waymo.com\"],[],\"/blog/20[0-9]{2}/\",null,true,false,\"Waymo\",\"Waymo newsroom\",[\"robotaxis\"],\"company\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-23T12:39:09.685Z",
       "nextAttemptAt": null,
@@ -570,15 +571,28 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"fcc-releases\",\"https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss\",\"rss\",\"links\",[\"api2.fcc.gov\",\"docs.fcc.gov\",\"www.fcc.gov\"],[\"satellite\",\"spacemobile\",\"spacex\",\"supplemental coverage\"],null,null,false,false,\"FCC\",\"FCC releases\",[\"satellite-phones\"],\"regulator\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
-      "lastChangedAt": "2026-12-22T12:57:02.696Z",
+      "lastChangedAt": "2026-12-24T12:46:08.463Z",
       "nextAttemptAt": null,
       "failureStreak": 0,
       "error": null,
-      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "items": [],
+      "fingerprint": "8de92e86b1d4a9bd54962b70c9abce4d8789494318d1eb063c5aab510e954b7c",
+      "items": [
+        {
+          "url": "https://www.fcc.gov/edoc/428608",
+          "title": "Satellite Communications Services - SES",
+          "excerpt": ".",
+          "publishedAt": null
+        },
+        {
+          "url": "https://www.fcc.gov/edoc/428610",
+          "title": "Satellite Communications Services - SES",
+          "excerpt": ".",
+          "publishedAt": null
+        }
+      ],
       "seenLinks": [
         "https://www.fcc.gov/edoc/425765",
         "https://www.fcc.gov/edoc/425768",
@@ -629,11 +643,13 @@
         "https://www.fcc.gov/edoc/428424",
         "https://www.fcc.gov/edoc/428398",
         "https://www.fcc.gov/edoc/428459",
-        "https://www.fcc.gov/edoc/428500"
+        "https://www.fcc.gov/edoc/428500",
+        "https://www.fcc.gov/edoc/428608",
+        "https://www.fcc.gov/edoc/428610"
       ],
-      "matchedItems": 0,
+      "matchedItems": 2,
       "datedItems": 0,
-      "extractedEntries": 17,
+      "extractedEntries": 26,
       "newestPublicationAt": null,
       "excerpt": null,
       "publishedAt": null,
@@ -650,8 +666,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"nsf-research\",\"https://www.nsf.gov/rss/rss_www_news.xml\",\"rss\",\"links\",[\"nsf.gov\",\"www.nsf.gov\"],[],null,null,false,false,\"NSF\",\"NSF research news\",[],\"research\",true]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-15T08:55:05.463Z",
       "nextAttemptAt": null,
@@ -794,8 +810,8 @@
       "researchUrl": null,
       "researchPublishedAt": null,
       "title": "NSF research news",
-      "etag": "\"1798012452-gzip\"",
-      "lastModified": "Wed, 23 Dec 2026 07:54:12 GMT"
+      "etag": "\"1798099192-gzip\"",
+      "lastModified": "Thu, 24 Dec 2026 07:59:52 GMT"
     },
     "nature-research": {
       "id": "nature-research",
@@ -803,18 +819,66 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"nature-research\",\"https://www.nature.com/nature.rss\",\"rss\",\"links\",[\"nature.com\",\"www.nature.com\"],[],null,null,false,false,\"Nature\",\"Nature research and news\",[],\"research\",true]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
-      "lastChangedAt": "2026-12-23T12:39:09.685Z",
+      "lastChangedAt": "2026-12-24T12:46:08.463Z",
       "nextAttemptAt": null,
       "failureStreak": 0,
       "error": null,
-      "fingerprint": "5ea6f5e391acd808f9f441c5e08397b8b029cc6f2d5d5a5e31bd224044a71df9",
+      "fingerprint": "ebf1d1437feabaa8deebe310cc1474a12358d60d798a03a72e3857f039e40293",
       "items": [
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11564-7",
+          "title": "Defective human somitogenesis in the absence of HOX genes",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03609-8",
+          "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03946-8",
+          "title": "Robotic telesurgery brings surgical expertise across continents",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-04093-w",
+          "title": "Improving our historical record",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-04180-y",
+          "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
         {
           "url": "https://www.nature.com/articles/d41586-026-04157-x",
           "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03871-w",
+          "title": "AI can use smartwatch signals to detect high blood pressure",
           "excerpt": "",
           "publishedAt": "2026-12-23"
         },
@@ -825,8 +889,122 @@
           "publishedAt": "2026-12-23"
         },
         {
+          "url": "https://www.nature.com/articles/d41586-026-04096-7",
+          "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03957-5",
+          "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03858-7",
+          "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11573-6",
+          "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
           "url": "https://www.nature.com/articles/d41586-026-04021-y",
           "title": "Lost in the machine: what AI still can’t translate",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03943-x",
+          "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03863-w",
+          "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03321-7",
+          "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11435-1",
+          "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11487-3",
+          "title": "Versatile photonic integration of modulation-free stabilized lasers",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11442-2",
+          "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11327-4",
+          "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11469-5",
+          "title": "A neural clock underlying an auditory memory",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "title": "Large language model use distorts the scientific record with hallucinated citations",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11429-z",
+          "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11460-0",
+          "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11481-9",
+          "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11451-1",
+          "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11420-8",
+          "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+          "excerpt": "",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-026-11456-w",
+          "title": "On-chip training and planning with cognitive maps on a memristive chip",
           "excerpt": "",
           "publishedAt": "2026-12-23"
         },
@@ -1097,168 +1275,6 @@
         {
           "url": "https://www.nature.com/articles/d41586-026-04137-1",
           "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04076-x",
-          "title": "Tyres on the road going round and round darken distant ice and snow",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03981-5",
-          "title": "How 3D printing could reduce humanity’s ‘material footprint’",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04043-6",
-          "title": "Why we need a science of selection",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03861-y",
-          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04138-0",
-          "title": "The Nature Podcast festive spectacular 2026",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04102-y",
-          "title": "Superconductors achieve temperature milestone after decades",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03687-8",
-          "title": "Electron ‘ripples’ used to image altermagnetism",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04159-9",
-          "title": "Daily briefing: What’s holding back CRISPR?",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04074-z",
-          "title": "Old blood stem cells act young again after a course of a natural peptide",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03701-z",
-          "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03857-8",
-          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03982-4",
-          "title": "The UN loses a science-focused leader at a time of peril",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04044-5",
-          "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04032-9",
-          "title": "How the oil crisis is reshaping the electric-vehicle transition",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04047-2",
-          "title": "Why science needs a new deal with technology companies",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03690-z",
-          "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04035-6",
-          "title": "The UN is in turmoil — here’s how that could harm science",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03936-w",
-          "title": "A mysterious mutational signature in humans arises from resolving DNA damage",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04052-5",
-          "title": "The moon’s errant thief",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04104-w",
-          "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03955-7",
-          "title": "Gene therapy improves signs of a severe genetic form of autism in animal models",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-03856-9",
-          "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/d41586-026-04111-x",
-          "title": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/s41586-026-11416-4",
-          "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/s41586-026-11390-x",
-          "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/s41586-026-11395-6",
-          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
-          "excerpt": "",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.nature.com/articles/s41586-026-11430-6",
-          "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
           "excerpt": "",
           "publishedAt": "2026-12-16"
         }
@@ -2346,7 +2362,34 @@
         "https://www.nature.com/articles/d41586-026-04105-9",
         "https://www.nature.com/articles/d41586-026-04021-y",
         "https://www.nature.com/articles/d41586-026-03729-1",
-        "https://www.nature.com/articles/d41586-026-03980-6"
+        "https://www.nature.com/articles/d41586-026-03980-6",
+        "https://www.nature.com/articles/d41586-026-03924-0",
+        "https://www.nature.com/articles/s41586-026-11569-2",
+        "https://www.nature.com/articles/s41586-026-11564-7",
+        "https://www.nature.com/articles/d41586-026-03609-8",
+        "https://www.nature.com/articles/d41586-026-03946-8",
+        "https://www.nature.com/articles/d41586-026-04093-w",
+        "https://www.nature.com/articles/d41586-026-04180-y",
+        "https://www.nature.com/articles/d41586-026-03871-w",
+        "https://www.nature.com/articles/d41586-026-04096-7",
+        "https://www.nature.com/articles/d41586-026-03957-5",
+        "https://www.nature.com/articles/d41586-026-03858-7",
+        "https://www.nature.com/articles/s41586-026-11573-6",
+        "https://www.nature.com/articles/d41586-026-03943-x",
+        "https://www.nature.com/articles/d41586-026-03863-w",
+        "https://www.nature.com/articles/d41586-026-03321-7",
+        "https://www.nature.com/articles/s41586-026-11435-1",
+        "https://www.nature.com/articles/s41586-026-11487-3",
+        "https://www.nature.com/articles/s41586-026-11442-2",
+        "https://www.nature.com/articles/s41586-026-11327-4",
+        "https://www.nature.com/articles/s41586-026-11469-5",
+        "https://www.nature.com/articles/s41586-026-11457-9",
+        "https://www.nature.com/articles/s41586-026-11429-z",
+        "https://www.nature.com/articles/s41586-026-11460-0",
+        "https://www.nature.com/articles/s41586-026-11481-9",
+        "https://www.nature.com/articles/s41586-026-11451-1",
+        "https://www.nature.com/articles/s41586-026-11420-8",
+        "https://www.nature.com/articles/s41586-026-11456-w"
       ],
       "matchedItems": 75,
       "datedItems": 75,
@@ -2358,7 +2401,7 @@
       "researchUrl": null,
       "researchPublishedAt": null,
       "title": "Nature research and news",
-      "etag": "\"192992e6b147eb5f5cf9958d433f73da\"",
+      "etag": "\"95a8ab8b6c455a3e62e1e1488d70b760\"",
       "lastModified": null
     },
     "sec-qs": {
@@ -2367,8 +2410,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-qs\",\"https://data.sec.gov/submissions/CIK0001811414.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001811414\",false,false,\"QuantumScape\",\"QuantumScape SEC filings\",[\"solid-state-batteries\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": null,
       "nextAttemptAt": null,
@@ -2995,8 +3038,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-sldp\",\"https://data.sec.gov/submissions/CIK0001844862.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001844862\",false,false,\"Solid Power\",\"Solid Power SEC filings\",[\"solid-state-batteries\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-12T08:56:39.604Z",
       "nextAttemptAt": null,
@@ -3642,8 +3685,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-tm\",\"https://data.sec.gov/submissions/CIK0001094517.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001094517\",false,false,\"Toyota\",\"Toyota SEC filings\",[\"solid-state-batteries\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-09T07:53:47.012Z",
       "nextAttemptAt": null,
@@ -4198,8 +4241,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-tmus\",\"https://data.sec.gov/submissions/CIK0001283699.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001283699\",false,false,\"T-Mobile US\",\"T-Mobile US SEC filings\",[\"satellite-phones\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-09T07:53:47.012Z",
       "nextAttemptAt": null,
@@ -4827,7 +4870,7 @@
       ],
       "matchedItems": 40,
       "datedItems": 40,
-      "extractedEntries": 1000,
+      "extractedEntries": 1001,
       "newestPublicationAt": "2026-12-08",
       "excerpt": null,
       "publishedAt": null,
@@ -4844,8 +4887,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-asts\",\"https://data.sec.gov/submissions/CIK0001780312.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001780312\",false,false,\"AST SpaceMobile\",\"AST SpaceMobile SEC filings\",[\"satellite-phones\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-19T10:58:40.776Z",
       "nextAttemptAt": null,
@@ -5528,8 +5571,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-meta\",\"https://data.sec.gov/submissions/CIK0001326801.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001326801\",false,false,\"Meta Platforms\",\"Meta Platforms SEC filings\",[\"ai-glasses\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-09T07:53:47.012Z",
       "nextAttemptAt": null,
@@ -6117,7 +6160,7 @@
       ],
       "matchedItems": 38,
       "datedItems": 38,
-      "extractedEntries": 1000,
+      "extractedEntries": 1001,
       "newestPublicationAt": "2026-12-08",
       "excerpt": null,
       "publishedAt": null,
@@ -6134,8 +6177,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-msft\",\"https://data.sec.gov/submissions/CIK0000789019.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0000789019\",false,false,\"Microsoft\",\"Microsoft SEC filings\",[\"ai-work\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-10T21:18:10.901Z",
       "nextAttemptAt": null,
@@ -6773,8 +6816,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"sec-googl\",\"https://data.sec.gov/submissions/CIK0001652044.json\",\"sec\",\"links\",[\"data.sec.gov\",\"www.sec.gov\"],[],null,\"0001652044\",false,false,\"Alphabet\",\"Alphabet SEC filings\",[\"robotaxis\"],\"filing\",false]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-11-25T16:00:31.907Z",
       "nextAttemptAt": null,
@@ -7422,15 +7465,39 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"mit-research\",\"https://news.mit.edu/rss/research\",\"rss\",\"links\",[\"news.mit.edu\"],[],null,null,false,true,\"MIT\",\"MIT News · all research\",[],\"research\",true]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
-      "lastChangedAt": "2026-12-23T12:39:09.685Z",
+      "lastChangedAt": "2026-12-24T12:46:08.463Z",
       "nextAttemptAt": null,
       "failureStreak": 0,
       "error": null,
-      "fingerprint": "8969399dbf49f19ca0dafd506a31551ae3d5361b58c548433aefafe5b600ce34",
+      "fingerprint": "2e0f352807022245f31d57ddd7815c8740343276e0e3327308f903d05c59f817",
       "items": [
+        {
+          "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+          "title": "MIT engineers turn plastic waste into food ingredients",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T10:00:00.000Z"
+        },
+        {
+          "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+          "title": "Wage inequality among members hinders unions",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T05:00:00.000Z"
+        },
+        {
+          "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+          "title": "Physicists use light to “see” an atom, without actually illuminating it",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T17:30:00.000Z"
+        },
+        {
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+          "title": "Study may explain how the adult brain can learn new information quickly",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T16:00:00.000Z"
+        },
         {
           "url": "https://news.mit.edu/2026/mit-top-research-stories-1222",
           "title": "The top 10 MIT discoveries of 2026",
@@ -7600,12 +7667,6 @@
           "publishedAt": "2026-12-01T05:00:00.000Z"
         },
         {
-          "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
-          "title": "Sound intuition",
-          "excerpt": "",
-          "publishedAt": "2026-11-30T21:00:00.000Z"
-        },
-        {
           "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
           "title": "A new model helps AI and humans team up effectively",
           "excerpt": "",
@@ -7712,24 +7773,6 @@
           "title": "New research could lead to faster, trustworthy AI models for climate prediction",
           "excerpt": "",
           "publishedAt": "2026-11-12T05:00:00.000Z"
-        },
-        {
-          "url": "https://news.mit.edu/2026/engineers-design-stronger-resilient-nature-inspired-metamaterials-1111",
-          "title": "Inspired by networks found in nature, engineers design stronger, more resilient “metamaterials”",
-          "excerpt": "",
-          "publishedAt": "2026-11-11T16:00:00.000Z"
-        },
-        {
-          "url": "https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110",
-          "title": "MIT-led team receives funding to develop next-generation alternatives to modern weed killers",
-          "excerpt": "",
-          "publishedAt": "2026-11-10T05:00:00.000Z"
-        },
-        {
-          "url": "https://news.mit.edu/2026/postcolonial-ghana-fresh-start-not-blank-slate-1110",
-          "title": "In postcolonial Ghana, a fresh start but not a blank slate",
-          "excerpt": "",
-          "publishedAt": "2026-11-10T05:00:00.000Z"
         }
       ],
       "seenLinks": [
@@ -7879,20 +7922,24 @@
         "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
         "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
         "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
-        "https://news.mit.edu/2026/mit-top-research-stories-1222"
+        "https://news.mit.edu/2026/mit-top-research-stories-1222",
+        "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+        "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+        "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+        "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
       ],
       "matchedItems": 50,
       "datedItems": 50,
       "extractedEntries": 50,
-      "newestPublicationAt": "2026-12-22T15:00:00.000Z",
+      "newestPublicationAt": "2026-12-24T10:00:00.000Z",
       "excerpt": null,
       "publishedAt": null,
       "announcementAt": null,
       "researchUrl": null,
       "researchPublishedAt": null,
       "title": "MIT News · all research",
-      "etag": "\"1798029507\"",
-      "lastModified": "Wed, 23 Dec 2026 12:38:27 GMT"
+      "etag": "\"1798114885\"",
+      "lastModified": "Thu, 24 Dec 2026 12:21:25 GMT"
     },
     "nist-research": {
       "id": "nist-research",
@@ -7900,8 +7947,8 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"nist-research\",\"https://www.nist.gov/news-events/news/rss.xml\",\"rss\",\"links\",[\"www.nist.gov\"],[],null,null,false,false,\"NIST\",\"NIST research & standards\",[],\"research\",true]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": "2026-12-19T10:58:40.776Z",
       "nextAttemptAt": null,
@@ -8212,8 +8259,8 @@
       "researchUrl": null,
       "researchPublishedAt": null,
       "title": "NIST research & standards",
-      "etag": "\"1798029072-gzip\"",
-      "lastModified": "Wed, 23 Dec 2026 12:31:12 GMT"
+      "etag": "\"1798115463-gzip\"",
+      "lastModified": "Thu, 24 Dec 2026 12:31:03 GMT"
     },
     "hn-discovery": {
       "id": "hn-discovery",
@@ -8221,91 +8268,650 @@
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"hn-discovery\",\"https://hacker-news.firebaseio.com/v0/topstories.json\",\"hn\",\"links\",[\"hacker-news.firebaseio.com\",\"news.ycombinator.com\"],[],null,null,false,false,\"Hacker News\",\"Hacker News · open discovery\",[],\"community\",true]",
       "status": "ok",
-      "lastAttemptAt": "2026-12-23T12:39:09.685Z",
-      "lastSuccessAt": "2026-12-23T12:39:09.685Z",
+      "lastAttemptAt": "2026-12-24T12:46:08.463Z",
+      "lastSuccessAt": "2026-12-24T12:46:08.463Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
-      "lastChangedAt": "2026-12-23T12:39:09.685Z",
+      "lastChangedAt": "2026-12-24T12:46:08.463Z",
       "nextAttemptAt": null,
       "failureStreak": 0,
       "error": null,
-      "fingerprint": "8ea144a08d85fcba9d6f64b5c437a23abe7f987cbccb643d42a70c959d5f9fb9",
+      "fingerprint": "8ada41e57881e744a17992efaf806438d9514faa536ac4a736f3fbe4c8486a08",
       "items": [
         {
-          "url": "https://news.ycombinator.com/item?id=51022234",
-          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "url": "https://news.ycombinator.com/item?id=51036878",
+          "title": "The rules of the internet are made by people who show up. You should show up",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:37:37.000Z",
+          "publishedAt": "2026-12-24T12:43:57.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "linkedUrl": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
           "engagement": {
-            "points": 1,
+            "points": 2,
             "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022230",
-          "title": "Chopstick-RL: open RL environment for Starship booster recovery",
+          "url": "https://news.ycombinator.com/item?id=51036856",
+          "title": "You Should Try Open Models",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:37:27.000Z",
+          "publishedAt": "2026-12-24T12:41:53.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/darshi1337/chopstick-rl",
+          "linkedUrl": "https://philuvarov.io/open-models/",
           "engagement": {
             "points": 1,
             "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022226",
-          "title": "Using Google Procedural graphs for SRE incident management",
+          "url": "https://news.ycombinator.com/item?id=51036842",
+          "title": "Laws of Tech: Commoditize Your Complement",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:37:14.000Z",
+          "publishedAt": "2026-12-24T12:40:55.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/polya20/opspg",
+          "linkedUrl": "https://gwern.net/complement",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036839",
+          "title": "Show HN: Ironpulse: Orbital Survivor – A browser-based sci-fi action roguelite",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:40:36.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://playgama.com/sandbox/game/cn6wjh63irfry5",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036838",
+          "title": "Show HN: ISA-Check – Catch x86 AVX2/BMI2 Sigill Leaks in CI (Rust)",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:40:35.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/master4824/isa-check",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036834",
+          "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:40:15.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036833",
+          "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:40:07.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://opennoe.com/",
           "engagement": {
             "points": 1,
             "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022222",
-          "title": "Companies Race to Make Their Cochlear Implants Invisible",
+          "url": "https://news.ycombinator.com/item?id=51036761",
+          "title": "Show HN: PlaybookCanvas – Flag football play designer and exact-size PDF cards",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:36:47.000Z",
+          "publishedAt": "2026-12-24T12:34:02.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+          "linkedUrl": "https://playbookcanvas.com/",
           "engagement": {
             "points": 1,
             "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022214",
-          "title": "Man fined €150 for early alarm clock in Austria",
+          "url": "https://news.ycombinator.com/item?id=51036732",
+          "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:36:04.000Z",
+          "publishedAt": "2026-12-24T12:30:43.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://www.bbc.com/news/articles/c65yy50xly3lo",
+          "linkedUrl": "https://www.vulture.com/article/harry-potter-fans-are-using-ai-to-make-their-own-hogwarts.html",
           "engagement": {
-            "points": 1,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 2,
+            "comments": 1,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022211",
-          "title": "China's Memory-Chip Makers Will Take on the World in 2027",
+          "url": "https://news.ycombinator.com/item?id=51036696",
+          "title": "Show HN: The EYE – Citation-verified research matrices and prompt-built apps",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:35:56.000Z",
+          "publishedAt": "2026-12-24T12:28:01.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://spectrum.ieee.org/chinese-memory-industry",
+          "linkedUrl": "https://app.anagumai.com/",
           "engagement": {
             "points": 1,
             "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036693",
+          "title": "WebRTC desktop streaming that fits on a floppy",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:27:54.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/LewisOrton/tailremote",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036672",
+          "title": "Spotify Appears to Be Down",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:26:01.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://isitdownrightnow.app/services/spotify/",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036653",
+          "title": "How A.I. Is Reshaping the Corporate Org Chart",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:24:01.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036649",
+          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:23:51.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+          "engagement": {
+            "points": 2,
+            "comments": 1,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036639",
+          "title": "Logic puzzles, new ones every day (no ads, no account)",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:23:11.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://justpuzzles.app/",
+          "engagement": {
+            "points": 1,
+            "comments": 1,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036624",
+          "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:21:50.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/pg83/str",
+          "engagement": {
+            "points": 1,
+            "comments": 1,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036609",
+          "title": "WJb v2",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:20:34.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.google.com/search?q=wjb+v2",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036606",
+          "title": "Advent of Code 2026 in TinyAPL Day 1 [video]",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:20:17.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.youtube.com/watch?v=BlNgUoj-T7o",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036562",
+          "title": "Cake Stack Puzzle – Can you fill the box with just one cut?",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:15:48.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.dailydle.org/play/cake-stack-puzzle",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036559",
+          "title": "I've made a Gameboy Color (and iOS and Android) game about my corgi – Toast",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T12:15:42.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://toastthegame.com/",
+          "engagement": {
+            "points": 1,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036380",
+          "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:58:29.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://thewingthewong.github.io/shredproof/web/",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036342",
+          "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:54:08.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://joshhummel.com/blog/mfvp/",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036267",
+          "title": "Meta Glasses Banned in the Netherlands",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:45:46.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "engagement": {
+            "points": 114,
+            "comments": 14,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036197",
+          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:35:41.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "engagement": {
+            "points": 146,
+            "comments": 40,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036182",
+          "title": "Show HN: Tambour – Machine embroidery digitizing studio in Rust and WebAssembly",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:34:22.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://tambourstitch.com/",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036170",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:33:09.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "engagement": {
+            "points": 173,
+            "comments": 116,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036136",
+          "title": "Sale of Meta glasses banned in the Netherlands",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:28:35.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+          "engagement": {
+            "points": 11,
+            "comments": 5,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51036098",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:23:22.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "engagement": {
+            "points": 91,
+            "comments": 55,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035998",
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T11:07:04.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://mackgrenfell.com/berlin-wall",
+          "engagement": {
+            "points": 40,
+            "comments": 24,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035851",
+          "title": "Show HN: A fake CUPS printer that sends data (image or PDF) to ChatGPT",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T10:43:16.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/alfanick/gpt-printer",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035792",
+          "title": "Show HN: Relais, all agent sessions in one browser tab",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T10:36:11.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/DimitriBouriez/relais",
+          "engagement": {
+            "points": 2,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035653",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T10:20:46.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "engagement": {
+            "points": 46,
+            "comments": 30,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035139",
+          "title": "Show HN: Hemopty, a Terminal Written in Blood",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T09:07:29.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/nathbns/hemopty",
+          "engagement": {
+            "points": 3,
+            "comments": 0,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51034783",
+          "title": "Samsung moves SmartThings API access behind paywall",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T08:12:25.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "engagement": {
+            "points": 101,
+            "comments": 28,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51034426",
+          "title": "Derek Lowe: A Clinical Trial Nightmare",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T07:18:00.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+          "engagement": {
+            "points": 63,
+            "comments": 14,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51033885",
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T06:01:58.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.fermionresearch.com/research/neutrino-2/",
+          "engagement": {
+            "points": 449,
+            "comments": 206,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51032133",
+          "title": "A sonnet for another machine",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T02:13:48.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "engagement": {
+            "points": 403,
+            "comments": 397,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51031812",
+          "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+          "excerpt": "",
+          "publishedAt": "2026-12-24T01:38:28.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": null,
+          "engagement": {
+            "points": 181,
+            "comments": 83,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51030873",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T23:53:32.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "engagement": {
+            "points": 530,
+            "comments": 253,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51030851",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T23:51:07.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://devin.ai/blog/neon-vs-opus",
+          "engagement": {
+            "points": 395,
+            "comments": 140,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51029028",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T21:18:15.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "engagement": {
+            "points": 230,
+            "comments": 124,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51028871",
+          "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T21:04:41.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+          "engagement": {
+            "points": 141,
+            "comments": 51,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51028780",
+          "title": "Paged Out Issue #10 [pdf]",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T20:57:30.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "engagement": {
+            "points": 264,
+            "comments": 27,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51028154",
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T20:02:11.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": null,
+          "engagement": {
+            "points": 197,
+            "comments": 49,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T17:46:50.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "engagement": {
+            "points": 454,
+            "comments": 212,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51025885",
+          "title": "Shellvetica",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T17:13:48.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://eieio.games/shellvetica/",
+          "engagement": {
+            "points": 1181,
+            "comments": 155,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51025260",
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T16:29:20.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "engagement": {
+            "points": 381,
+            "comments": 144,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51023313",
+          "title": "Projecting on Blankness about Death",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T14:13:58.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://www.oaklandreviewofbooks.org/projecting-on-blankness-about-death/",
+          "engagement": {
+            "points": 5,
+            "comments": 1,
+            "observedAt": "2026-12-24T12:46:11.993Z"
+          }
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "excerpt": "",
+          "publishedAt": "2026-12-23T13:43:24.000Z",
+          "dateKind": "community-submission",
+          "linkedUrl": "https://github.com/erfanzar/inferrex",
+          "engagement": {
+            "points": 322,
+            "comments": 97,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
@@ -8316,693 +8922,104 @@
           "dateKind": "community-submission",
           "linkedUrl": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
           "engagement": {
-            "points": 1,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 59,
+            "comments": 34,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022203",
-          "title": "The Gulf's Answer to Palantir",
+          "url": "https://news.ycombinator.com/item?id=51018338",
+          "title": "Phantom of Heilbronn",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:35:06.000Z",
+          "publishedAt": "2026-12-23T04:22:38.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://www.thebureauinvestigates.com/stories/2026-12-10/presight-inside-the-gulfs-answer-to-palantir",
+          "linkedUrl": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
           "engagement": {
-            "points": 1,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 31,
+            "comments": 6,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022195",
-          "title": "Ironically unprintable layout of Material Design 3 site",
+          "url": "https://news.ycombinator.com/item?id=51016384",
+          "title": "ChromaType: Syntax Highlighting Baked into the Font",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:34:07.000Z",
+          "publishedAt": "2026-12-23T00:25:44.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://m3.material.io/foundations",
+          "linkedUrl": "https://paulirish.github.io/chromatype/",
           "engagement": {
-            "points": 1,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 80,
+            "comments": 7,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022194",
-          "title": "The UK Web Archive: continuing our work behind the scenes",
+          "url": "https://news.ycombinator.com/item?id=51014394",
+          "title": "Ugly (But Fast) Dot Product",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:33:51.000Z",
+          "publishedAt": "2026-12-22T21:57:43.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "linkedUrl": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
           "engagement": {
-            "points": 3,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 74,
+            "comments": 18,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022177",
-          "title": "JZ: A JavaScript to WebAssembly Compiler",
+          "url": "https://news.ycombinator.com/item?id=51011477",
+          "title": "New Inkling Interaction Model",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:31:41.000Z",
+          "publishedAt": "2026-12-22T19:03:56.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://jz.js.org/",
+          "linkedUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
           "engagement": {
-            "points": 4,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 112,
+            "comments": 18,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51022152",
-          "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study",
+          "url": "https://news.ycombinator.com/item?id=51011192",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
           "excerpt": "",
-          "publishedAt": "2026-12-23T12:30:06.000Z",
+          "publishedAt": "2026-12-22T18:44:32.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://arxiv.org/abs/2611.33893",
-          "engagement": {
-            "points": 1,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51022129",
-          "title": "Salmon of Knowledge",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:29:01.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://en.wikipedia.org/wiki/Salmon_of_Knowledge",
-          "engagement": {
-            "points": 3,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51022107",
-          "title": "Easy Telescope Goto Setup",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:26:50.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://bogdan.nimblex.net/rockerstep/",
-          "engagement": {
-            "points": 2,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51022099",
-          "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:25:59.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/ianchitdas/Jade",
-          "engagement": {
-            "points": 2,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51022073",
-          "title": "China Warns of 'Silicon Curtain' as US Moves on Export Controls",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:23:38.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
-          "engagement": {
-            "points": 4,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51022035",
-          "title": "The NES was almost a home gambling system",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:20:55.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
-          "engagement": {
-            "points": 2,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021977",
-          "title": "When you can't speed up E2E tests: a case study",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:15:53.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://varoa.net/2026/12/21/when-you-cant-actually-speed-up-e2e-tests.html",
-          "engagement": {
-            "points": 2,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021962",
-          "title": "Show HN: Blood Verified (CI build tracker for Blood 0.0.19 repos)",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:14:17.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://awesome-blood.pages.dev/",
-          "engagement": {
-            "points": 1,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021960",
-          "title": "Building a Flying Whale",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T12:14:13.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://uzupan.com/projects/flying-whale/",
-          "engagement": {
-            "points": 5,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021826",
-          "title": "Show HN: Cubicles",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T11:58:33.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://karimmaassen.com/cubicles/",
-          "engagement": {
-            "points": 2,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021662",
-          "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T11:41:05.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-          "engagement": {
-            "points": 15,
-            "comments": 10,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021542",
-          "title": "Ask HN: What is your experience with DeepSeek harness?",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T11:29:39.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": null,
-          "engagement": {
-            "points": 28,
-            "comments": 16,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021237",
-          "title": "Show HN: Privacy first secret Santa, no email, no ads",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T10:51:15.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://secret-santa.ysebie.be/",
-          "engagement": {
-            "points": 4,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51021098",
-          "title": "How the Clipboard Works (2022)",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T10:34:21.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-          "engagement": {
-            "points": 20,
-            "comments": 2,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51020969",
-          "title": "Show HN: Local GTM environment with Claude Code built in",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T10:16:18.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.rowsurf.com/",
-          "engagement": {
-            "points": 2,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51020661",
-          "title": "The PhD System in Mathematics",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T09:36:47.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-          "engagement": {
-            "points": 56,
-            "comments": 25,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T08:57:45.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": null,
-          "engagement": {
-            "points": 165,
-            "comments": 93,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51020168",
-          "title": "Show HN: Rarewords – How rare is your voacbulary?",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T08:34:17.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://pzlgames.com/games/rarewords/",
-          "engagement": {
-            "points": 43,
-            "comments": 36,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019938",
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T08:07:08.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": null,
-          "engagement": {
-            "points": 538,
-            "comments": 193,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019777",
-          "title": "Microsoft's 1.4B Buildings",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T07:44:01.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "engagement": {
-            "points": 97,
-            "comments": 14,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019509",
-          "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T07:13:13.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/otthe/elda",
-          "engagement": {
-            "points": 33,
-            "comments": 12,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019482",
-          "title": "Baldur's Gate II",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T07:10:24.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-          "engagement": {
-            "points": 131,
-            "comments": 57,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019417",
-          "title": "Using GitHub from IPv6-only hosts",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T07:02:00.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+          "linkedUrl": "https://github.com/manurueda/dardo",
           "engagement": {
             "points": 90,
-            "comments": 42,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "comments": 41,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51019239",
-          "title": "Targeted model compression leads to compute multipliers",
+          "url": "https://news.ycombinator.com/item?id=51010247",
+          "title": "The PalmPilot was a software wonderland–no app store required",
           "excerpt": "",
-          "publishedAt": "2026-12-23T06:36:28.000Z",
+          "publishedAt": "2026-12-22T17:40:08.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+          "linkedUrl": "https://www.fastcompany.com/91648185/palmpilot-apps",
           "engagement": {
-            "points": 69,
-            "comments": 14,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 186,
+            "comments": 130,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         },
         {
-          "url": "https://news.ycombinator.com/item?id=51019176",
-          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://news.ycombinator.com/item?id=50999769",
+          "title": "We are entering the software singularity",
           "excerpt": "",
-          "publishedAt": "2026-12-23T06:27:34.000Z",
+          "publishedAt": "2026-12-22T00:22:44.000Z",
           "dateKind": "community-submission",
-          "linkedUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "linkedUrl": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
           "engagement": {
-            "points": 233,
-            "comments": 58,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51019090",
-          "title": "Happy Birthday, London Underground",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T06:14:19.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://plus.maths.org/happy-birthday-london-underground",
-          "engagement": {
-            "points": 59,
-            "comments": 38,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51018472",
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T04:44:21.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-          "engagement": {
-            "points": 240,
-            "comments": 20,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51017768",
-          "title": "The bitter lesson is still upon us",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T02:59:09.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-          "engagement": {
-            "points": 225,
-            "comments": 122,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51017713",
-          "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T02:52:30.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/plattegruber/kitbash-ui",
-          "engagement": {
-            "points": 25,
-            "comments": 3,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51017091",
-          "title": "Clint Eastwood has died",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T01:42:43.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-          "engagement": {
-            "points": 783,
-            "comments": 174,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T00:28:03.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": null,
-          "engagement": {
-            "points": 608,
-            "comments": 64,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51016173",
-          "title": "A woman who mapped the moon",
-          "excerpt": "",
-          "publishedAt": "2026-12-23T00:08:06.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-          "engagement": {
-            "points": 141,
-            "comments": 10,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51014479",
-          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T22:02:33.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://mistral.ai/pricing/",
-          "engagement": {
-            "points": 362,
-            "comments": 100,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51013015",
-          "title": "The Blood programming language",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T20:37:35.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/anomalyco/blood",
-          "engagement": {
-            "points": 527,
-            "comments": 265,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51012951",
-          "title": "Verified ZDR",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T20:33:31.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
-          "engagement": {
-            "points": 494,
-            "comments": 216,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51012156",
-          "title": "Starship Caught",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T19:46:26.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "engagement": {
-            "points": 1556,
-            "comments": 822,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51008888",
-          "title": "Tell HN: Upvote interesting stories on /newest",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T16:16:01.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": null,
-          "engagement": {
-            "points": 918,
-            "comments": 104,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51008586",
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T15:58:09.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://mistral.ai/news/mistral-discovery/",
-          "engagement": {
-            "points": 1519,
-            "comments": 311,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51008513",
-          "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T15:53:07.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://random.earth/",
-          "engagement": {
-            "points": 41,
-            "comments": 10,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51007158",
-          "title": "Show HN: A benchmark for Libc string/memory functions",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T14:25:01.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/ClickHouse/libcBench",
-          "engagement": {
-            "points": 25,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=51004801",
-          "title": "WebAssembly components define a canonical ABI for cross-language values",
-          "excerpt": "",
-          "publishedAt": "2026-12-22T10:58:09.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
-          "engagement": {
-            "points": 56,
-            "comments": 10,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=50999095",
-          "title": "Curling Particles – Procedural GPU Patterns",
-          "excerpt": "",
-          "publishedAt": "2026-12-21T23:23:01.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
-          "engagement": {
-            "points": 17,
-            "comments": 0,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=50990518",
-          "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-          "excerpt": "",
-          "publishedAt": "2026-12-21T13:45:26.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
-          "engagement": {
-            "points": 23,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
-          }
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=50935411",
-          "title": "Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera",
-          "excerpt": "",
-          "publishedAt": "2026-12-17T13:23:09.000Z",
-          "dateKind": "community-submission",
-          "linkedUrl": "https://github.com/walterjansma/umi-101",
-          "engagement": {
-            "points": 8,
-            "comments": 1,
-            "observedAt": "2026-12-23T12:39:13.758Z"
+            "points": 763,
+            "comments": 1106,
+            "observedAt": "2026-12-24T12:46:11.993Z"
           }
         }
       ],
       "seenLinks": [
-        "https://news.ycombinator.com/item?id=50079464",
-        "https://news.ycombinator.com/item?id=50079437",
-        "https://news.ycombinator.com/item?id=50079419",
-        "https://news.ycombinator.com/item?id=50079170",
-        "https://news.ycombinator.com/item?id=50079111",
-        "https://news.ycombinator.com/item?id=50078141",
-        "https://news.ycombinator.com/item?id=50077619",
-        "https://news.ycombinator.com/item?id=50077096",
-        "https://news.ycombinator.com/item?id=50077020",
-        "https://news.ycombinator.com/item?id=50075665",
-        "https://news.ycombinator.com/item?id=50074909",
-        "https://news.ycombinator.com/item?id=50074869",
-        "https://news.ycombinator.com/item?id=50073879",
-        "https://news.ycombinator.com/item?id=50073633",
-        "https://news.ycombinator.com/item?id=50073221",
-        "https://news.ycombinator.com/item?id=50072994",
-        "https://news.ycombinator.com/item?id=50072913",
-        "https://news.ycombinator.com/item?id=50072286",
-        "https://news.ycombinator.com/item?id=50072120",
-        "https://news.ycombinator.com/item?id=50071310",
-        "https://news.ycombinator.com/item?id=50071200",
-        "https://news.ycombinator.com/item?id=50071017",
-        "https://news.ycombinator.com/item?id=50070593",
-        "https://news.ycombinator.com/item?id=50070554",
-        "https://news.ycombinator.com/item?id=50070302",
-        "https://news.ycombinator.com/item?id=50070010",
-        "https://news.ycombinator.com/item?id=50069971",
-        "https://news.ycombinator.com/item?id=50069499",
-        "https://news.ycombinator.com/item?id=50069337",
-        "https://news.ycombinator.com/item?id=50068036",
-        "https://news.ycombinator.com/item?id=50067721",
-        "https://news.ycombinator.com/item?id=50061659",
-        "https://news.ycombinator.com/item?id=50059542",
-        "https://news.ycombinator.com/item?id=50058649",
-        "https://news.ycombinator.com/item?id=50054092",
-        "https://news.ycombinator.com/item?id=50081084",
-        "https://news.ycombinator.com/item?id=50081082",
-        "https://news.ycombinator.com/item?id=50081054",
-        "https://news.ycombinator.com/item?id=50081045",
-        "https://news.ycombinator.com/item?id=50081029",
-        "https://news.ycombinator.com/item?id=50080998",
-        "https://news.ycombinator.com/item?id=50080983",
-        "https://news.ycombinator.com/item?id=50080968",
-        "https://news.ycombinator.com/item?id=50080964",
-        "https://news.ycombinator.com/item?id=50080956",
-        "https://news.ycombinator.com/item?id=50080946",
-        "https://news.ycombinator.com/item?id=50080928",
-        "https://news.ycombinator.com/item?id=50080927",
-        "https://news.ycombinator.com/item?id=50080926",
-        "https://news.ycombinator.com/item?id=50080904",
-        "https://news.ycombinator.com/item?id=50080836",
-        "https://news.ycombinator.com/item?id=50080783",
-        "https://news.ycombinator.com/item?id=50080778",
-        "https://news.ycombinator.com/item?id=50080765",
-        "https://news.ycombinator.com/item?id=50080763",
-        "https://news.ycombinator.com/item?id=50080450",
         "https://news.ycombinator.com/item?id=50080275",
         "https://news.ycombinator.com/item?id=50080246",
         "https://news.ycombinator.com/item?id=50057612",
@@ -11946,12 +11963,68 @@
         "https://news.ycombinator.com/item?id=51004801",
         "https://news.ycombinator.com/item?id=50999095",
         "https://news.ycombinator.com/item?id=50990518",
-        "https://news.ycombinator.com/item?id=50935411"
+        "https://news.ycombinator.com/item?id=50935411",
+        "https://news.ycombinator.com/item?id=51036878",
+        "https://news.ycombinator.com/item?id=51036856",
+        "https://news.ycombinator.com/item?id=51036842",
+        "https://news.ycombinator.com/item?id=51036839",
+        "https://news.ycombinator.com/item?id=51036838",
+        "https://news.ycombinator.com/item?id=51036834",
+        "https://news.ycombinator.com/item?id=51036833",
+        "https://news.ycombinator.com/item?id=51036761",
+        "https://news.ycombinator.com/item?id=51036732",
+        "https://news.ycombinator.com/item?id=51036696",
+        "https://news.ycombinator.com/item?id=51036693",
+        "https://news.ycombinator.com/item?id=51036672",
+        "https://news.ycombinator.com/item?id=51036653",
+        "https://news.ycombinator.com/item?id=51036649",
+        "https://news.ycombinator.com/item?id=51036639",
+        "https://news.ycombinator.com/item?id=51036624",
+        "https://news.ycombinator.com/item?id=51036609",
+        "https://news.ycombinator.com/item?id=51036606",
+        "https://news.ycombinator.com/item?id=51036562",
+        "https://news.ycombinator.com/item?id=51036559",
+        "https://news.ycombinator.com/item?id=51036380",
+        "https://news.ycombinator.com/item?id=51036342",
+        "https://news.ycombinator.com/item?id=51036267",
+        "https://news.ycombinator.com/item?id=51036197",
+        "https://news.ycombinator.com/item?id=51036182",
+        "https://news.ycombinator.com/item?id=51036170",
+        "https://news.ycombinator.com/item?id=51036136",
+        "https://news.ycombinator.com/item?id=51036098",
+        "https://news.ycombinator.com/item?id=51035998",
+        "https://news.ycombinator.com/item?id=51035851",
+        "https://news.ycombinator.com/item?id=51035792",
+        "https://news.ycombinator.com/item?id=51035653",
+        "https://news.ycombinator.com/item?id=51035139",
+        "https://news.ycombinator.com/item?id=51034783",
+        "https://news.ycombinator.com/item?id=51034426",
+        "https://news.ycombinator.com/item?id=51033885",
+        "https://news.ycombinator.com/item?id=51032133",
+        "https://news.ycombinator.com/item?id=51031812",
+        "https://news.ycombinator.com/item?id=51030873",
+        "https://news.ycombinator.com/item?id=51030851",
+        "https://news.ycombinator.com/item?id=51029028",
+        "https://news.ycombinator.com/item?id=51028871",
+        "https://news.ycombinator.com/item?id=51028780",
+        "https://news.ycombinator.com/item?id=51028154",
+        "https://news.ycombinator.com/item?id=51026332",
+        "https://news.ycombinator.com/item?id=51025885",
+        "https://news.ycombinator.com/item?id=51025260",
+        "https://news.ycombinator.com/item?id=51023313",
+        "https://news.ycombinator.com/item?id=51022963",
+        "https://news.ycombinator.com/item?id=51018338",
+        "https://news.ycombinator.com/item?id=51016384",
+        "https://news.ycombinator.com/item?id=51014394",
+        "https://news.ycombinator.com/item?id=51011477",
+        "https://news.ycombinator.com/item?id=51011192",
+        "https://news.ycombinator.com/item?id=51010247",
+        "https://news.ycombinator.com/item?id=50999769"
       ],
-      "matchedItems": 55,
-      "datedItems": 55,
-      "extractedEntries": 55,
-      "newestPublicationAt": "2026-12-23T12:37:37.000Z",
+      "matchedItems": 57,
+      "datedItems": 57,
+      "extractedEntries": 58,
+      "newestPublicationAt": "2026-12-24T12:43:57.000Z",
       "excerpt": null,
       "publishedAt": null,
       "announcementAt": null,
@@ -11963,6 +12036,1078 @@
     }
   },
   "events": [
+    {
+      "id": "ca1234b69a78fe624eca3314",
+      "sourceId": "fcc-releases",
+      "themes": [
+        "satellite-phones"
+      ],
+      "owner": "FCC",
+      "kind": "new-link",
+      "title": "Satellite Communications Services - SES",
+      "url": "https://www.fcc.gov/edoc/428608",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": null,
+      "verification": "unreviewed"
+    },
+    {
+      "id": "6c984ed4ee77d6cf4e460100",
+      "sourceId": "fcc-releases",
+      "themes": [
+        "satellite-phones"
+      ],
+      "owner": "FCC",
+      "kind": "new-link",
+      "title": "Satellite Communications Services - SES",
+      "url": "https://www.fcc.gov/edoc/428610",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": null,
+      "verification": "unreviewed"
+    },
+    {
+      "id": "6effb7609f8506bedf71477c",
+      "sourceId": "mit-research",
+      "themes": [],
+      "owner": "MIT",
+      "kind": "new-link",
+      "title": "MIT engineers turn plastic waste into food ingredients",
+      "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d7d6d2719b27199528866c3a",
+      "sourceId": "mit-research",
+      "themes": [],
+      "owner": "MIT",
+      "kind": "new-link",
+      "title": "Wage inequality among members hinders unions",
+      "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "4fa6dc645dfb986a2e86b518",
+      "sourceId": "mit-research",
+      "themes": [],
+      "owner": "MIT",
+      "kind": "new-link",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T17:30:00.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "36f2f77c6d5a7a769b7a8109",
+      "sourceId": "mit-research",
+      "themes": [],
+      "owner": "MIT",
+      "kind": "new-link",
+      "title": "Study may explain how the adult brain can learn new information quickly",
+      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "70d1f8de0595281683d0bc3f",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "url": "https://www.nature.com/articles/d41586-026-03924-0",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "82289966eff95dd3015cd06e",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "url": "https://www.nature.com/articles/s41586-026-11569-2",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "79eec528fcb5dda090ae6300",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Defective human somitogenesis in the absence of HOX genes",
+      "url": "https://www.nature.com/articles/s41586-026-11564-7",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "3b2c7b493deb7444d84e2fd3",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "url": "https://www.nature.com/articles/d41586-026-03609-8",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "91f095aa641db2e9cad552dd",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "ad58ff3b2cad91516bf96263",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Improving our historical record",
+      "url": "https://www.nature.com/articles/d41586-026-04093-w",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "869cafc40520ad0884e193e7",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "url": "https://www.nature.com/articles/d41586-026-04180-y",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8d0a636f1fa32a65c228b413",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "AI can use smartwatch signals to detect high blood pressure",
+      "url": "https://www.nature.com/articles/d41586-026-03871-w",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "2c3e78d3fc0bb9a316bfb48e",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+      "url": "https://www.nature.com/articles/d41586-026-04096-7",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "c36da5e5da17ac4d3180bbc3",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "url": "https://www.nature.com/articles/d41586-026-03957-5",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b5c88786847666720bbb3297",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+      "url": "https://www.nature.com/articles/d41586-026-03858-7",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "963cb6351a053cd5c0a79143",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "url": "https://www.nature.com/articles/s41586-026-11573-6",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "cbb795071666375d4ab61511",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "url": "https://www.nature.com/articles/d41586-026-03943-x",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "567785e91593964628cc7288",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "url": "https://www.nature.com/articles/d41586-026-03863-w",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "a9d02c8c1ffc086a7048c605",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "url": "https://www.nature.com/articles/d41586-026-03321-7",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d0916b7fe7c266b63a607e4d",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "url": "https://www.nature.com/articles/s41586-026-11435-1",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "1a4674af103542f40be7f558",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Versatile photonic integration of modulation-free stabilized lasers",
+      "url": "https://www.nature.com/articles/s41586-026-11487-3",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "e110357d354cfd2a1e18094b",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+      "url": "https://www.nature.com/articles/s41586-026-11442-2",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "02511753c954902582440fd5",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+      "url": "https://www.nature.com/articles/s41586-026-11327-4",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b50a8dc3e3cb24b5c89f9c75",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "A neural clock underlying an auditory memory",
+      "url": "https://www.nature.com/articles/s41586-026-11469-5",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8f2d9c75062dc8398df01858",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Large language model use distorts the scientific record with hallucinated citations",
+      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "e6eebd4357aa904f88224029",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+      "url": "https://www.nature.com/articles/s41586-026-11429-z",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d580beb943fdf20873834755",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+      "url": "https://www.nature.com/articles/s41586-026-11460-0",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "059ec50e1bbfbacb45b36a9b",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+      "url": "https://www.nature.com/articles/s41586-026-11481-9",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8e7a450b5c234520a24b5993",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+      "url": "https://www.nature.com/articles/s41586-026-11451-1",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "49758b0654b3fadfe5261f45",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+      "url": "https://www.nature.com/articles/s41586-026-11420-8",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b4881333db12d72a9c8f30e5",
+      "sourceId": "nature-research",
+      "themes": [],
+      "owner": "Nature",
+      "kind": "new-link",
+      "title": "On-chip training and planning with cognitive maps on a memristive chip",
+      "url": "https://www.nature.com/articles/s41586-026-11456-w",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "4a40076c70e87d8b50218fa8",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "The rules of the internet are made by people who show up. You should show up",
+      "url": "https://news.ycombinator.com/item?id=51036878",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:43:57.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "74d3881b80d57a72b79a3828",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "You Should Try Open Models",
+      "url": "https://news.ycombinator.com/item?id=51036856",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:41:53.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "118d75e77a27fd44831affb8",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Laws of Tech: Commoditize Your Complement",
+      "url": "https://news.ycombinator.com/item?id=51036842",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:40:55.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "66855cd967d331f252e094a5",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Ironpulse: Orbital Survivor – A browser-based sci-fi action roguelite",
+      "url": "https://news.ycombinator.com/item?id=51036839",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:40:36.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "f232c3c9e07c6270adf715bd",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: ISA-Check – Catch x86 AVX2/BMI2 Sigill Leaks in CI (Rust)",
+      "url": "https://news.ycombinator.com/item?id=51036838",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:40:35.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "507fdb046a4493fb15df5604",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
+      "url": "https://news.ycombinator.com/item?id=51036834",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:40:15.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8a711ffe01b1986892b9d61e",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+      "url": "https://news.ycombinator.com/item?id=51036833",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:40:07.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8f7b43bb18727aa0cfbb3763",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: PlaybookCanvas – Flag football play designer and exact-size PDF cards",
+      "url": "https://news.ycombinator.com/item?id=51036761",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:34:02.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "72e7b25ded8a7a7dbe512142",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
+      "url": "https://news.ycombinator.com/item?id=51036732",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:30:43.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "c568c52bd800693d5ed036c3",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: The EYE – Citation-verified research matrices and prompt-built apps",
+      "url": "https://news.ycombinator.com/item?id=51036696",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:28:01.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "00354e7c2a9c07b4f4f0a2a1",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "WebRTC desktop streaming that fits on a floppy",
+      "url": "https://news.ycombinator.com/item?id=51036693",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:27:54.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "33e71b4b493ff7bfdb1f0b8e",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Spotify Appears to Be Down",
+      "url": "https://news.ycombinator.com/item?id=51036672",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:26:01.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "09335c560cda68f9ad650e5f",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "How A.I. Is Reshaping the Corporate Org Chart",
+      "url": "https://news.ycombinator.com/item?id=51036653",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:24:01.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "5df2d60011cee7d2ced225ed",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://news.ycombinator.com/item?id=51036649",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:23:51.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b5b718b546943170dae9a558",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Logic puzzles, new ones every day (no ads, no account)",
+      "url": "https://news.ycombinator.com/item?id=51036639",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:23:11.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "99f4b3ec614d2500ca50c5c3",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL",
+      "url": "https://news.ycombinator.com/item?id=51036624",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:21:50.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "9fc3c552a49a16b703133efc",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "WJb v2",
+      "url": "https://news.ycombinator.com/item?id=51036609",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:20:34.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "cfd2861ac056c6cbc9ce3997",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Advent of Code 2026 in TinyAPL Day 1 [video]",
+      "url": "https://news.ycombinator.com/item?id=51036606",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:20:17.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "522eada2a0ea50636a254cdc",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Cake Stack Puzzle – Can you fill the box with just one cut?",
+      "url": "https://news.ycombinator.com/item?id=51036562",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:15:48.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "315ae6d186ecb7a07b854a8c",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "I've made a Gameboy Color (and iOS and Android) game about my corgi – Toast",
+      "url": "https://news.ycombinator.com/item?id=51036559",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T12:15:42.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "7ae51725872805436484d6dd",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
+      "url": "https://news.ycombinator.com/item?id=51036380",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:58:29.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "3ed9dad5ee486a7f792c9f0e",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+      "url": "https://news.ycombinator.com/item?id=51036342",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:54:08.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b25bc4708e79d161bb2e8ee1",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036267",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:45:46.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "ea95e6e2e5e4fcf568496de8",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036197",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:35:41.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "3c246a3de1ed8c890f3ca88e",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Tambour – Machine embroidery digitizing studio in Rust and WebAssembly",
+      "url": "https://news.ycombinator.com/item?id=51036182",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:34:22.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "dfa705292d4391b9830f2931",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "23c7e66d4cb2d5d0b0dc2b9f",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036136",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:28:35.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "01a61725dea441bb0e5bf342",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036098",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:23:22.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "e49a914682110c239358a3f9",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://news.ycombinator.com/item?id=51035998",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T11:07:04.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "c239d6919843fa7719f0baae",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: A fake CUPS printer that sends data (image or PDF) to ChatGPT",
+      "url": "https://news.ycombinator.com/item?id=51035851",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T10:43:16.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "4be65d46f9241f52d598d65f",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Relais, all agent sessions in one browser tab",
+      "url": "https://news.ycombinator.com/item?id=51035792",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T10:36:11.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "1c1cb85ad36eb1797c0b7ddf",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://news.ycombinator.com/item?id=51035653",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T10:20:46.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "b8cb66ddce8aa8ae85853d46",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Hemopty, a Terminal Written in Blood",
+      "url": "https://news.ycombinator.com/item?id=51035139",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T09:07:29.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "8ea64b1567ecd939e00bdd2f",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://news.ycombinator.com/item?id=51034783",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T08:12:25.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d6f496e1d063f40099889abd",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "url": "https://news.ycombinator.com/item?id=51034426",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T07:18:00.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "443b10abea82845032d2e2d0",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://news.ycombinator.com/item?id=51033885",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T06:01:58.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "27eae974151fa7696f75a942",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "A sonnet for another machine",
+      "url": "https://news.ycombinator.com/item?id=51032133",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "6765d0a0011a4bdc287cabed",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "631adf98f54c280ba5f1c254",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://news.ycombinator.com/item?id=51030873",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "7ff33e281d8c0e07f57c6597",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://news.ycombinator.com/item?id=51030851",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "e05b03bbdb058325b38a83be",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://news.ycombinator.com/item?id=51029028",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "72fadcfb1d11cb36c4f69230",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "url": "https://news.ycombinator.com/item?id=51028871",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T21:04:41.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "60366bc746bac25bc6d42749",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://news.ycombinator.com/item?id=51028780",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T20:57:30.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "853417337cd2acae29eb43d2",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "https://news.ycombinator.com/item?id=51028154",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T20:02:11.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "dccfe34d812d84fc2386cce1",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "bd7202d4be55d329b772d706",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Shellvetica",
+      "url": "https://news.ycombinator.com/item?id=51025885",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "54fd8c820f681d99510a9b7d",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://news.ycombinator.com/item?id=51025260",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "7c85e7431a436d5c1fa98591",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Projecting on Blankness about Death",
+      "url": "https://news.ycombinator.com/item?id=51023313",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T14:13:58.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "4bdc3050060ae03dded815b9",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d784712a820ff726fca94839",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Phantom of Heilbronn",
+      "url": "https://news.ycombinator.com/item?id=51018338",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T04:22:38.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "d9acbbecdde0bbac341a126c",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://news.ycombinator.com/item?id=51016384",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-23T00:25:44.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "aa883cfbc1584bff013d0951",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Ugly (But Fast) Dot Product",
+      "url": "https://news.ycombinator.com/item?id=51014394",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-22T21:57:43.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "7fa2dda453a8a727e3e1afbd",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "New Inkling Interaction Model",
+      "url": "https://news.ycombinator.com/item?id=51011477",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-22T19:03:56.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "f1e77a78b4ace3cbcc37b627",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://news.ycombinator.com/item?id=51011192",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-22T18:44:32.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "a6af7159f5e790381c8ebb58",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://news.ycombinator.com/item?id=51010247",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-22T17:40:08.000Z",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "64cdc42e11d667139424e4a6",
+      "sourceId": "hn-discovery",
+      "themes": [],
+      "owner": "Hacker News",
+      "kind": "new-link",
+      "title": "We are entering the software singularity",
+      "url": "https://news.ycombinator.com/item?id=50999769",
+      "detectedAt": "2026-12-24T12:46:08.463Z",
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "verification": "unreviewed"
+    },
     {
       "id": "ac348f6784466c61aab96801",
       "sourceId": "waymo-news",
@@ -15703,1084 +16848,6 @@
       "url": "https://news.ycombinator.com/item?id=50951802",
       "detectedAt": "2026-12-19T10:58:40.776Z",
       "publishedAt": "2026-12-18T14:18:32.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "0219ad101c39b2f2eb831dd6",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Making Firecracker Deterministic",
-      "url": "https://news.ycombinator.com/item?id=50924597",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T19:22:23.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "6aa36f1884944d03d718d0cd",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
-      "url": "https://news.ycombinator.com/item?id=50924182",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T18:57:19.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "4d639a1503ab5d8557cbf0fd",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "What Happened to 3dfx",
-      "url": "https://news.ycombinator.com/item?id=50920154",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T14:28:00.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "25bb0f87b3ec2ab078ddea30",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "The Missing IBM Slides",
-      "url": "https://news.ycombinator.com/item?id=50919853",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T14:06:04.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d1dabf003047c330d4fab109",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "url": "https://news.ycombinator.com/item?id=50915620",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T06:12:51.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9315f2fb094df6f55978bf9f",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "PureDarwin 2026.12: A Fresh Start",
-      "url": "https://news.ycombinator.com/item?id=50915267",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T05:21:34.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d488cd3e8c13042b25de028a",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "1970s Houseplants",
-      "url": "https://news.ycombinator.com/item?id=50914222",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-16T02:56:19.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "487e83126471a67a5e856ea0",
-      "sourceId": "sec-asts",
-      "themes": [
-        "satellite-phones"
-      ],
-      "owner": "AST SpaceMobile",
-      "kind": "new-link",
-      "title": "AST SpaceMobile · 8-K · 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm",
-      "detectedAt": "2026-12-19T10:58:40.776Z",
-      "publishedAt": "2026-12-18",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "615080bea3d302a2146b53a4",
-      "sourceId": "waymo-news",
-      "themes": [
-        "robotaxis"
-      ],
-      "owner": "Waymo",
-      "kind": "new-link",
-      "title": "Read more: Beyond the Crash Test: What Being a \"5-Star Safety Organization\" Actually Means in Practice",
-      "url": "https://waymo.com/blog/2026/12/fia5star/",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "e7adf4509859b78551ce4561",
-      "sourceId": "fcc-releases",
-      "themes": [
-        "satellite-phones"
-      ],
-      "owner": "FCC",
-      "kind": "new-link",
-      "title": "FCC Reviews Framework for Foreign Satellite Systems Operating in America",
-      "url": "https://www.fcc.gov/edoc/428424",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": null,
-      "verification": "unreviewed"
-    },
-    {
-      "id": "7772a8a2f949c0177a2d97be",
-      "sourceId": "mit-research",
-      "themes": [],
-      "owner": "MIT",
-      "kind": "new-link",
-      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
-      "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T21:55:00.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "faa806845f0aa5b8e1e56049",
-      "sourceId": "mit-research",
-      "themes": [],
-      "owner": "MIT",
-      "kind": "new-link",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T21:00:00.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "1aa80732bd1233f44e7fe102",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Magical leaves and dug-up poetry: Books in brief",
-      "url": "https://www.nature.com/articles/d41586-026-04046-3",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "222d38db0828e33e2226a0e1",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Developing your grant-proposal playbook",
-      "url": "https://www.nature.com/articles/d41586-026-03778-6",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "eeccdef35cef6233669ce7d0",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Naked mole rats can breathe through their skin",
-      "url": "https://www.nature.com/articles/d41586-026-04132-6",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "da0e4672afeea473c659edcf",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
-      "url": "https://www.nature.com/articles/d41586-026-04168-8",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b710c6b9b80ef7a46756acc0",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "url": "https://www.nature.com/articles/d41586-026-04022-x",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d24ee8fffbae9360cf968918",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "What does Jason Arday’s death mean for sociology?",
-      "url": "https://www.nature.com/articles/d41586-026-03873-8",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "29f53733629732cd3e1c7fa1",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
-      "url": "https://www.nature.com/articles/d41586-026-04053-4",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "5e12b6fc283af4bc90155dd6",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
-      "url": "https://www.nature.com/articles/d41586-026-03975-3",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d4eee719e584834fef7d674a",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "url": "https://www.nature.com/articles/d41586-026-04158-w",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "5b3ee181e77ca0e96a402204",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-      "url": "https://www.nature.com/articles/d41586-026-04156-y",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "2ba89210f6ec310edad7bd72",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
-      "url": "https://www.nature.com/articles/s41586-026-11536-x",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "8913b472e83a0101c4d1934f",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "url": "https://www.nature.com/articles/d41586-026-04116-6",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "3a7bb3ba664a29d6ef7528cc",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Daily briefing: What’s holding back CRISPR?",
-      "url": "https://www.nature.com/articles/d41586-026-04159-9",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-16",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "80f6b1db32ec75133979ae92",
-      "sourceId": "nist-research",
-      "themes": [],
-      "owner": "NIST",
-      "kind": "new-link",
-      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "47a32af6851599f033372552",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Cross-Site WebSocket Hijacking in the RongYuan Unified Keyboard Driver",
-      "url": "https://news.ycombinator.com/item?id=50950037",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:35:39.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9a940d7624c1f821d265b22f",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Isolyn, an execution engine that refuses work it can't isolate",
-      "url": "https://news.ycombinator.com/item?id=50950030",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:35:03.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b7fa3d6d62395a38f78b5fcf",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Quantum superposition of Santa Claus [video]",
-      "url": "https://news.ycombinator.com/item?id=50950007",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:31:35.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "00dadc5837708002f8e5b021",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://news.ycombinator.com/item?id=50950000",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:30:32.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "c7592029bb4bf05435d6a86a",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Akse 0.3 – Open-source 3D modeller for kids",
-      "url": "https://news.ycombinator.com/item?id=50949990",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:28:52.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d43eb6aa1daaaac2078a94af",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
-      "url": "https://news.ycombinator.com/item?id=50949988",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:27:50.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "23516a6cedaf529e74db8147",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "New Gemini Agent",
-      "url": "https://news.ycombinator.com/item?id=50949984",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:27:22.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d0f24731ef70c2c21060ba36",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Open source SDR 4G software suite",
-      "url": "https://news.ycombinator.com/item?id=50949972",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:26:35.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "7ee6282c65ad7f7c506f8934",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Call Lock, an app that scores crypto calls against hourly prices",
-      "url": "https://news.ycombinator.com/item?id=50949970",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:26:27.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "5d7197213801aa95c7c7f3da",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "The bots are quite persistent",
-      "url": "https://news.ycombinator.com/item?id=50949962",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:26:04.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "a6c80f9e1717375b521ee905",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Steerable – Remote desktop for your Mac",
-      "url": "https://news.ycombinator.com/item?id=50949956",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:24:58.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "02e6f66c9e9de2af7fc4d8a3",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://news.ycombinator.com/item?id=50949923",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:19:43.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "f0d14744078eeb36bd18ec2a",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Claude Code LSP: non-IDE dependent LSP integration for coding agents",
-      "url": "https://news.ycombinator.com/item?id=50949918",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:18:54.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "e2d75f6915e039a69e438c85",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "You Don't Need HTML",
-      "url": "https://news.ycombinator.com/item?id=50949907",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:17:54.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d279a9527c2f6c3e0a069213",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Every licensed wedding venue in England and Wales, from a gov register",
-      "url": "https://news.ycombinator.com/item?id=50949898",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:16:45.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "ea4f95d7f337ec98f616df4d",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "EmacsWASM – Emacs in the Browser",
-      "url": "https://news.ycombinator.com/item?id=50949872",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:14:23.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "cb17f36f77619a9ef281d06d",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "The Software That Wouldn't Exist",
-      "url": "https://news.ycombinator.com/item?id=50949847",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:11:20.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "983d9355003ee99f27e9f0b6",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "url": "https://news.ycombinator.com/item?id=50949834",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:09:43.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9f504444f3f63ddff17546ae",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains from 2029",
-      "url": "https://news.ycombinator.com/item?id=50949830",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:08:49.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "2f4274379dc57e345bd26de0",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Decide Benchmark: Decision Evaluation in Calls",
-      "url": "https://news.ycombinator.com/item?id=50949823",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T11:07:28.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "629dbf484f285776f7b65ac0",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Linear Algebra book (with Lean proofs)",
-      "url": "https://news.ycombinator.com/item?id=50949129",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T09:42:33.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d38ccc9fc7c453e551ad2357",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
-      "url": "https://news.ycombinator.com/item?id=50948957",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T09:22:35.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "845ba60cb028e5a7112fbe2f",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "url": "https://news.ycombinator.com/item?id=50948678",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T08:48:20.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "5f14c2a84617003a6807fac7",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "06f2b3a78d8b0ba06dc107fd",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "I almost got banned from Hacker News (2022)",
-      "url": "https://news.ycombinator.com/item?id=50948607",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T08:39:28.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "efb0a6516ae79092b9225644",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://news.ycombinator.com/item?id=50948271",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T07:55:04.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d36a353e3de4275c9d10cd3e",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: While We Were Scrolling – what you loose due to doomscrolling",
-      "url": "https://news.ycombinator.com/item?id=50947888",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T07:00:30.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "829b7554baf28a785b67df0c",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://news.ycombinator.com/item?id=50947421",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T05:40:48.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "90670ca870e0c90bf417cd33",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://news.ycombinator.com/item?id=50947359",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T05:30:04.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "badf705550eeef0e1e4f9e60",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "The Hacker News community in your city",
-      "url": "https://news.ycombinator.com/item?id=50947153",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T04:55:30.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "0106034d2a8da31bc84ce74c",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T04:32:10.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9628ef1460f0f6b30cbe0f51",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "My first hardware project in Shenzhen",
-      "url": "https://news.ycombinator.com/item?id=50946561",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T03:26:32.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "e44bae32c0dd8a03c6efda0a",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://news.ycombinator.com/item?id=50946331",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T02:53:49.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "295d94871e266af87f7124b6",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "url": "https://news.ycombinator.com/item?id=50946046",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T02:14:33.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "68fca93bc62fa00de92b42be",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Mathocalypse Tracker",
-      "url": "https://news.ycombinator.com/item?id=50945279",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T00:33:39.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "2b1485efc5071a0cf66f8f1c",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "url": "https://news.ycombinator.com/item?id=50945268",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-18T00:32:18.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "f9fbae80f3ba47c3fbd4841d",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://news.ycombinator.com/item?id=50944081",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T22:46:15.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b27da9d7a3e41e3c6dad0a5c",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://news.ycombinator.com/item?id=50944080",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T22:46:08.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9066947b1e6fab0bb356fc05",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
-      "url": "https://news.ycombinator.com/item?id=50944071",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T22:45:21.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "a939ffcbec1b4b38b323da18",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://news.ycombinator.com/item?id=50943885",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T22:30:17.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "bd36c6087a38c4a1b26e8b17",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://news.ycombinator.com/item?id=50942394",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T20:44:55.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "99a03314b158b81fd3a3c276",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://news.ycombinator.com/item?id=50942178",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T20:30:57.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "f7574c17c296d2b3d76166ac",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://news.ycombinator.com/item?id=50941287",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T19:35:30.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "9a7304615f809d4161d92dd6",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T18:33:57.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "a3b1b0bbce57643b14eb70e4",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://news.ycombinator.com/item?id=50939439",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T17:43:42.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "0075704ace0ef49445da67a7",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Claude Conjectures",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T17:05:34.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d104fe5725d5ce9a096c17f6",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://news.ycombinator.com/item?id=50936869",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T15:08:05.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "6c7e61771022d4215da864df",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://news.ycombinator.com/item?id=50936753",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T15:01:06.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "abe13a638413d1b4fca6fc36",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://news.ycombinator.com/item?id=50936289",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T14:31:16.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "3ec4add71a8f8aaff3496b47",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://news.ycombinator.com/item?id=50936183",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T14:24:52.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "59fa2ca73d4e1a3962f39af9",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T14:24:41.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "60557f5f0142ea41b5d19f22",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "BX3D Engine for NES",
-      "url": "https://news.ycombinator.com/item?id=50935913",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T14:05:39.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "e0a4733998f25b605e13bc43",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "url": "https://news.ycombinator.com/item?id=50934614",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T12:12:01.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "e6f5d32d232b6e2a25a3a6ba",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://news.ycombinator.com/item?id=50931799",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T06:42:36.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "978513a65565a8d97f598a85",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Unshredding the Epstein Files",
-      "url": "https://news.ycombinator.com/item?id=50930817",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T04:44:07.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "03537363704d8287f8f5d4a5",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Google Search now forcing login after 30 results",
-      "url": "https://news.ycombinator.com/item?id=50928360",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-17T00:17:40.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b5f40799f83d57b4041dea96",
-      "sourceId": "hn-discovery",
-      "themes": [],
-      "owner": "Hacker News",
-      "kind": "new-link",
-      "title": "Internet Friends",
-      "url": "https://news.ycombinator.com/item?id=50924121",
-      "detectedAt": "2026-12-18T11:35:47.074Z",
-      "publishedAt": "2026-12-16T18:53:47.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b31877a2b0731db85dfd4e39",
-      "sourceId": "fcc-releases",
-      "themes": [
-        "satellite-phones"
-      ],
-      "owner": "FCC",
-      "kind": "new-link",
-      "title": "Satellite Communications Services - SES",
-      "url": "https://www.fcc.gov/edoc/428402",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": null,
-      "verification": "unreviewed"
-    },
-    {
-      "id": "b1277c133e61b1df26d8291b",
-      "sourceId": "fcc-releases",
-      "themes": [
-        "satellite-phones"
-      ],
-      "owner": "FCC",
-      "kind": "new-link",
-      "title": "Satellite Communications Services - SES",
-      "url": "https://www.fcc.gov/edoc/428403",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": null,
-      "verification": "unreviewed"
-    },
-    {
-      "id": "eef6112d9c8b004b6b21a420",
-      "sourceId": "mit-research",
-      "themes": [],
-      "owner": "MIT",
-      "kind": "new-link",
-      "title": "From waste to walls: Growing buildings out of seaweed",
-      "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "d435a5a5226b45cbe4615f7d",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "url": "https://www.nature.com/articles/d41586-026-04072-1",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "719c7b97e11f97124a1f5ba3",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Gene-editing animal study retracted following death of child",
-      "url": "https://www.nature.com/articles/d41586-026-04134-4",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": "2026-12-17",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "de0d6cae3d8e2c9d43a46326",
-      "sourceId": "nature-research",
-      "themes": [],
-      "owner": "Nature",
-      "kind": "new-link",
-      "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-      "url": "https://www.nature.com/articles/d41586-026-03860-z",
-      "detectedAt": "2026-12-17T11:53:41.232Z",
-      "publishedAt": "2026-12-17",
       "verification": "unreviewed"
     }
   ]
