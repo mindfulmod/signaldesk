@@ -1,1 +1,1 @@
-window.SIGNALDESK_PHRASE_RADAR = {"generatedAt":"2026-12-23T20:06:37.916Z","phrases":[]};
+window.SIGNALDESK_PHRASE_RADAR = {"generatedAt":"2026-12-24T00:26:16.587Z","phrases":[{"phrase":"chip bill","weekCount":5,"tickers":["NVDA","ASML","USAR"],"domains":2,"gdelt":null,"edgar":null,"gdeltChecked":false,"edgarChecked":false,"confirmed":false}]};
