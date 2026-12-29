@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "1151fcd5-5077-417d-9ed6-5895b19bd733",
-  "generatedAt": "2026-12-29T13:55:50.122Z",
-  "sourceCheckedAt": "2026-12-29T13:55:50.122Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/52535472157",
+  "collectionId": "e67b86fb-3298-4990-8c18-b00e0316d53e",
+  "generatedAt": "2026-12-29T22:49:58.972Z",
+  "sourceCheckedAt": "2026-12-29T22:49:58.972Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/52630904135",
   "documents": [
     {
       "id": "0392177972b2966208928cfb",
@@ -136003,44 +136003,6 @@
       "verification": "unreviewed"
     },
     {
-      "id": "428ded694e893bfba7a67bd5",
-      "sourceId": "hn-discovery",
-      "url": "https://news.ycombinator.com/item?id=50412435",
-      "title": "Kon-Tiki Expedition",
-      "excerpt": null,
-      "owner": "Hacker News",
-      "tier": "community",
-      "storyId": "35395c080240b42549d7572e",
-      "originalPublishedAt": "2026-11-08T11:46:38.000Z",
-      "linkedUrl": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition",
-      "dateKind": "community-submission",
-      "engagement": {
-        "points": 1,
-        "comments": 0,
-        "observedAt": "2026-11-08T12:10:25.628Z"
-      },
-      "firstSeenAt": "2026-11-08T12:10:20.725Z",
-      "announcementAt": null,
-      "researchPublishedAt": null,
-      "researchUrl": null,
-      "metadataOnly": true,
-      "themes": [],
-      "associatedThemes": [],
-      "filingItems": [],
-      "reportDate": null,
-      "acceptedAt": null,
-      "exhibitsIndexUrl": null,
-      "publishedAt": "2026-11-08T11:46:38.000Z",
-      "detectedAt": "2026-11-08T12:10:20.725Z",
-      "changeType": "new-document",
-      "previousId": null,
-      "previousExcerpt": null,
-      "previousTitle": null,
-      "discovery": true,
-      "headlineSignal": "Announcement / reporting",
-      "verification": "unreviewed"
-    },
-    {
       "id": "abeded71057f60e6edb76484",
       "sourceId": "sec-asts",
       "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226050513/form8-k.htm",
@@ -136413,6 +136375,43 @@
       "previousTitle": null,
       "discovery": true,
       "headlineSignal": "Announcement / reporting",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "1d2978ee7bcce479876fe83c",
+      "sourceId": "bmw-news",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-begins-series-production-of-gen6-high-voltage-batteries-in-shenyang/",
+      "title": "BMW GROUP BEGINS SERIES PRODUCTION OF GEN6 HIGH-VOLTAGE BATTERIES IN SHENYANG",
+      "excerpt": null,
+      "owner": "BMW",
+      "tier": "customer",
+      "storyId": "68d2837b76bc2f304ace08f7",
+      "originalPublishedAt": "2026-10-15T06:00:00.000Z",
+      "linkedUrl": null,
+      "dateKind": "publication",
+      "engagement": null,
+      "firstSeenAt": "2026-11-02T16:53:00.446Z",
+      "announcementAt": "2026-10-15T06:00:00.000Z",
+      "researchPublishedAt": null,
+      "researchUrl": null,
+      "metadataOnly": true,
+      "themes": [],
+      "associatedThemes": [
+        "solid-state-batteries"
+      ],
+      "filingItems": [],
+      "reportDate": null,
+      "acceptedAt": null,
+      "exhibitsIndexUrl": null,
+      "publishedAt": "2026-10-15T06:00:00.000Z",
+      "detectedAt": "2026-11-02T16:53:00.446Z",
+      "changeType": "baseline",
+      "previousId": null,
+      "restoredFromArchive": true,
+      "previousExcerpt": null,
+      "previousTitle": null,
+      "discovery": false,
+      "headlineSignal": "Deployment language",
       "verification": "unreviewed"
     },
     {
@@ -220142,7 +220141,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-29T13:55:50.122Z",
+    "generatedAt": "2026-12-29T22:49:58.972Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -222974,6 +222973,64 @@
             "checkedAt": "2026-12-24T12:46:08.463Z"
           }
         ]
+      },
+      {
+        "date": "2026-12-29",
+        "topics": [
+          "e748f8750672ca8b04b242be",
+          "53beb385cf69a2c6c9d58738",
+          "ee662f0a4316976d226a3faf",
+          "31a85e22a24a7a4fba06c2c6",
+          "54de011af7d8c2dd909bdca7",
+          "4c86ecf4a14c2b41c2b94ce2",
+          "2bc1950665043a8c3d958534",
+          "3ef373b6764292f934153671",
+          "2613fbce5bb6aa2188e21972",
+          "3af9de4c0e4d8c803402d686",
+          "c5b8f3f9ebf466d018560116",
+          "0046f40494a78660e2b9437d",
+          "a117cf138af3f18ddb9bb152",
+          "49734da5abfa03a6dea37302",
+          "4e23c7e335b2bee22bb8f2c8",
+          "3c41eea57eef8f06bf9d2476",
+          "1c3994be2343fbfec12b75eb",
+          "e87ae6c33454d056da6f5b2e",
+          "765fe6ab51182c33d47ad4f8",
+          "32107bf7f6b96defea170038",
+          "3b5991a8218cf37b12283650",
+          "28988ba3a2f2578a056da52c",
+          "926e21ae46f9799be62b70ee",
+          "97a497ca9d38fd2da64a27e7",
+          "228175bf57f0a4f6f6c4f85c",
+          "bf1b9370c5468d978bfe9a56",
+          "71a89a38bc380b831e97e764",
+          "80b06024a1b0155820939022",
+          "6e8670eb40329603a1373448",
+          "0cfe297df4c90521e8f69186"
+        ],
+        "documentCount": 1873,
+        "sourceChecks": [
+          {
+            "id": "nsf-research",
+            "checkedAt": "2026-12-29T13:55:50.122Z"
+          },
+          {
+            "id": "mit-research",
+            "checkedAt": "2026-12-29T13:55:50.122Z"
+          },
+          {
+            "id": "nature-research",
+            "checkedAt": "2026-12-29T22:49:58.972Z"
+          },
+          {
+            "id": "nist-research",
+            "checkedAt": "2026-12-29T13:55:50.122Z"
+          },
+          {
+            "id": "hn-discovery",
+            "checkedAt": "2026-12-29T13:55:50.122Z"
+          }
+        ]
       }
     ],
     "legacyHistory": [
@@ -223335,11 +223392,11 @@
         "id": "nature-research",
         "owner": "Nature",
         "lane": "research",
-        "fresh": false,
+        "fresh": true,
         "quiet": false,
         "sampleUsable": true,
-        "collectedToday": false,
-        "lastSuccessAt": "2026-12-24T12:46:08.463Z",
+        "collectedToday": true,
+        "lastSuccessAt": "2026-12-29T22:49:58.972Z",
         "newestPublicationAt": "2026-12-23",
         "matchedItems": 75,
         "datedItems": 75
@@ -223371,8 +223428,8 @@
         "datedItems": 59
       }
     ],
-    "healthy": false,
-    "collectedToday": false,
+    "healthy": true,
+    "collectedToday": true,
     "discoveryTruncated": false,
     "openScan": [
       "d65fd716fe271ea30a62d0d2",
@@ -223496,7 +223553,7 @@
       "166eb370d3b46185930dd2a5",
       "6239cbce81e018b0df564ea5"
     ],
-    "unmatchedDocuments": 892,
+    "unmatchedDocuments": 875,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -228077,13 +228134,13 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1896,
+    "datedDocuments": 1873,
     "comparableDays": 22,
-    "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Coverage is incomplete, quiet, undated or overdue; comparable history is paused. Older history without compatible per-source check receipts is retained for audit, not comparisons."
+    "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
     "totalSources": 24,
-    "readableSources": 18,
+    "readableSources": 20,
     "companies": 8
   }
 }
