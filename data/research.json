@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "a27aa08d-6294-4a61-a42a-7d179f031899",
-  "generatedAt": "2026-12-30T13:07:36.201Z",
-  "sourceCheckedAt": "2026-12-30T13:07:36.201Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/52756290318",
+  "collectionId": "595e5ab2-846c-44c2-8993-de8dcaa0c39d",
+  "generatedAt": "2026-12-30T22:56:04.682Z",
+  "sourceCheckedAt": "2026-12-30T22:56:04.682Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/52857244488",
   "documents": [
     {
       "id": "01c262973cd28274412b2675",
@@ -136021,78 +136021,39 @@
       "verification": "unreviewed"
     },
     {
-      "id": "44370c957292ca70200fcd97",
-      "sourceId": "hn-discovery",
-      "url": "https://news.ycombinator.com/item?id=50425907",
-      "title": "Breaking a Rust actor cluster on purpose, and what it taught us",
+      "id": "69c31d0a4b38336c3abe1e1d",
+      "sourceId": "bmw-news",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-localises-supply-chains/",
+      "title": "BMW GROUP LOCALISES SUPPLY CHAINS AND EXPANDS PORTFOLIO WITH SAMSUNG SDI AND LG FOR BATTERY CELLS FROM EUROPE AND THE US",
       "excerpt": null,
-      "owner": "Hacker News",
-      "tier": "community",
-      "storyId": "7e86f7939180d4672c2a44cf",
-      "originalPublishedAt": "2026-11-09T14:12:47.000Z",
-      "linkedUrl": "https://heikoseeberger.de/2026-11-09-chaos-verifier/",
-      "dateKind": "community-submission",
-      "engagement": {
-        "points": 1,
-        "comments": 0,
-        "observedAt": "2026-11-09T14:18:42.923Z"
-      },
+      "owner": "BMW",
+      "tier": "customer",
+      "storyId": "f7299ed60dec320dad6dc8f1",
+      "originalPublishedAt": "2026-11-09T07:31:00.000Z",
+      "linkedUrl": null,
+      "dateKind": "publication",
+      "engagement": null,
       "firstSeenAt": "2026-11-09T14:18:39.630Z",
-      "announcementAt": null,
+      "announcementAt": "2026-11-09T07:31:00.000Z",
       "researchPublishedAt": null,
       "researchUrl": null,
       "metadataOnly": true,
       "themes": [],
-      "associatedThemes": [],
+      "associatedThemes": [
+        "solid-state-batteries"
+      ],
       "filingItems": [],
       "reportDate": null,
       "acceptedAt": null,
       "exhibitsIndexUrl": null,
-      "publishedAt": "2026-11-09T14:12:47.000Z",
+      "publishedAt": "2026-11-09T07:31:00.000Z",
       "detectedAt": "2026-11-09T14:18:39.630Z",
-      "changeType": "new-document",
+      "changeType": "baseline",
       "previousId": null,
+      "restoredFromArchive": true,
       "previousExcerpt": null,
       "previousTitle": null,
-      "discovery": true,
-      "headlineSignal": "Announcement / reporting",
-      "verification": "unreviewed"
-    },
-    {
-      "id": "4841ef233499393e6bc40e6a",
-      "sourceId": "hn-discovery",
-      "url": "https://news.ycombinator.com/item?id=50401844",
-      "title": "Show HN: JavaScript web apps with WASM layout and GPU rendering in 280 KB",
-      "excerpt": null,
-      "owner": "Hacker News",
-      "tier": "community",
-      "storyId": "3489effa086ef01ae5dcd145",
-      "originalPublishedAt": "2026-11-07T05:16:31.000Z",
-      "linkedUrl": "https://github.com/rkaehn/uniform",
-      "dateKind": "community-submission",
-      "engagement": {
-        "points": 37,
-        "comments": 20,
-        "observedAt": "2026-11-09T14:18:42.923Z"
-      },
-      "firstSeenAt": "2026-11-09T14:18:39.630Z",
-      "announcementAt": null,
-      "researchPublishedAt": null,
-      "researchUrl": null,
-      "metadataOnly": true,
-      "themes": [],
-      "associatedThemes": [],
-      "filingItems": [],
-      "reportDate": null,
-      "acceptedAt": null,
-      "exhibitsIndexUrl": null,
-      "publishedAt": "2026-11-07T05:16:31.000Z",
-      "detectedAt": "2026-11-09T14:18:39.630Z",
-      "changeType": "new-document",
-      "previousId": null,
-      "previousExcerpt": null,
-      "previousTitle": null,
-      "discovery": true,
+      "discovery": false,
       "headlineSignal": "Announcement / reporting",
       "verification": "unreviewed"
     },
@@ -136469,6 +136430,43 @@
       "previousTitle": null,
       "discovery": true,
       "headlineSignal": "Announcement / reporting",
+      "verification": "unreviewed"
+    },
+    {
+      "id": "1d2978ee7bcce479876fe83c",
+      "sourceId": "bmw-news",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-begins-series-production-of-gen6-high-voltage-batteries-in-shenyang/",
+      "title": "BMW GROUP BEGINS SERIES PRODUCTION OF GEN6 HIGH-VOLTAGE BATTERIES IN SHENYANG",
+      "excerpt": null,
+      "owner": "BMW",
+      "tier": "customer",
+      "storyId": "68d2837b76bc2f304ace08f7",
+      "originalPublishedAt": "2026-10-15T06:00:00.000Z",
+      "linkedUrl": null,
+      "dateKind": "publication",
+      "engagement": null,
+      "firstSeenAt": "2026-11-02T16:53:00.446Z",
+      "announcementAt": "2026-10-15T06:00:00.000Z",
+      "researchPublishedAt": null,
+      "researchUrl": null,
+      "metadataOnly": true,
+      "themes": [],
+      "associatedThemes": [
+        "solid-state-batteries"
+      ],
+      "filingItems": [],
+      "reportDate": null,
+      "acceptedAt": null,
+      "exhibitsIndexUrl": null,
+      "publishedAt": "2026-10-15T06:00:00.000Z",
+      "detectedAt": "2026-11-02T16:53:00.446Z",
+      "changeType": "baseline",
+      "previousId": null,
+      "restoredFromArchive": true,
+      "previousExcerpt": null,
+      "previousTitle": null,
+      "discovery": false,
+      "headlineSignal": "Deployment language",
       "verification": "unreviewed"
     },
     {
@@ -199603,17 +199601,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 2.59,
+        "price": 2.53,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:00.000Z",
+        "asOf": "2026-12-30T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -200142,6 +200140,15 @@
           "price": 2.59,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/QS/",
+          "marketCap": null
+        },
+        {
+          "price": 2.53,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/QS/",
@@ -202053,17 +202060,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001104659-26-136584",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 1.42,
+        "price": 1.41,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:00.000Z",
+        "asOf": "2026-12-30T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -202592,6 +202599,15 @@
           "price": 1.42,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/SLDP/",
+          "marketCap": null
+        },
+        {
+          "price": 1.41,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/SLDP/",
@@ -203999,17 +204015,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001193125-26-490197",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 219.86,
+        "price": 222.43,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:02.000Z",
+        "asOf": "2026-12-30T21:00:02.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -204538,6 +204554,15 @@
           "price": 219.86,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:02.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TM/",
+          "marketCap": null
+        },
+        {
+          "price": 222.43,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:02.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TM/",
@@ -206602,17 +206627,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001193125-26-491005",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 171.6,
+        "price": 168.08,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:00.000Z",
+        "asOf": "2026-12-30T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -207141,6 +207166,15 @@
           "price": 171.6,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TMUS/",
+          "marketCap": null
+        },
+        {
+          "price": 168.08,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TMUS/",
@@ -209244,17 +209278,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001493152-26-057290",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 26.47,
+        "price": 25.19,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:01.000Z",
+        "asOf": "2026-12-30T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -209783,6 +209817,15 @@
           "price": 26.47,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/ASTS/",
+          "marketCap": null
+        },
+        {
+          "price": 25.19,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/ASTS/",
@@ -211435,17 +211478,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001628280-26-077948",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 722.07,
+        "price": 705.19,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:01.000Z",
+        "asOf": "2026-12-30T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -211974,6 +212017,15 @@
           "price": 722.07,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/META/",
+          "marketCap": null
+        },
+        {
+          "price": 705.19,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/META/",
@@ -214019,17 +214071,17 @@
       "factsCheckedAt": "2026-12-30T03:43:07.469Z",
       "factsAccession": "0001193125-26-492053",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 461.84,
+        "price": 462.17,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:01.000Z",
+        "asOf": "2026-12-30T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -214558,6 +214610,15 @@
           "price": 461.84,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/MSFT/",
+          "marketCap": null
+        },
+        {
+          "price": 462.17,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/MSFT/",
@@ -216809,17 +216870,17 @@
       "factsCheckedAt": "2026-12-30T13:07:36.201Z",
       "factsAccession": "0001652044-26-000091",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-30T03:43:07.469Z",
+      "quoteAttemptAt": "2026-12-30T22:56:04.682Z",
       "quote": {
-        "price": 285.55,
+        "price": 282.05,
         "currency": "USD",
-        "asOf": "2026-12-29T21:00:01.000Z",
+        "asOf": "2026-12-30T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-30T03:43:07.469Z",
+      "quoteCheckedAt": "2026-12-30T22:56:04.682Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -217348,6 +217409,15 @@
           "price": 285.55,
           "currency": "USD",
           "asOf": "2026-12-29T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/GOOGL/",
+          "marketCap": null
+        },
+        {
+          "price": 282.05,
+          "currency": "USD",
+          "asOf": "2026-12-30T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/GOOGL/",
@@ -219040,7 +219110,7 @@
       },
       "delayed": {
         "status": "error",
-        "lastAttemptAt": "2026-12-30T13:07:36.201Z",
+        "lastAttemptAt": "2026-12-30T22:56:04.682Z",
         "lastSuccessAt": "2026-12-29T13:55:50.122Z",
         "error": "Conflicting procurement records share an award/modification identity",
         "snapshot": {
@@ -220715,7 +220785,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-30T13:07:36.201Z",
+    "generatedAt": "2026-12-30T22:56:04.682Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -223640,7 +223710,7 @@
           "fccf23f08c21594b478a8eba",
           "6c021d52d27b2d96c5b128fb"
         ],
-        "documentCount": 1836,
+        "documentCount": 1816,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -224185,7 +224255,7 @@
       "4a4642e4131b0da65c00457f",
       "6239cbce81e018b0df564ea5"
     ],
-    "unmatchedDocuments": 837,
+    "unmatchedDocuments": 817,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -228766,13 +228836,13 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1836,
-    "comparableDays": 23,
+    "datedDocuments": 1816,
+    "comparableDays": 24,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
     "totalSources": 24,
-    "readableSources": 19,
+    "readableSources": 20,
     "companies": 8
   }
 }
