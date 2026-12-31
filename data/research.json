@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "45fb7159-30f2-41e1-8adf-11750420da7c",
-  "generatedAt": "2026-12-31T13:27:17.760Z",
-  "sourceCheckedAt": "2026-12-31T13:27:17.760Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/52972927992",
+  "collectionId": "c0a121b5-bb6c-4e54-aebf-b5b7ad687ff5",
+  "generatedAt": "2026-12-31T22:50:22.144Z",
+  "sourceCheckedAt": "2026-12-31T22:50:22.144Z",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/53051074783",
   "documents": [
     {
       "id": "0165e09410a1b7824710b2a8",
@@ -219634,7 +219634,7 @@
       },
       "delayed": {
         "status": "error",
-        "lastAttemptAt": "2026-12-31T13:27:17.760Z",
+        "lastAttemptAt": "2026-12-31T22:50:22.144Z",
         "lastSuccessAt": "2026-12-29T13:55:50.122Z",
         "error": "Conflicting procurement records share an award/modification identity",
         "snapshot": {
@@ -221309,7 +221309,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-31T13:27:17.760Z",
+    "generatedAt": "2026-12-31T22:50:22.144Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -224280,7 +224280,6 @@
           "765fe6ab51182c33d47ad4f8",
           "32107bf7f6b96defea170038",
           "3b5991a8218cf37b12283650",
-          "926e21ae46f9799be62b70ee",
           "97a497ca9d38fd2da64a27e7",
           "bf1b9370c5468d978bfe9a56",
           "80b06024a1b0155820939022",
@@ -224290,9 +224289,10 @@
           "6c021d52d27b2d96c5b128fb",
           "8631544d789393aff2184579",
           "a50763d91662cf7cbd03bf55",
-          "348519d418853d89c83eb15f"
+          "348519d418853d89c83eb15f",
+          "c61868c3e6a4e80ba50dd46f"
         ],
-        "documentCount": 1839,
+        "documentCount": 1801,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -224754,10 +224754,8 @@
       "7a30400113fe1c571e941573",
       "82e055d3c27a547d34bba537",
       "f758394b550ced9f924ff07e",
-      "cdc537dafcdb24dc0ed6b02b",
       "839a2463abe09d2c8a409763",
       "52925ab67d3d81b4ce528b0a",
-      "54d0fe6e81a2ece8baedfab6",
       "8db695c5f35923acc00ec101",
       "43cdb3b489e2fec94e83ce74",
       "999ae350d36e4ee836163f0a",
@@ -224835,9 +224833,11 @@
       "5fdb8e7ab726f6f0552d795f",
       "260f3e2d413a353877b00932",
       "6239cbce81e018b0df564ea5",
-      "abceae4f0fc21db01cc27dc8"
+      "abceae4f0fc21db01cc27dc8",
+      "66d139ca9c5ce076bf0cb3d3",
+      "b48b1a4a77876844ff0d00f7"
     ],
-    "unmatchedDocuments": 814,
+    "unmatchedDocuments": 793,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -225331,31 +225331,6 @@
         "lastSeenAt": "2026-12-31"
       },
       {
-        "id": "926e21ae46f9799be62b70ee",
-        "phrase": "ml engineer agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "1e49460df0325f21e733e2cd"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-18",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
         "id": "97a497ca9d38fd2da64a27e7",
         "phrase": "quantum magnetic sensor",
         "owners": [
@@ -225602,6 +225577,31 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-31",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-31"
+      },
+      {
+        "id": "c61868c3e6a4e80ba50dd46f",
+        "phrase": "multi agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "087651faa7fe29e80c3eb704"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-31"
       }
@@ -226424,6 +226424,31 @@
         "lastSeenAt": "2026-12-31"
       },
       {
+        "id": "c61868c3e6a4e80ba50dd46f",
+        "phrase": "multi agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "087651faa7fe29e80c3eb704"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-23",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2026-12-31"
+      },
+      {
         "id": "4e23c7e335b2bee22bb8f2c8",
         "phrase": "ai coding agent",
         "owners": [
@@ -226622,31 +226647,6 @@
         "firstObservedAt": "2026-12-14",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-25"
-      },
-      {
-        "id": "c61868c3e6a4e80ba50dd46f",
-        "phrase": "multi agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "087651faa7fe29e80c3eb704"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-23",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-24"
       },
       {
         "id": "308c50dc41e075179350ed6b",
@@ -229468,8 +229468,8 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1839,
-    "comparableDays": 23,
+    "datedDocuments": 1801,
+    "comparableDays": 24,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
   "coverage": {
