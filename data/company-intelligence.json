@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T13:56:09.052Z",
+  "generatedAt": "2027-01-01T22:52:09.167Z",
   "providerMode": "Public quote fallbacks; no licensed provider configured",
   "companies": {
     "QS": {
@@ -1230,7 +1230,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 2.535,
         "currency": "USD",
@@ -1240,7 +1240,7 @@
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -3698,7 +3698,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001104659-26-136584",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 1.45,
         "currency": "USD",
@@ -3708,7 +3708,7 @@
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -5662,7 +5662,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-490197",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 222.23,
         "currency": "USD",
@@ -5672,7 +5672,7 @@
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -8283,7 +8283,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-491005",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 168.815,
         "currency": "USD",
@@ -8293,7 +8293,7 @@
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -10943,7 +10943,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001493152-26-057290",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 24.83,
         "currency": "USD",
@@ -10953,7 +10953,7 @@
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -13152,7 +13152,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001628280-26-077948",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 703.13,
         "currency": "USD",
@@ -13162,7 +13162,7 @@
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -15754,7 +15754,7 @@
       "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-492053",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 457.31,
         "currency": "USD",
@@ -15764,7 +15764,7 @@
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -18562,7 +18562,7 @@
       "factsCheckedAt": "2027-01-01T13:56:09.052Z",
       "factsAccession": "0001652044-26-000091",
       "factsError": null,
-      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
+      "quoteAttemptAt": "2027-01-01T22:52:09.167Z",
       "quote": {
         "price": 281.25,
         "currency": "USD",
@@ -18572,7 +18572,7 @@
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
+      "quoteCheckedAt": "2027-01-01T22:52:09.167Z",
       "quoteError": null,
       "quoteHistory": [
         {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T13:56:09.052Z",
+  "generatedAt": "2027-01-01T22:52:09.167Z",
   "sources": {
     "tmobile-network": {
       "id": "tmobile-network",
@@ -246,14 +246,14 @@
       "sourceUrl": "https://global.toyota/en/newsroom/",
       "extractorVersion": 5,
       "sourceContract": "[1,5,\"toyota-news\",\"https://global.toyota/en/newsroom/\",\"html\",\"links\",[\"global.toyota\"],[\"batteries\",\"battery\",\"idemitsu\",\"solid-state\"],\"/en/newsroom/.*\\\\.html\",null,false,false,\"Toyota\",\"Toyota global newsroom\",[\"solid-state-batteries\"],\"company\",false]",
-      "status": "error",
-      "lastAttemptAt": "2027-01-01T13:56:09.052Z",
-      "lastSuccessAt": "2026-12-31T13:27:17.760Z",
+      "status": "ok",
+      "lastAttemptAt": "2027-01-01T22:52:09.167Z",
+      "lastSuccessAt": "2027-01-01T22:52:09.167Z",
       "baselineAt": "2026-11-02T20:45:38.312Z",
       "lastChangedAt": null,
-      "nextAttemptAt": "2027-01-01T14:56:09.052Z",
-      "failureStreak": 1,
-      "error": "HTTP 403",
+      "nextAttemptAt": null,
+      "failureStreak": 0,
+      "error": null,
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "items": [],
       "seenLinks": [],
@@ -268,8 +268,7 @@
       "researchPublishedAt": null,
       "title": "Global Newsroom | Toyota Motor Corporation Official Global Website",
       "etag": null,
-      "lastModified": null,
-      "attemptContract": "[1,5,\"toyota-news\",\"https://global.toyota/en/newsroom/\",\"html\",\"links\",[\"global.toyota\"],[\"batteries\",\"battery\",\"idemitsu\",\"solid-state\"],\"/en/newsroom/.*\\\\.html\",null,false,false,\"Toyota\",\"Toyota global newsroom\",[\"solid-state-batteries\"],\"company\",false]"
+      "lastModified": null
     },
     "bmw-news": {
       "id": "bmw-news",
