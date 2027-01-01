@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectionId": "c0a121b5-bb6c-4e54-aebf-b5b7ad687ff5",
-  "generatedAt": "2026-12-31T22:50:22.144Z",
+  "collectionId": "57052331-a851-4ca4-a938-4c087960fec5",
+  "generatedAt": "2027-01-01T03:59:45.815Z",
   "sourceCheckedAt": "2026-12-31T22:50:22.144Z",
-  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/53051074783",
+  "runUrl": "https://github.com/mindfulmod/signaldesk/actions/runs/53085469914",
   "documents": [
     {
       "id": "0165e09410a1b7824710b2a8",
@@ -200121,21 +200121,21 @@
         "form": "10-Q",
         "accession": "0001193125-26-430428"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-430428",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 2.53,
+        "price": 2.535,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/QS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -200673,6 +200673,15 @@
           "price": 2.53,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/QS/",
+          "marketCap": null
+        },
+        {
+          "price": 2.535,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/QS/",
@@ -202580,21 +202589,21 @@
         "form": "8-K",
         "accession": "0001104659-26-136584"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001104659-26-136584",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 1.41,
+        "price": 1.45,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/SLDP/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -203132,6 +203141,15 @@
           "price": 1.41,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/SLDP/",
+          "marketCap": null
+        },
+        {
+          "price": 1.45,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/SLDP/",
@@ -204535,21 +204553,21 @@
         "form": "6-K",
         "accession": "0001193125-26-490197"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-490197",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 222.43,
+        "price": 222.23,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:02.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TM/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -205087,6 +205105,15 @@
           "price": 222.43,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:02.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TM/",
+          "marketCap": null
+        },
+        {
+          "price": 222.23,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:02.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TM/",
@@ -207147,21 +207174,21 @@
         "form": "8-K",
         "accession": "0001193125-26-491005"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-491005",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 168.08,
+        "price": 168.815,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/TMUS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -207699,6 +207726,15 @@
           "price": 168.08,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:00.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/TMUS/",
+          "marketCap": null
+        },
+        {
+          "price": 168.815,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/TMUS/",
@@ -209798,21 +209834,21 @@
         "form": "8-K",
         "accession": "0001493152-26-057290"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001493152-26-057290",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 25.19,
+        "price": 24.83,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/ASTS/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -210350,6 +210386,15 @@
           "price": 25.19,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/ASTS/",
+          "marketCap": null
+        },
+        {
+          "price": 24.83,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/ASTS/",
@@ -211998,21 +212043,21 @@
         "form": "8-K",
         "accession": "0001628280-26-077948"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001628280-26-077948",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 705.19,
+        "price": 703.13,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/META/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -212550,6 +212595,15 @@
           "price": 705.19,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/META/",
+          "marketCap": null
+        },
+        {
+          "price": 703.13,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/META/",
@@ -214591,21 +214645,21 @@
         "form": "8-K",
         "accession": "0001193125-26-492053"
       },
-      "factsAttemptAt": "2026-12-31T03:51:37.206Z",
-      "factsCheckedAt": "2026-12-31T03:51:37.206Z",
+      "factsAttemptAt": "2027-01-01T03:59:45.815Z",
+      "factsCheckedAt": "2027-01-01T03:59:45.815Z",
       "factsAccession": "0001193125-26-492053",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 462.17,
+        "price": 457.31,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:01.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/MSFT/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -215143,6 +215197,15 @@
           "price": 462.17,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/MSFT/",
+          "marketCap": null
+        },
+        {
+          "price": 457.31,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:01.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/MSFT/",
@@ -217394,17 +217457,17 @@
       "factsCheckedAt": "2026-12-31T13:27:17.760Z",
       "factsAccession": "0001652044-26-000091",
       "factsError": null,
-      "quoteAttemptAt": "2026-12-31T13:27:17.760Z",
+      "quoteAttemptAt": "2027-01-01T03:59:45.815Z",
       "quote": {
-        "price": 282.05,
+        "price": 281.25,
         "currency": "USD",
-        "asOf": "2026-12-30T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "precision": "time",
         "provider": "Yahoo public chart",
         "url": "https://finance.yahoo.com/quote/GOOGL/",
         "marketCap": null
       },
-      "quoteCheckedAt": "2026-12-31T13:27:17.760Z",
+      "quoteCheckedAt": "2027-01-01T03:59:45.815Z",
       "quoteError": null,
       "quoteHistory": [
         {
@@ -217942,6 +218005,15 @@
           "price": 282.05,
           "currency": "USD",
           "asOf": "2026-12-30T21:00:01.000Z",
+          "precision": "time",
+          "provider": "Yahoo public chart",
+          "url": "https://finance.yahoo.com/quote/GOOGL/",
+          "marketCap": null
+        },
+        {
+          "price": 281.25,
+          "currency": "USD",
+          "asOf": "2026-12-31T21:00:00.000Z",
           "precision": "time",
           "provider": "Yahoo public chart",
           "url": "https://finance.yahoo.com/quote/GOOGL/",
@@ -221309,7 +221381,7 @@
     }
   },
   "discovery": {
-    "generatedAt": "2026-12-31T22:50:22.144Z",
+    "generatedAt": "2027-01-01T03:59:45.815Z",
     "historyVersion": 1,
     "calendar": "America/Toronto",
     "coverageKey": "08326439496288a3ebf03c34",
@@ -224292,7 +224364,7 @@
           "348519d418853d89c83eb15f",
           "c61868c3e6a4e80ba50dd46f"
         ],
-        "documentCount": 1801,
+        "documentCount": 1782,
         "sourceChecks": [
           {
             "id": "nsf-research",
@@ -224824,20 +224896,20 @@
       "11ac132e0e343413df928083",
       "86d99b731137fdeb605da2d0",
       "227eb27135b41e487c97599c",
-      "05b87ee97ff8b41e1befe2d2",
       "c5c9b8dc8ff0871eabcbc578",
-      "214c7420b4407c1c9fa09cc0",
       "867d452469ba3ab9a9f4b4fc",
-      "29fa6357da2956fa98948b1d",
       "209b91922f46d49abdbd5b24",
-      "5fdb8e7ab726f6f0552d795f",
       "260f3e2d413a353877b00932",
-      "6239cbce81e018b0df564ea5",
       "abceae4f0fc21db01cc27dc8",
-      "66d139ca9c5ce076bf0cb3d3",
-      "b48b1a4a77876844ff0d00f7"
+      "b48b1a4a77876844ff0d00f7",
+      "dc1eea8adf8052fa2cbff042",
+      "bca3a8e71e2df2831e75a74c",
+      "213710d1dd3aa863933c9ad9",
+      "35bf8caee2a139a36e4b9b1f",
+      "5ad3570ef13289a27bb52274",
+      "4b7b36bcf816701f8e8c294d"
     ],
-    "unmatchedDocuments": 793,
+    "unmatchedDocuments": 774,
     "candidates": [
       {
         "id": "e748f8750672ca8b04b242be",
@@ -224870,7 +224942,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "53beb385cf69a2c6c9d58738",
@@ -224898,7 +224970,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "ee662f0a4316976d226a3faf",
@@ -224926,7 +224998,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-02",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "31a85e22a24a7a4fba06c2c6",
@@ -224952,7 +225024,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -224978,7 +225050,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "4c86ecf4a14c2b41c2b94ce2",
@@ -225003,7 +225075,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "2bc1950665043a8c3d958534",
@@ -225028,7 +225100,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-26",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "3ef373b6764292f934153671",
@@ -225053,7 +225125,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-21",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "2613fbce5bb6aa2188e21972",
@@ -225078,7 +225150,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "3af9de4c0e4d8c803402d686",
@@ -225103,7 +225175,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-20",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "c5b8f3f9ebf466d018560116",
@@ -225128,7 +225200,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-18",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "0046f40494a78660e2b9437d",
@@ -225153,7 +225225,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-22",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "a117cf138af3f18ddb9bb152",
@@ -225178,7 +225250,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "49734da5abfa03a6dea37302",
@@ -225203,7 +225275,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "3c41eea57eef8f06bf9d2476",
@@ -225228,7 +225300,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "e87ae6c33454d056da6f5b2e",
@@ -225253,7 +225325,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-20",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "765fe6ab51182c33d47ad4f8",
@@ -225278,7 +225350,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "32107bf7f6b96defea170038",
@@ -225303,7 +225375,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "3b5991a8218cf37b12283650",
@@ -225328,7 +225400,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-22",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "97a497ca9d38fd2da64a27e7",
@@ -225353,7 +225425,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-19",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "bf1b9370c5468d978bfe9a56",
@@ -225378,7 +225450,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-24",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "80b06024a1b0155820939022",
@@ -225403,7 +225475,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-27",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "6e8670eb40329603a1373448",
@@ -225428,7 +225500,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-26",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "0cfe297df4c90521e8f69186",
@@ -225453,7 +225525,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-29",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "fccf23f08c21594b478a8eba",
@@ -225478,7 +225550,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-15",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "6c021d52d27b2d96c5b128fb",
@@ -225503,7 +225575,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-22",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "8631544d789393aff2184579",
@@ -225528,7 +225600,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-25",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "a50763d91662cf7cbd03bf55",
@@ -225553,7 +225625,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-31",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "348519d418853d89c83eb15f",
@@ -225578,7 +225650,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-31",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "c61868c3e6a4e80ba50dd46f",
@@ -225603,7 +225675,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-23",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       }
     ],
     "archive": [
@@ -225638,7 +225710,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "ee662f0a4316976d226a3faf",
@@ -225666,7 +225738,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-11-02",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "31a85e22a24a7a4fba06c2c6",
@@ -225692,7 +225764,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-13",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "53beb385cf69a2c6c9d58738",
@@ -225720,7 +225792,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-10-11",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "54de011af7d8c2dd909bdca7",
@@ -225746,7 +225818,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-09",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "fccf23f08c21594b478a8eba",
@@ -225771,32 +225843,7 @@
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-15",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "1c3994be2343fbfec12b75eb",
-        "phrase": "ai pentest agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Research / test language"
-        ],
-        "documentIds": [
-          "82e59ca99747a30f4448713b"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-17",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
+        "lastSeenAt": "2027-01-01"
       },
       {
         "id": "c5b8f3f9ebf466d018560116",
@@ -225820,6 +225867,606 @@
         "spanDays": 0,
         "nextCheck": "Find another reporting owner, then look for customer use.",
         "firstObservedAt": "2026-12-18",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "4c86ecf4a14c2b41c2b94ce2",
+        "phrase": "die durable ai agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "8db593aca4eb4ab95c98be62"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-19",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "765fe6ab51182c33d47ad4f8",
+        "phrase": "browser ai agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Research / test language"
+        ],
+        "documentIds": [
+          "eb3cedc4f6a019f1193e826f"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-19",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "97a497ca9d38fd2da64a27e7",
+        "phrase": "quantum magnetic sensor",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "7a30400113fe1c571e941573"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-19",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "3af9de4c0e4d8c803402d686",
+        "phrase": "s3 no dect chip",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "cdad56674e218b5985e41551"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-20",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "e87ae6c33454d056da6f5b2e",
+        "phrase": "brilliant computer chip",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "5979f83109b8e87760c9c034"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-20",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "3ef373b6764292f934153671",
+        "phrase": "medical artificial intelligence agents",
+        "owners": [
+          "Nature"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "d121433271f7289a76564a02"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-21",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "0046f40494a78660e2b9437d",
+        "phrase": "security bulletin malicious agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "43c59fa6cdc7b4369f93f97d"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-22",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "3b5991a8218cf37b12283650",
+        "phrase": "concealing quantum computing",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "bbfdb10e3b19b2de92b4d8bc"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-22",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "32107bf7f6b96defea170038",
+        "phrase": "chinas memory chip",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "a154a3b6e380a9a92706fba8"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-23",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "2613fbce5bb6aa2188e21972",
+        "phrase": "modulation free stabilized lasers",
+        "owners": [
+          "Nature"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "aa9c447009a4ef290ae0ef72"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-24",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "bf1b9370c5468d978bfe9a56",
+        "phrase": "tiny 1980s chip",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "4b200a735e667b70e8573273"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-24",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "2bc1950665043a8c3d958534",
+        "phrase": "guardrails before ai agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "aeb2189be037ce96b7f5bc18"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-26",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "6e8670eb40329603a1373448",
+        "phrase": "computer chips",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "57cbd89fa86a5a84c48cbc0c"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-26",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "3c41eea57eef8f06bf9d2476",
+        "phrase": "ai coding agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "1ae45cd4e88ac64b0edc705c"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-10-11",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "80b06024a1b0155820939022",
+        "phrase": "biology compute",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "03f2b3972f243b94cebec971"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-27",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "a117cf138af3f18ddb9bb152",
+        "phrase": "templates so coding agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "4a4642e4131b0da65c00457f"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-29",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "49734da5abfa03a6dea37302",
+        "phrase": "ai attack agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "d7518e7f2a6994a16abe0b3f"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-29",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "0cfe297df4c90521e8f69186",
+        "phrase": "encrypted storage",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "8fe2c0118b88becc0ef1b7d9"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-29",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "6c021d52d27b2d96c5b128fb",
+        "phrase": "green hydrogen",
+        "owners": [
+          "MIT"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Deployment language"
+        ],
+        "documentIds": [
+          "aa9807fc63ed1f36f004af2d"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-22",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "8631544d789393aff2184579",
+        "phrase": "hermes agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "db4e75bdfd87cd402bef673c"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-25",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "a50763d91662cf7cbd03bf55",
+        "phrase": "mcp agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "0610f1cc98fbc6131a600b8b"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-31",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "348519d418853d89c83eb15f",
+        "phrase": "memristive chip",
+        "owners": [
+          "Nature"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "f3c4b51069d94d7c8ba8874f"
+        ],
+        "lanes": [
+          "research"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-31",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "c61868c3e6a4e80ba50dd46f",
+        "phrase": "multi agent",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Announcement / reporting"
+        ],
+        "documentIds": [
+          "087651faa7fe29e80c3eb704"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-23",
+        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
+        "lastSeenAt": "2027-01-01"
+      },
+      {
+        "id": "1c3994be2343fbfec12b75eb",
+        "phrase": "ai pentest agents",
+        "owners": [
+          "Hacker News"
+        ],
+        "recentDocuments": 1,
+        "priorDocuments": 0,
+        "momentumPercent": null,
+        "status": "Single-owner lead",
+        "evidenceTypes": [
+          "Research / test language"
+        ],
+        "documentIds": [
+          "82e59ca99747a30f4448713b"
+        ],
+        "lanes": [
+          "community"
+        ],
+        "spanDays": 0,
+        "nextCheck": "Find another reporting owner, then look for customer use.",
+        "firstObservedAt": "2026-12-17",
         "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
         "lastSeenAt": "2026-12-31"
       },
@@ -225849,231 +226496,6 @@
         "lastSeenAt": "2026-12-31"
       },
       {
-        "id": "4c86ecf4a14c2b41c2b94ce2",
-        "phrase": "die durable ai agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "8db593aca4eb4ab95c98be62"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-19",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "765fe6ab51182c33d47ad4f8",
-        "phrase": "browser ai agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Research / test language"
-        ],
-        "documentIds": [
-          "eb3cedc4f6a019f1193e826f"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-19",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "97a497ca9d38fd2da64a27e7",
-        "phrase": "quantum magnetic sensor",
-        "owners": [
-          "MIT"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "7a30400113fe1c571e941573"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-19",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "3af9de4c0e4d8c803402d686",
-        "phrase": "s3 no dect chip",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "cdad56674e218b5985e41551"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-20",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "e87ae6c33454d056da6f5b2e",
-        "phrase": "brilliant computer chip",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "5979f83109b8e87760c9c034"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-20",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "3ef373b6764292f934153671",
-        "phrase": "medical artificial intelligence agents",
-        "owners": [
-          "Nature"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "d121433271f7289a76564a02"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-21",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "0046f40494a78660e2b9437d",
-        "phrase": "security bulletin malicious agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "43c59fa6cdc7b4369f93f97d"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-22",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "3b5991a8218cf37b12283650",
-        "phrase": "concealing quantum computing",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "bbfdb10e3b19b2de92b4d8bc"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-22",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "32107bf7f6b96defea170038",
-        "phrase": "chinas memory chip",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "a154a3b6e380a9a92706fba8"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-23",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
         "id": "28988ba3a2f2578a056da52c",
         "phrase": "low cost robot",
         "owners": [
@@ -226088,356 +226510,6 @@
         ],
         "documentIds": [
           "a051f71bc77814ca3698d832"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-23",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "2613fbce5bb6aa2188e21972",
-        "phrase": "modulation free stabilized lasers",
-        "owners": [
-          "Nature"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "aa9c447009a4ef290ae0ef72"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-24",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "bf1b9370c5468d978bfe9a56",
-        "phrase": "tiny 1980s chip",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "4b200a735e667b70e8573273"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-24",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "2bc1950665043a8c3d958534",
-        "phrase": "guardrails before ai agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "aeb2189be037ce96b7f5bc18"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-26",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "6e8670eb40329603a1373448",
-        "phrase": "computer chips",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "57cbd89fa86a5a84c48cbc0c"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-26",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "3c41eea57eef8f06bf9d2476",
-        "phrase": "ai coding agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "1ae45cd4e88ac64b0edc705c"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-10-11",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "80b06024a1b0155820939022",
-        "phrase": "biology compute",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "03f2b3972f243b94cebec971"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-27",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "a117cf138af3f18ddb9bb152",
-        "phrase": "templates so coding agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "4a4642e4131b0da65c00457f"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-29",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "49734da5abfa03a6dea37302",
-        "phrase": "ai attack agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "d7518e7f2a6994a16abe0b3f"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-29",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "0cfe297df4c90521e8f69186",
-        "phrase": "encrypted storage",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "8fe2c0118b88becc0ef1b7d9"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-29",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "6c021d52d27b2d96c5b128fb",
-        "phrase": "green hydrogen",
-        "owners": [
-          "MIT"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Deployment language"
-        ],
-        "documentIds": [
-          "aa9807fc63ed1f36f004af2d"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-22",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "8631544d789393aff2184579",
-        "phrase": "hermes agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "db4e75bdfd87cd402bef673c"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-25",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "a50763d91662cf7cbd03bf55",
-        "phrase": "mcp agents",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "0610f1cc98fbc6131a600b8b"
-        ],
-        "lanes": [
-          "community"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-31",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "348519d418853d89c83eb15f",
-        "phrase": "memristive chip",
-        "owners": [
-          "Nature"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "f3c4b51069d94d7c8ba8874f"
-        ],
-        "lanes": [
-          "research"
-        ],
-        "spanDays": 0,
-        "nextCheck": "Find another reporting owner, then look for customer use.",
-        "firstObservedAt": "2026-12-31",
-        "caveat": "An extracted headline phrase, not a verified technology category or adoption claim.",
-        "lastSeenAt": "2026-12-31"
-      },
-      {
-        "id": "c61868c3e6a4e80ba50dd46f",
-        "phrase": "multi agent",
-        "owners": [
-          "Hacker News"
-        ],
-        "recentDocuments": 1,
-        "priorDocuments": 0,
-        "momentumPercent": null,
-        "status": "Single-owner lead",
-        "evidenceTypes": [
-          "Announcement / reporting"
-        ],
-        "documentIds": [
-          "087651faa7fe29e80c3eb704"
         ],
         "lanes": [
           "community"
@@ -229468,7 +229540,7 @@
         "lastSeenAt": "2026-10-09"
       }
     ],
-    "datedDocuments": 1801,
+    "datedDocuments": 1782,
     "comparableDays": 24,
     "note": "Daily sample, not whole-market coverage. Pattern grouping uses technical vocabulary; Open scan has no keyword gate. Momentum needs actual checks from every source today and on the preceding 28 Toronto calendar days, with unchanged collection contracts and dated samples. Cached checks cannot create extra days. Backfill, votes and headlines are not adoption. Older history without compatible per-source check receipts is retained for audit, not comparisons."
   },
