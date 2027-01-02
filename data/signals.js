@@ -1,5 +1,5 @@
 window.SIGNALDESK_DATA = {
-  "generatedAt": "2027-01-01T21:22:46.372Z",
+  "generatedAt": "2027-01-02T02:44:22.082Z",
   "dataMode": "real-public-no-key",
   "sourceNote": "Best-effort public data. Direct Reddit, Nasdaq and the unavailable Yahoo broad-news RSS adapter are paused; historical records remain available. Yahoo price quotes remain active. Source coverage reports matched tickers, not completeness.",
   "discoveryNote": "Fully dynamic universe: FINRA short-volume data builds the daily ticker list, supplemented by ticker extraction from public news articles and SEC filings. No hardcoded seed list.",
@@ -25,9 +25,8 @@ window.SIGNALDESK_DATA = {
   ],
   "failures": [
     "GDELT News: fetch failed",
-    "18x Price/Volume <ticker>: Yahoo 404 Not Found; Stooq skipped: stooq.com cooling down after an earlier failure",
-    "6x Price/Volume <ticker>: Yahoo no usable quote; Stooq skipped: stooq.com cooling down after an earlier failure",
-    "Price/Volume <ticker>: Yahoo 404 Not Found; Stooq 403 Forbidden",
+    "15x Price/Volume <ticker>: Yahoo 404 Not Found; Stooq skipped: stooq.com cooling down after an earlier failure",
+    "4x Price/Volume <ticker>: Yahoo no usable quote; Stooq skipped: stooq.com cooling down after an earlier failure",
     "Press Releases wire: 403 Forbidden"
   ],
   "sourceHealth": [
@@ -48,29 +47,29 @@ window.SIGNALDESK_DATA = {
     {
       "source": "StockTwits",
       "state": "covered",
-      "tickers": 50,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 52,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
       "source": "ApeWisdom",
       "state": "covered",
-      "tickers": 54,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 50,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
       "source": "Hacker News",
       "state": "covered",
-      "tickers": 16,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 19,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
       "source": "4chan",
       "state": "covered",
-      "tickers": 14,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 17,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
@@ -83,8 +82,8 @@ window.SIGNALDESK_DATA = {
     {
       "source": "Google News",
       "state": "covered",
-      "tickers": 27,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 16,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
@@ -98,7 +97,7 @@ window.SIGNALDESK_DATA = {
       "source": "SEC Filings",
       "state": "covered",
       "tickers": 3,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
@@ -111,15 +110,15 @@ window.SIGNALDESK_DATA = {
     {
       "source": "CNBC",
       "state": "covered",
-      "tickers": 5,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "tickers": 4,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
       "source": "MarketWatch",
       "state": "covered",
       "tickers": 1,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
@@ -133,7 +132,7 @@ window.SIGNALDESK_DATA = {
       "source": "Financial Media",
       "state": "covered",
       "tickers": 2,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
@@ -147,18 +146,185 @@ window.SIGNALDESK_DATA = {
       "source": "FINRA Short Volume",
       "state": "covered",
       "tickers": 21,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
+      "lastSeen": "2027-01-02T02:47:58.031Z",
       "reason": "Matched tickers in this snapshot; not a guarantee of complete coverage."
     },
     {
       "source": "Price/Volume",
       "state": "partial",
-      "tickers": 74,
-      "lastSeen": "2027-01-01T21:25:21.349Z",
-      "reason": "Price/Volume FY25: Yahoo 404 Not Found; Stooq skipped: stooq.com cooling down after an earlier failure"
+      "tickers": 75,
+      "lastSeen": "2027-01-02T02:47:58.031Z",
+      "reason": "Price/Volume XRPL: Yahoo 404 Not Found; Stooq skipped: stooq.com cooling down after an earlier failure"
     }
   ],
   "signals": [
+    {
+      "ticker": "TTD",
+      "name": "Trade Desk, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001671933",
+        "name": "Trade Desk, Inc.",
+        "observedAt": "2027-01-02T02:44:22.169Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Trade Desk Inc",
+        "The Trade Desk, Inc."
+      ],
+      "mentions": 44,
+      "aliases": [
+        "trade desk",
+        "trade"
+      ],
+      "lastPrice": 14.53,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 2.1082253507685333,
+      "relativeVolume": 0.8112131183354536,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 0,
+        "Hacker News": 13,
+        "4chan": 3,
+        "GDELT News": 0,
+        "Google News": 16,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Hacker News",
+          "title": "Not brutal enough for any of them to offer uncensored output, gestural/nonverbal interaction, error reimbursement, semantic analytics, or any meaningful differentiation. Plus, antitrust- like all law- is not singular nor unchanging in its p",
+          "url": "https://news.ycombinator.com/item?id=51136990",
+          "published": "2026-12-31T18:42:31Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "4chan",
+          "title": "Only 1.5 more days until Trump loses his ability to dump the markets. The democrats are coming to undo all the damage on January 3rd. What to expect - no more tariffs, no more trade wars. They'll cut off the funding to his operations in Ira",
+          "url": "https://boards.4chan.org/biz/thread/63117685",
+          "published": "2027-01-02T01:23:00.000Z",
+          "observedAt": "2027-01-02T02:41:35.085Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "trade"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "TTD Stock Faces ‘New Reality’ As Analyst Warns Of 50% Downside Risk - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWEdBQkhCckdfelJEdWFOX0Vvb1I5X0ExUWZtSkE0RzFNS0FZS0hGNEVtODFRSXlLNkVFTU9vLVR5SFBjeVpkay1DNkVjWGZYblRzRU1Vd1ZJUFpGT3kyV3J3MVpnUE9ZaDkxaEduSFBETUgtbXI4OGtjMjZvMEFFZWpYd01Dd1ZtVTZBSmZ6YVN0SEoyaExLOXpGWjEwZkFXRVZJeXd6MDNhS0V1d05nUmszT0h2Ql8yLVduU2lqOHBWR2Rfbi1Z?oc=5",
+          "published": "Fri, 01 Jan 2027 10:36:19 GMT",
+          "observedAt": "2027-01-02T02:43:34.592Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "TTD"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "The Trade Desk (TTD) Falls 3.8%, GF Score 84/100 - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDhZVk1oM1I5MUVFbG10YzhIOE1yb010SGhCWWpUVVM0dUpIbWY3RGhBUGc2LVdhZnp2SkxzdlVFa3VudmhKYml4TFl1SUIxMi1BNGlmTDFSZTRoWGFlZDdYZDBTQ09RQzhTa0lydUxsd2R3TG5PbWJyZFZ4MXZjTHQ2Q19lMERY?oc=5",
+          "published": "Wed, 30 Dec 2026 22:52:47 GMT",
+          "observedAt": "2027-01-02T02:43:34.593Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "TTD"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TTD Hey Democrats don&#39;t even think about it. Mojtaba Khamenei is dead.",
+          "url": "https://stocktwits.com/wahoowa96/message/672797137",
+          "published": "2027-01-02T02:39:40Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TTD",
+          "url": "https://stocktwits.com/wahoowa96/message/672797004",
+          "published": "2027-01-02T02:33:39Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits",
+        "4chan",
+        "Google News",
+        "Hacker News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 2.1082253507685333,
+      "rawRelativeVolume": 0.8112131183354536,
+      "sentiment": -0.03371212121212121,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "Google News",
+        "title": "TTD Stock Faces ‘New Reality’ As Analyst Warns Of 50% Downside Risk - Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWEdBQkhCckdfelJEdWFOX0Vvb1I5X0ExUWZtSkE0RzFNS0FZS0hGNEVtODFRSXlLNkVFTU9vLVR5SFBjeVpkay1DNkVjWGZYblRzRU1Vd1ZJUFpGT3kyV3J3MVpnUE9ZaDkxaEduSFBETUgtbXI4OGtjMjZvMEFFZWpYd01Dd1ZtVTZBSmZ6YVN0SEoyaExLOXpGWjEwZkFXRVZJeXd6MDNhS0V1d05nUmszT0h2Ql8yLVduU2lqOHBWR2Rfbi1Z?oc=5",
+        "published": "Fri, 01 Jan 2027 10:36:19 GMT",
+        "observedAt": "2027-01-02T02:43:34.592Z",
+        "companyMatch": {
+          "version": 1,
+          "kind": "symbol",
+          "value": "TTD"
+        },
+        "isNewsArticle": true
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "Hacker News",
+        "4chan",
+        "Google News"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "The Trade Desk, Inc.  (TTD) is an American multinational technology company that produces and services programmatic marketing automation with personalized real-time digital content.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/The_Trade_Desk",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 85,
+      "sector": "Technology Services",
+      "industry": "Packaged Software",
+      "profileIdentityVersion": 3,
+      "profileTitle": "The Trade Desk"
+    },
     {
       "ticker": "RDDT",
       "name": "Reddit, Inc.",
@@ -166,13 +332,13 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001713445",
         "name": "Reddit, Inc.",
-        "observedAt": "2027-01-01T21:22:46.447Z",
+        "observedAt": "2027-01-02T02:44:22.170Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
         "Reddit"
       ],
-      "mentions": 44,
+      "mentions": 41,
       "aliases": [
         "reddit"
       ],
@@ -188,11 +354,11 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 3,
+        "ApeWisdom": 2,
         "Hacker News": 17,
         "4chan": 6,
         "GDELT News": 0,
-        "Google News": 10,
+        "Google News": 8,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -210,7 +376,7 @@ window.SIGNALDESK_DATA = {
           "title": "$SPY hmmm cut off your spoil children? $META $RDDT",
           "url": "https://stocktwits.com/PMBTDtrading/message/672781642",
           "published": "2027-01-01T16:16:17Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -218,39 +384,39 @@ window.SIGNALDESK_DATA = {
           "title": "$NKE fell 49% in 2026. To get back to where it started the year, it has to go UP 96%. \n \nThat&#39;s the sneaky part about a big drop: the way back is always longer. Lululemon needs 111%. Reddit 119%. Coinbase 139%. And FICO, the credit scor",
           "url": "https://stocktwits.com/TraderX_Research/message/672776778",
           "published": "2027-01-01T08:55:28Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "Hacker News",
-          "title": "Spain has a lot more sunshine than Germany. \"TLDR More renewables, transmission, and battery storage.\" If it is so easy, why do Germans fail at this? They are neither stupid nor poor nor underdeveloped. But I don't think even China can boas",
-          "url": "https://news.ycombinator.com/item?id=51151893",
-          "published": "2027-01-01T20:43:06Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "Both here and on reddit, there seems to be a correlation between account age and comment quality",
+          "url": "https://news.ycombinator.com/item?id=51155325",
+          "published": "2027-01-02T02:15:16Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "Hacker News",
-          "title": "Not convinced. Under any hot topic where a person made a huge mistake, there are always many comments saying how stupid people in general are. It happens on most forums or social networks. And when I read comments on YouTube, reddit, TikTok",
-          "url": "https://news.ycombinator.com/item?id=51151571",
-          "published": "2027-01-01T20:13:33Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "I think it’s also that unlike a public chat or a forum, the feed is yours and you feel a responsibility for it not going awry. If your cycling buddy starts a fight with your aunt about where e-bikes are ok on trail or whatever, that feels b",
+          "url": "https://news.ycombinator.com/item?id=51155126",
+          "published": "2027-01-02T01:53:14Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY please donate to this charity ! $RDDT $META",
+          "url": "https://stocktwits.com/PMBTDtrading/message/672795327",
+          "published": "2027-01-02T01:32:14Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "Hacker News",
-          "title": "Reddit is that way ---->",
-          "url": "https://news.ycombinator.com/item?id=51151286",
-          "published": "2027-01-01T19:48:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "We were promised that scene in Terminator 2 where the last humans are fighting an army of shiny chrome terminators in the dark ruins of civilization. What we got instead is bot swarms on Reddit.",
-          "url": "https://news.ycombinator.com/item?id=51150147",
-          "published": "2027-01-01T18:30:05Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "https://js.guide This is my experiment on the content curation and exploration problem. Tired of the algorithmic timelines on x/reddit and just want a more focused feed about the stuff I'm interested in (web dev and etc). Any feedbacks are ",
+          "url": "https://news.ycombinator.com/item?id=51154174",
+          "published": "2027-01-02T00:06:53Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -270,15 +436,15 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -2.5281126781976693,
       "rawRelativeVolume": 1.653778429596664,
-      "sentiment": 0.014393939393939393,
+      "sentiment": 0.016260162601626015,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "Google News",
-        "title": "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUdkWk5zSldwaXlWamtHNlFQTFlMbTBPVVROSWFpV1JYT0dqMjNveC1sS1QtVXItUGwwRFdWQklHRV9YMG91RnZRLVdEYjV0c3NyZ0hZNDN3TTdqMV9KdVdTakJYVDJIV01EdWxzY01ZZVNCMnFJdW9aVTN0eUlWbE9LcC1fbmJ0TGxkSm1uSHQycE50SDRxajVSTWFfYy1pSnc?oc=5",
-        "published": "Fri, 01 Jan 2027 13:00:05 GMT",
-        "observedAt": "2027-01-01T21:22:01.066Z",
+        "title": "Reddit Inc (RDDT) Stock News Today - TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tM1dzR055Qk1oZ0xRX0JOMXpqbEJFV0FUcnlEWm11TmZSUUQyRmd1WU54R3ZLYTJRRlFMSktHR2lBa05PYURWb0NIaExGbkZBQl9TdGE1eHRzbmNtQTV3ZjFNa0NhblZnNTlyQ2pDdS1JUy1KeFlGdQ?oc=5",
+        "published": "Fri, 01 Jan 2027 22:00:50 GMT",
+        "observedAt": "2027-01-02T02:43:33.240Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
@@ -334,196 +500,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 85
-    },
-    {
-      "ticker": "PSA",
-      "name": "Public Storage",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001393311",
-        "name": "Public Storage",
-        "observedAt": "2027-01-01T21:22:46.447Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [],
-      "mentions": 35,
-      "aliases": [
-        "public storage",
-        "public"
-      ],
-      "lastPrice": 316.56,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.5977656238705285,
-      "relativeVolume": 0.7606466141687106,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 20,
-        "4chan": 4,
-        "GDELT News": 0,
-        "Google News": 2,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$NSA National Storage was acquired by Public Storage $PSA in July 2026 so NSA no longer trades as an independent stock.",
-          "url": "https://stocktwits.com/Nuclear_Elvis/message/672019847",
-          "published": "2026-12-18T18:36:59Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "It's the iPhone moment with Jobs on stage. It's ChatGPT 3.5 being dropped onto the public. It's the Mother of all Demos. It's SpaceX landing the twin boosters back in 2020. There have been enough of these moments representing a leap, that w",
-          "url": "https://news.ycombinator.com/item?id=51146814",
-          "published": "2027-01-01T13:54:05Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "In the US, some states seems to be actually abandoned, with no public power. West virginia is in my very, very limited experience, the worst offender, but i have heard some very weird stories about Louisiana and misourri/mississipi.",
-          "url": "https://news.ycombinator.com/item?id=51151340",
-          "published": "2027-01-01T19:53:36Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "As it's just an app for me, I didn't test it very much. I weigh myself, and I have a setting for the app to add a \"fudge factor\" so if I find I'm not losing weight, I'll tell it to up all its estimates by 10% or something. Claude did tell m",
-          "url": "https://news.ycombinator.com/item?id=51149772",
-          "published": "2027-01-01T18:04:50Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "What they aren't shouting in the launch tweets: consumer Grok's terms grab a permanent, royalty-free license to your inputs \"for any purpose.\" Verbatim from SpaceXSI's Consumer Terms of Service on spacexsi.com: \"you grant an irrevocable, pe",
-          "url": "https://news.ycombinator.com/item?id=51149631",
-          "published": "2027-01-01T17:55:58Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "I think of AI as the ultimate expression of supply-side economics. Which sounds fine, until we think about how economics is built on scarcity, and what happens when that scarcity is no longer there. But first some background: https://www.im",
-          "url": "https://news.ycombinator.com/item?id=51149581",
-          "published": "2027-01-01T17:52:12Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "4chan",
-        "Google News",
-        "StockTwits",
-        "Hacker News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.5977656238705285,
-      "rawRelativeVolume": 0.7606466141687106,
-      "sentiment": 0.04435374149659863,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "Public Storage stock underperforms Thursday when compared to competitors - MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXp2OVFmTnZhQ2ZvVy1vQV9GRjkwbjhPRXNMVkozS2NnTXJRdHlaWTVuT2NudFRDUVVwRlpnOXBSUFBHSDAwWWZwelJ5azZ1MWRmWFBsM1FtYWVqU0RsNGhkNUlxd3dYeHhsWHRLamtjQmJTYURCUFM3UjRhUHkzZkZWUzl6bERtWXZubk9mSG0tX21qdXdGdVJKc1FDNWl3YmwtazJkNU9LSVpOdlkxbEJ5Z0cwWm9PTllLYmlVODJiWlpqLXlrYkxjZ1R1VzlVMUJBa0ZvazhpRVFURG9EZVBtV0Q?oc=5",
-        "published": "Thu, 31 Dec 2026 21:46:00 GMT",
-        "observedAt": "2027-01-01T21:22:04.480Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "company-name",
-          "value": "public storage"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "4chan",
-        "Google News"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "4chan"
-      ],
-      "momentum": null,
-      "description": "Public Storage, headquartered in Frisco, Texas, is a real estate investment trust that invests in self storage.  It is the largest brand of self-storage services in the US and owns approximately 9% of the self storage square footage in the U.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Public_Storage",
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 3,
-        "Hacker News": 20,
-        "4chan": 3,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 73.84819257036304,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Public Storage"
+      "signalScore": 84.70406640971935
     },
     {
       "ticker": "TV",
@@ -532,11 +515,11 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000912892",
         "name": "Grupo Televisa, S.A.B.",
-        "observedAt": "2027-01-01T21:22:46.448Z",
+        "observedAt": "2027-01-02T02:44:22.170Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [],
-      "mentions": 28,
+      "mentions": 33,
       "aliases": [
         "grupo televisa s a b",
         "grupo"
@@ -555,7 +538,7 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 0,
         "Hacker News": 0,
-        "4chan": 20,
+        "4chan": 25,
         "GDELT News": 0,
         "Google News": 0,
         "Bing News": 0,
@@ -575,7 +558,7 @@ window.SIGNALDESK_DATA = {
           "title": "/smg/ - Stock Market General New Year New Gains Edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html [YouTube] Bloomberg Business News Live (embed) [Embed] [Vimeo] Kall",
           "url": "https://boards.4chan.org/biz/thread/63115897",
           "published": "2027-01-01T01:10:15.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -583,7 +566,15 @@ window.SIGNALDESK_DATA = {
           "title": "look how the tone of siriusxm $SIRI earnings releases has been trending up. more positive words than negative ones, and the latest reads warmer than usual \n \nit also raised full year 2026 guidance by $25 million on revenue, adjusted ebitda ",
           "url": "https://stocktwits.com/AdamBrennan2/message/670578725",
           "published": "2026-12-02T15:31:54Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "4chan",
+          "title": "/smg/ - Stock Market General Sloorper, Scoopsies, and Baggot owe me $1000 each edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html [YouTube] Bloomberg Business News Li",
+          "url": "https://boards.4chan.org/biz/thread/63117199",
+          "published": "2027-01-01T22:00:19.000Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -591,7 +582,7 @@ window.SIGNALDESK_DATA = {
           "title": "/smg/ - Stock Market General \"Sic Semper Ursa\" / The Break of Dawn Edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html [YouTube] Bloomberg Business News Live (embed) [",
           "url": "https://boards.4chan.org/biz/thread/63115003",
           "published": "2026-12-31T18:33:02.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -599,7 +590,7 @@ window.SIGNALDESK_DATA = {
           "title": "/smg/ - Stock Market General - Last Day of the Year edition Futureman Edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html [YouTube] Bloomberg Business News Live (embed",
           "url": "https://boards.4chan.org/biz/thread/63114331",
           "published": "2026-12-31T14:28:01.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -607,15 +598,7 @@ window.SIGNALDESK_DATA = {
           "title": "/smg/ - Stock Market General - Frasier Edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html https://www.youtube.com/watch?v=QB5 BNdBFujE [Embed] https://vimeo.com/78346",
           "url": "https://boards.4chan.org/biz/thread/63113517",
           "published": "2026-12-31T03:08:12.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$TV horrifying how this isn’t much higher",
-          "url": "https://stocktwits.com/scdtrader213/message/672291328",
-          "published": "2026-12-23T13:26:26Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         }
       ],
@@ -632,7 +615,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": 1.5706824032917677,
       "rawRelativeVolume": 0.8405888450541648,
-      "sentiment": 0.07023809523809524,
+      "sentiment": 0.05959595959595959,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -640,7 +623,7 @@ window.SIGNALDESK_DATA = {
         "title": "/smg/ - Stock Market General New Year New Gains Edition >Educational sites: https://www.investopedia.com >Financial TV Streams: https://www.newslive.com/american/c nbc.html [YouTube] Bloomberg Business News Live (embed) [Embed] [Vimeo] Kall",
         "url": "https://boards.4chan.org/biz/thread/63115897",
         "published": "2027-01-01T01:10:15.000Z",
-        "observedAt": "2027-01-01T21:22:46.370Z",
+        "observedAt": "2027-01-02T02:44:22.079Z",
         "companyMatch": null,
         "isNewsArticle": false
       },
@@ -668,7 +651,7 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 0,
         "Hacker News": 0,
-        "4chan": 22,
+        "4chan": 20,
         "GDELT News": 0,
         "Google News": 0,
         "Bing News": 0,
@@ -686,50 +669,48 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 73.79034884972734
+      "signalScore": 78.48791837754356
     },
     {
-      "ticker": "WM",
-      "name": "Waste Management Inc",
+      "ticker": "USO",
+      "name": "United States Oil Fund, LP",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000823768",
-        "name": "Waste Management Inc",
-        "observedAt": "2027-01-01T21:22:46.448Z",
+        "cik": "0001327068",
+        "name": "United States Oil Fund, LP",
+        "observedAt": "2027-01-02T02:44:22.170Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Waste Management",
-        "Waste Management, Inc."
+        "United States Oil Fund"
       ],
-      "mentions": 33,
+      "mentions": 16,
       "aliases": [
-        "waste management",
-        "waste"
+        "united states oil fund lp"
       ],
-      "lastPrice": 240.21,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "lastPrice": 136.25,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
       "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.24501787553175003,
-      "relativeVolume": 0.5448644301470589,
+      "instrumentType": "ETF",
+      "priceMove": 4.5583627908022395,
+      "relativeVolume": 1.7010720142906122,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 17,
-        "4chan": 3,
+        "StockTwits": 13,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
         "GDELT News": 0,
-        "Google News": 4,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -743,278 +724,105 @@ window.SIGNALDESK_DATA = {
       },
       "latest": [
         {
-          "source": "Hacker News",
-          "title": "You can have your opinion, but I still think you are reading too much technical risk assessment into a purely prescriptive compliance guidance. \"Deprecated\" and \"Disallowed\" are not terms that convey a technical risk assessment, they are co",
-          "url": "https://news.ycombinator.com/item?id=51144789",
-          "published": "2027-01-01T09:48:26Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "4chan",
-          "title": "I am sincere when I say this but would asking about how to sell a not used but owned sex doll fall under this board with business and finances? Im stuck with an expensive ass embarassing paper weight that I want gone but I detest waste.",
-          "url": "https://boards.4chan.org/biz/thread/63114472",
-          "published": "2026-12-31T15:14:49.000Z",
-          "observedAt": "2027-01-01T21:19:55.440Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "waste"
-          }
-        },
-        {
-          "source": "Hacker News",
-          "title": "What you describe is largely owed to the rise of two families of subcultures that have for many decades embraced anti-intellectualism in escalating fashion. One of these is startup, management, and business culture. On the other side is mod",
-          "url": "https://news.ycombinator.com/item?id=50924416",
-          "published": "2026-12-16T19:11:21Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Google News",
-          "title": "Waste Management, Inc. (WM) Stock Price Today: $240.21 - Pluang",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IbUpEQm1NdEJmekk3TGY2d1VXS2I0VFlXbmhmWHg5aDI1LWVkc2lwb1BVYmZqSnE3enpkMDBqNGJ6ZC1fQTc0SWl3VE5YbG1kbE9TYjBDRQ?oc=5",
-          "published": "Fri, 01 Jan 2027 06:09:07 GMT",
-          "observedAt": "2027-01-01T21:22:11.025Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "symbol",
-            "value": "WM"
-          }
-        },
-        {
           "source": "StockTwits",
-          "title": "@Techdamentals  Growing, yes, net income up 36.0 percent to $820 million on $6.85 billion of sales is a toll doing its job. Do you see margin or volume carrying $WM next?",
-          "url": "https://stocktwits.com/ScarcityFile/message/672713407",
-          "published": "2026-12-31T13:38:28Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$USO We just dropped a MOAB on Iran lol.  Those Epstein Files must be spicy.",
+          "url": "https://stocktwits.com/jeremyaudio/message/672797034",
+          "published": "2027-01-02T02:34:37Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "@Atlas358  Beautiful trash, $WM at $240 still collects on routes and landfills nobody wants to permit again. Is pricing power your favorite part too?",
-          "url": "https://stocktwits.com/ScarcityFile/message/672713240",
-          "published": "2026-12-31T13:36:02Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$USO So we getting the file or no?",
+          "url": "https://stocktwits.com/StockHackerBoy/message/672797234",
+          "published": "2027-01-02T02:43:45Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "The Thursday (Dec 31) close had $USO up 4.6%. It is the biggest one-day move in 13 sessions. A normal day moves the fund 1.9%, and volume was 1.7x its average. \n \nDark pools: Thursday (Dec 31) was the 2nd-busiest of the last 20 sessions for",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672797127",
+          "published": "2027-01-02T02:39:04Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$USO $DJT  \nhttps://youtu.be/KE0Gmd6NZp4",
+          "url": "https://stocktwits.com/IdioSyncro/message/672797097",
+          "published": "2027-01-02T02:37:24Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "tankers are the oil tell; for btc i&#39;d watch whether $48,880 caps the next bounce before pinning the selloff on crude. $BTC.X $USO",
+          "url": "https://stocktwits.com/Jonos_SC/message/672797049",
+          "published": "2027-01-02T02:35:18Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$USO 3.25 tomorrow",
+          "url": "https://stocktwits.com/Rvazstocksfl/message/672796984",
+          "published": "2027-01-02T02:32:50Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom",
-        "4chan",
-        "Google News",
         "StockTwits",
-        "Hacker News"
+        "ApeWisdom"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -0.24501787553175003,
-      "rawRelativeVolume": 0.5448644301470589,
-      "sentiment": 0.08181818181818182,
+      "rawPriceMove": 4.5583627908022395,
+      "rawRelativeVolume": 1.7010720142906122,
+      "sentiment": -0.01875,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "Waste Management, Inc. (WM) Stock Price Today: $240.21 - Pluang",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IbUpEQm1NdEJmekk3TGY2d1VXS2I0VFlXbmhmWHg5aDI1LWVkc2lwb1BVYmZqSnE3enpkMDBqNGJ6ZC1fQTc0SWl3VE5YbG1kbE9TYjBDRQ?oc=5",
-        "published": "Fri, 01 Jan 2027 06:09:07 GMT",
-        "observedAt": "2027-01-01T21:22:11.025Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "WM"
-        },
-        "isNewsArticle": true
+        "source": "StockTwits",
+        "title": "$USO We just dropped a MOAB on Iran lol.  Those Epstein Files must be spicy.",
+        "url": "https://stocktwits.com/jeremyaudio/message/672797034",
+        "published": "2027-01-02T02:34:37Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
       "unverifiedMarketCap": null,
       "quarantinedNews": [],
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "4chan",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": "Waste Management, Inc. , doing business as WM, is an American waste management company operating in North America.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Waste_Management%2C_Inc.",
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 72.60221617878999,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Waste Management, Inc."
-    },
-    {
-      "ticker": "BB",
-      "name": "BLACKBERRY Ltd",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001070235",
-        "name": "BLACKBERRY Ltd",
-        "observedAt": "2027-01-01T21:22:46.448Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "BlackBerry",
-        "BlackBerry Limited"
-      ],
-      "mentions": 24,
-      "aliases": [
-        "blackberry"
-      ],
-      "lastPrice": 14.34,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.8298757802932211,
-      "relativeVolume": 1.8584975199700566,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 11,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$BB Come Monday",
-          "url": "https://stocktwits.com/superrush/message/672788050",
-          "published": "2027-01-01T21:21:43Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB",
-          "url": "https://stocktwits.com/algotradealert/message/672787968",
-          "published": "2027-01-01T21:17:37Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB",
-          "url": "https://stocktwits.com/algotradealert/message/672787854",
-          "published": "2027-01-01T21:11:38Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB https://news.clearancejobs.com/2027/01/01/the-bull-case-for-blackberry-secure-communications-qnx-and-growth-beyond-cars/",
-          "url": "https://stocktwits.com/Filter1/message/672787536",
-          "published": "2027-01-01T20:54:45Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB",
-          "url": "https://stocktwits.com/algotradealert/message/672787531",
-          "published": "2027-01-01T20:54:33Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB",
-          "url": "https://stocktwits.com/algotradealert/message/672787526",
-          "published": "2027-01-01T20:54:19Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "Google News",
-        "StockTwits",
-        "Hacker News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.8298757802932211,
-      "rawRelativeVolume": 1.8584975199700566,
-      "sentiment": 0.012499999999999999,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-        "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-        "observedAt": "2027-01-01T21:20:28.739Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "exchange-symbol",
-          "value": "BB"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
+        "ApeWisdom"
       ],
       "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
+        "ApeWisdom"
       ],
       "momentum": null,
-      "description": "BlackBerry Limited, formerly Research In Motion (RIM), is a Canadian software company specializing in secure communications and the Internet of Things (IoT).  Founded in 1984, it was known for developing the BlackBerry brand of wireless mobile devices from 1999 to 2016.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/BlackBerry_Limited",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 3,
-        "Hacker News": 11,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -1023,54 +831,179 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "previousExcludedNewsSources": [],
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 71.95249516259229,
-      "profileIdentityVersion": 3,
-      "profileTitle": "BlackBerry Limited"
+      "signalScore": 77.57226656362838,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
     },
     {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
+      "ticker": "PSA",
+      "name": "Public Storage",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001318605",
-        "name": "Tesla, Inc.",
-        "observedAt": "2027-01-01T21:22:46.448Z",
+        "cik": "0001393311",
+        "name": "Public Storage",
+        "observedAt": "2027-01-02T02:44:22.170Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
-      "providerNames": [
-        "Tesla"
-      ],
-      "mentions": 32,
+      "providerNames": [],
+      "mentions": 33,
       "aliases": [
-        "tesla"
+        "public storage",
+        "public"
       ],
-      "lastPrice": 389.99,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "lastPrice": 316.56,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": 0.6321905870511291,
-      "relativeVolume": 0.7747799881221367,
+      "priceMove": -1.5977656238705285,
+      "relativeVolume": 0.7606466141687106,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 3,
-        "Hacker News": 15,
+        "ApeWisdom": 1,
+        "Hacker News": 19,
+        "4chan": 3,
+        "GDELT News": 0,
+        "Google News": 2,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$NSA National Storage was acquired by Public Storage $PSA in July 2026 so NSA no longer trades as an independent stock.",
+          "url": "https://stocktwits.com/Nuclear_Elvis/message/672019847",
+          "published": "2026-12-18T18:36:59Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Hacker News",
+          "title": "It's the iPhone moment with Jobs on stage. It's ChatGPT 3.5 being dropped onto the public. It's the Mother of all Demos. It's SpaceX landing the twin boosters back in 2020. There have been enough of these moments representing a leap, that w",
+          "url": "https://news.ycombinator.com/item?id=51146814",
+          "published": "2027-01-01T13:54:05Z",
+          "observedAt": "2027-01-02T02:44:22.082Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Hacker News",
+          "title": "Chuck Tingle had an good comment about this: https://bsky.app/profile/chucktingle.bsky.social/post/3n633p... very strange watching discussions of dracula and frankenstein enter the public domain after the entire AI industrial complex just b",
+          "url": "https://news.ycombinator.com/item?id=51154588",
+          "published": "2027-01-02T00:48:49Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Hacker News",
+          "title": "Not trying to be ironic here, but if our futures are determined by our political class administering the economy as well as the public sector, thats actually the worst case scenario. Effectively we would be putting the group that is least c",
+          "url": "https://news.ycombinator.com/item?id=51153051",
+          "published": "2027-01-01T22:28:13Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Hacker News",
+          "title": "Our Use of User Content. In choosing to submit, create, generate, record, post, or display Inputs on or through the Service, you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to ",
+          "url": "https://news.ycombinator.com/item?id=51152618",
+          "published": "2027-01-01T21:44:14Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Hacker News",
+          "title": ">When I use an AI assistant, this should be private input The AI tool needs to move, store, examine etc the content whether its public or not. Standard cloud service boilerplate.",
+          "url": "https://news.ycombinator.com/item?id=51152394",
+          "published": "2027-01-01T21:23:39Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "4chan",
+        "Google News",
+        "StockTwits",
+        "Hacker News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:02.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.5977656238705285,
+      "rawRelativeVolume": 0.7606466141687106,
+      "sentiment": 0.05714285714285714,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "Google News",
+        "title": "Public Storage stock underperforms Thursday when compared to competitors - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXp2OVFmTnZhQ2ZvVy1vQV9GRjkwbjhPRXNMVkozS2NnTXJRdHlaWTVuT2NudFRDUVVwRlpnOXBSUFBHSDAwWWZwelJ5azZ1MWRmWFBsM1FtYWVqU0RsNGhkNUlxd3dYeHhsWHRLamtjQmJTYURCUFM3UjRhUHkzZkZWUzl6bERtWXZubk9mSG0tX21qdXdGdVJKc1FDNWl3YmwtazJkNU9LSVpOdlkxbEJ5Z0cwWm9PTllLYmlVODJiWlpqLXlrYkxjZ1R1VzlVMUJBa0ZvazhpRVFURG9EZVBtV0Q?oc=5",
+        "published": "Thu, 31 Dec 2026 21:46:00 GMT",
+        "observedAt": "2027-01-02T02:43:40.324Z",
+        "companyMatch": {
+          "version": 1,
+          "kind": "company-name",
+          "value": "public storage"
+        },
+        "isNewsArticle": true
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan",
+        "Google News"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan",
+        "Google News"
+      ],
+      "momentum": null,
+      "description": "Public Storage, headquartered in Frisco, Texas, is a real estate investment trust that invests in self storage.  It is the largest brand of self-storage services in the US and owns approximately 9% of the self storage square footage in the U.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Public_Storage",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 1,
+        "Hacker News": 20,
         "4chan": 4,
         "GDELT News": 0,
         "Google News": 2,
@@ -1082,64 +1015,449 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 74.37201750011634,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Public Storage"
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001783879",
+        "name": "Robinhood Markets, Inc.",
+        "observedAt": "2027-01-02T02:44:22.170Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Robinhood Markets Inc"
+      ],
+      "mentions": 31,
+      "aliases": [
+        "robinhood markets",
+        "robinhood"
+      ],
+      "lastPrice": 69.96,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.4553198418539961,
+      "relativeVolume": 0.7433319225764623,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 10,
+        "ApeWisdom": 0,
+        "Hacker News": 1,
+        "4chan": 10,
+        "GDELT News": 0,
+        "Google News": 10,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
         "FINRA Short Volume": 1,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$TSLA 420 maybe 425 430 even if mkt goes green \nweekly here",
-          "url": "https://stocktwits.com/Meatballtrades/message/672787982",
-          "published": "2027-01-01T21:18:25Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$HOOD Robinhood 2030 stock forecast: The model reserves 14 cents of equity for each new dollar of margin lending and 30 cents for each new dollar of card balances. Growing the credit book can consume cash even as reported earnings rise. \nht",
+          "url": "https://stocktwits.com/BrokeStudentProblems/message/672795965",
+          "published": "2027-01-02T01:53:23Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$TSLA",
-          "url": "https://stocktwits.com/HoodrichInvestor/message/672787862",
-          "published": "2027-01-01T21:12:14Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$HOOD into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672795816",
+          "published": "2027-01-02T01:48:24Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$SPY idk guys, the weekly says it could roll over  \nthe reversal isnt complete, last candle a doji...indecisive \nTrade what you see as always \nand follow volume=they can&#39;t hide it $TSLA $QQQ etc",
-          "url": "https://stocktwits.com/Meatballtrades/message/672787664",
-          "published": "2027-01-01T21:02:03Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$HOOD longterm=not a day trade \nthey dump it at open or run then dump \n= buy n hold works sell into opening spike on huge leg ups overnight \ngood luck",
+          "url": "https://stocktwits.com/Meatballtrades/message/672788031",
+          "published": "2027-01-01T21:20:31Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
-          "source": "Hacker News",
-          "title": "It may seem to be, or that it should be, if you just look at developer salaries and API costs, but if this was really true then companies (Apple, Uber, Tesla ...) would not be cutting down on per-developer AI spending and would instead be c",
-          "url": "https://news.ycombinator.com/item?id=51151937",
-          "published": "2027-01-01T20:46:00Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "source": "Google News",
+          "title": "Robinhood Markets, Inc. (HOOD) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlBWNTJHTlY4Y3BsZ3REaVl6dDVlN3M3d0xXdkZzRDk3X3phbHVBbEJYSHl4Q2xpU3Y4RnJGR1FSTkROV3NuVXBfT3Byb3BydThXa194VnAzNC1ReER0c0RkaHpDMXkxUDRCeDBnRVJ3MmwtZ1dFbUdXM3lTb3JveXJCV1UyWmFYWXVqa3lWRTdmQVdFdXNOSndqcnVZUQ?oc=5",
+          "published": "Wed, 30 Dec 2026 21:45:04 GMT",
+          "observedAt": "2027-01-02T02:43:26.493Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "HOOD"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "Robinhood Markets, Inc. Stock 12‑Month Price Target Cut to $116.16, Implies 61% Upside - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2dnLVB3QTlqZ3h3SlVTSVl0X0ptZjZHVkl1SHdLSFRSUzZKQVUyTmduRmh1N1VmVm5oSm1jc3hYVUktR2NfNWg0S1BGcEZNRElPTGRDM2dqNldab0Y5eUZNcDVsNWxiTzVDdHNPUHV2eTNRYnlyejZmMkhXUXBYV3BNeTY1d0hPX0RkaExTZlFmaHc4SUZ2Y3BxT2RZMWc0VWQ0czJiUlEyV2Vta01iQ0lSOGxZR2VURkNBVzFmalRWUkNWTURvOTJDQURTNVVxT0xXUFVQVFJ0UVk?oc=5",
+          "published": "Wed, 30 Dec 2026 07:20:00 GMT",
+          "observedAt": "2027-01-02T02:43:26.494Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "robinhood markets"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X \n\n$32K incoming !\n\n$MSTR $IBIT $COIN $HOOD",
+          "url": "https://stocktwits.com/NatoshiSakomato/message/672796591",
+          "published": "2027-01-02T02:18:15Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits",
+        "4chan",
+        "Google News",
+        "Hacker News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -0.4553198418539961,
+      "rawRelativeVolume": 0.7433319225764623,
+      "sentiment": 0.08387096774193548,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "Google News",
+        "title": "Robinhood Markets, Inc. (HOOD) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlBWNTJHTlY4Y3BsZ3REaVl6dDVlN3M3d0xXdkZzRDk3X3phbHVBbEJYSHl4Q2xpU3Y4RnJGR1FSTkROV3NuVXBfT3Byb3BydThXa194VnAzNC1ReER0c0RkaHpDMXkxUDRCeDBnRVJ3MmwtZ1dFbUdXM3lTb3JveXJCV1UyWmFYWXVqa3lWRTdmQVdFdXNOSndqcnVZUQ?oc=5",
+        "published": "Wed, 30 Dec 2026 21:45:04 GMT",
+        "observedAt": "2027-01-02T02:43:26.493Z",
+        "companyMatch": {
+          "version": 1,
+          "kind": "symbol",
+          "value": "HOOD"
+        },
+        "isNewsArticle": true
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "Hacker News",
+        "4chan",
+        "Google News"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 74.03092043778537,
+      "sector": "Finance",
+      "industry": "Investment Banks Or Brokers"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001679788",
+        "name": "Coinbase Global, Inc.",
+        "observedAt": "2027-01-02T02:44:22.170Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Coinbase Global Inc"
+      ],
+      "mentions": 25,
+      "aliases": [
+        "coinbase global",
+        "coinbase"
+      ],
+      "lastPrice": 94.46,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 1.2432978674166595,
+      "relativeVolume": 0.758369637888745,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 9,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 8,
+        "GDELT News": 0,
+        "Google News": 8,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$COIN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672795715",
+          "published": "2027-01-02T01:44:52Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$TSLA $SPCX   \nDefinitely NOT two dudes is robot suits..  \nHow f&#39;n stupid are you Stans?  \nhttps://www.youtube.com/watch?v=mTotwVlZJhg",
-          "url": "https://stocktwits.com/shirtburglar/message/672787163",
-          "published": "2027-01-01T20:34:17Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$COIN $MSTR $SPY $QQQ $BTC.X Bitcoin falls under $47,000 as US, Israel and Iran resume war. \n\n$350,000,000 liquidated from the crypto market in the past 3 hours.\n😳😳🔴🔴",
+          "url": "https://stocktwits.com/EconomyEngine/message/672792805",
+          "published": "2027-01-02T00:19:36Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Google News",
+          "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmhKemNpTmxoLTlyYVdfV2gySDZHbF91UHdMdkJRdkVEdi1xUFo3UlFhVl9tS0hncVMxSks0ck1ieHpWOTFULU5SOXZjZHVYOXp5WTd1enNiVkhTUmRtV1ZxSnJnVlJOLVNOb0xmbXRUNUhVYm13TEQ5VzZ6MzVxTDVKcnpTWmJPNGoxemhvd1J6TEtRZGduY0V3Yndka3g3UUlOVy0xQ1ZJQjhIcEtMT2dET3d6Wkctek5ScEhB?oc=5",
+          "published": "Fri, 01 Jan 2027 07:33:01 GMT",
+          "observedAt": "2027-01-02T02:43:31.936Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "coinbase"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "Coinbase Stock Rises 4%, Bitcoin Reclaims $50,000 - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOC1tWjJZNGE4c3JvMm5URlE0Z0Jkd3lXUVIyVDZzWFg0cWxscUNWLVR6VzFCRXJfRUdIVXhQN2xnSkpnTzQ3TE5WbUIybU51bUFaSnJJYzVVelBOb1RhQ0lfRXdSVk1xYXdZYkRjcVdMSld6SjJEdlJCUGVyN1Fwc0plM2pibDBmR25LeHh5V1lSVnpqRWxraGkwZ0lhUnpEcnk2R0JFTEpWZw?oc=5",
+          "published": "Thu, 31 Dec 2026 13:49:43 GMT",
+          "observedAt": "2027-01-02T02:43:31.936Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "coinbase"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "Coinbase and Robinhood Stocks Fall as Top Analyst Weighs In After Court Order on Stock Perps - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2tsc1pDaV92bEZYeU45eWV0dE1nNDdSMkZhN2pkbHd1eDNpdHpmZVc5RFFVaWlFLTlTeExOZDFQY1ZjamdHMF9vUUdTWWEyRU1ucXoydHN6UGhPZHhyLUEzZGdpbFVkWWlWXzJxMXNsSnZYd011TWdMMmp4akd2eDVfVmF2cC1WQzd1MUJReVI1X0R2VFFrbGFGT1FrWVNNU0tIMVBZemFWQlJhbWRwV0JMZVdOMllReEF2Q2k2WQ?oc=5",
+          "published": "Wed, 30 Dec 2026 17:22:10 GMT",
+          "observedAt": "2027-01-02T02:43:31.936Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "coinbase"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY Stock perps are trading below Thursday&#39;s close tonight. \n \nS&amp;P 500 perp down about 1.1%, Nasdaq 100 about 1.2%, MSTR about 4.5% (9:25 PM ET). Weekend trading is thin, so it&#39;s a read, not Monday&#39;s open. \n \nThe Perps page",
+          "url": "https://stocktwits.com/TraderX_Research/message/672796830",
+          "published": "2027-01-02T02:27:22Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits",
+        "4chan",
+        "Google News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 1.2432978674166595,
+      "rawRelativeVolume": 0.758369637888745,
+      "sentiment": 0.068,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "Google News",
+        "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmhKemNpTmxoLTlyYVdfV2gySDZHbF91UHdMdkJRdkVEdi1xUFo3UlFhVl9tS0hncVMxSks0ck1ieHpWOTFULU5SOXZjZHVYOXp5WTd1enNiVkhTUmRtV1ZxSnJnVlJOLVNOb0xmbXRUNUhVYm13TEQ5VzZ6MzVxTDVKcnpTWmJPNGoxemhvd1J6TEtRZGduY0V3Yndka3g3UUlOVy0xQ1ZJQjhIcEtMT2dET3d6Wkctek5ScEhB?oc=5",
+        "published": "Fri, 01 Jan 2027 07:33:01 GMT",
+        "observedAt": "2027-01-02T02:43:31.936Z",
+        "companyMatch": {
+          "version": 1,
+          "kind": "company-name",
+          "value": "coinbase"
+        },
+        "isNewsArticle": true
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "4chan",
+        "Google News"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 71.55473749846777,
+      "sector": "Finance",
+      "industry": "Investment Banks Or Brokers"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001326801",
+        "name": "Meta Platforms, Inc.",
+        "observedAt": "2027-01-02T02:44:22.170Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Meta Platforms (Facebook)"
+      ],
+      "mentions": 31,
+      "aliases": [
+        "meta platforms",
+        "meta"
+      ],
+      "lastPrice": 703.13,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.2921201994178002,
+      "relativeVolume": 1.0626751216634716,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 2,
+        "Hacker News": 19,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 2,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$META into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672795469",
+          "published": "2027-01-02T01:37:27Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$BB 🔺you will see 26 $BEFORE  500 likely in 1 day this year😈\nThe FiB🔺\n$WTF …loading \n$TSLA \n$NVDA \n$SPY",
-          "url": "https://stocktwits.com/johnwaves/message/672787160",
-          "published": "2027-01-01T20:34:07Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$META Meta 2028 stock forecast: Depreciation and amortization rises from $53.1B in 2027 to $87.1B in 2028 as new infrastructure enters service. Operating margins could fall despite roughly 30% modeled revenue growth. \nhttps://northwiseproje",
+          "url": "https://stocktwits.com/BrokeStudentProblems/message/672794048",
+          "published": "2027-01-02T00:52:23Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "CNBC",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+          "observedAt": "2027-01-02T02:43:23.871Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "meta"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$META $MU $NVDA \n\n$ANT \n\nhttps://x.com/liquidtrading/status/2139033404607721694?EC=NoR-AcbJLkZ3IaZs8o4&amp;s=57",
+          "url": "https://stocktwits.com/emeraldbayrider/message/672797020",
+          "published": "2027-01-02T02:34:08Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$NVDA Six of the Mag 7 closed 2026 above their gamma flip. One didn&#39;t. \n \nAbove the flip, dealer hedging tends to calm moves. Below it, they tend to run bigger. Dec 31 close, all expirations. \n \nGamma levels are on Ultra, 30 days free f",
+          "url": "https://stocktwits.com/TraderX_Research/message/672795984",
+          "published": "2027-01-02T01:54:00Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$NVDA  $MSFT  $GOOGL  $META  $TSLA \n\n- JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT\n\nIncoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures ar",
+          "url": "https://stocktwits.com/bumbaclot/message/672795727",
+          "published": "2027-01-02T01:45:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
         "ApeWisdom",
-        "4chan",
-        "Google News",
+        "CNBC",
         "StockTwits",
         "Hacker News"
       ],
@@ -1149,21 +1467,21 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 0.6321905870511291,
-      "rawRelativeVolume": 0.7747799881221367,
-      "sentiment": -0.01875,
+      "rawPriceMove": -0.2921201994178002,
+      "rawRelativeVolume": 1.0626751216634716,
+      "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "Tesla, Inc. (TSLA) Stock forecasts - Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3kwbnhGOWh1MTdMZXNlX3R2UTMwNmk4WTFCVHc4cHFQS09rWXdPaGh3d2ViNVRDSlJlVlRZdHZlX2hSWjQ2R2Y4NmtsYjNwemI3YWVMbHVtYkVwXzk0WXlRRW5LR0plb1JVM1ZZRTl4dkVCbFNnc2p2VF9Obkx1bXVhcUQ4bVplcDNHTVh0cw?oc=5",
-        "published": "Tue, 29 Dec 2026 22:13:19 GMT",
-        "observedAt": "2027-01-01T21:22:01.680Z",
+        "source": "CNBC",
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "published": "Fri, 01 Jan 2027 17:22:10 GMT",
+        "observedAt": "2027-01-02T02:43:23.871Z",
         "companyMatch": {
           "version": 1,
-          "kind": "symbol",
-          "value": "TSLA"
+          "kind": "company-name",
+          "value": "meta"
         },
         "isNewsArticle": true
       },
@@ -1178,52 +1496,49 @@ window.SIGNALDESK_DATA = {
         "StockTwits",
         "ApeWisdom",
         "Hacker News",
-        "4chan",
-        "Google News"
+        "CNBC"
       ],
       "previousCoverage": [
         "StockTwits",
         "ApeWisdom",
-        "Hacker News",
-        "4chan",
-        "Google News"
+        "CNBC"
       ],
       "momentum": null,
-      "description": "Tesla, Inc.  is an American multinational automotive and clean energy company.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Tesla%2C_Inc.",
+      "description": "Meta Platforms, Inc. , headquartered in Menlo Park, California, is an American multinational technology company and is one of the Big Tech companies.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Meta_Platforms",
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 10,
-        "ApeWisdom": 5,
-        "Hacker News": 11,
-        "4chan": 2,
+        "StockTwits": 8,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
         "GDELT News": 0,
-        "Google News": 2,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
-        "CNBC": 0,
+        "CNBC": 2,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "previousExcludedNewsSources": [],
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 71.948809006746,
+      "signalScore": 71.54404827573462,
       "profileIdentityVersion": 3,
-      "profileTitle": "Tesla, Inc."
+      "profileTitle": "Meta Platforms"
     },
     {
       "ticker": "NVDA",
@@ -1232,7 +1547,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001045810",
         "name": "Nvidia Corp",
-        "observedAt": "2027-01-01T21:22:46.448Z",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -1277,7 +1592,7 @@ window.SIGNALDESK_DATA = {
           "title": "If Microsoft acquires OpenAI, AMD will be the biggest winner because both meta and Msft will end up owning 10% of amd each . Nvidia will probably loose some ground in the next 3 years if this happens as incentives will change for likes of m",
           "url": "https://news.ycombinator.com/item?id=51142871",
           "published": "2027-01-01T04:27:37Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -1285,7 +1600,7 @@ window.SIGNALDESK_DATA = {
           "title": "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
           "published": "Fri, 01 Jan 2027 08:25:00 GMT",
-          "observedAt": "2027-01-01T21:20:28.718Z",
+          "observedAt": "2027-01-02T02:42:01.481Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -1297,7 +1612,7 @@ window.SIGNALDESK_DATA = {
           "title": "nm it was a nvidia driver issue, enabled rebar and above 4g usage in my bios and no more crash, thanks astra!",
           "url": "https://news.ycombinator.com/item?id=51139908",
           "published": "2026-12-31T22:59:04Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -1305,23 +1620,23 @@ window.SIGNALDESK_DATA = {
           "title": "As designed, if you ignore nvidia colluding with it's customers to raise hardware prices to slow down local llm adoption. Or was that part of the design?",
           "url": "https://news.ycombinator.com/item?id=51139468",
           "published": "2026-12-31T22:10:13Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Hacker News",
-          "title": "The only investors that would really lose money if OpenAI fell are SoftBank. Nvidia, Amazon, and MSFT's investments will pretty easily just transfer over to whatever lab would take their demand, should OpenAI fall. Sure, it'll be a haircut,",
-          "url": "https://news.ycombinator.com/item?id=51138330",
-          "published": "2026-12-31T20:24:16Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NVDA Everyone MUST pause their CAPEX orders under these conditions. \nhttps://mlq.ai/news/incoming-house-speaker-hakeem-jeffries-calls-for-pause-on-advanced-ai-model-development/",
-          "url": "https://stocktwits.com/Traidn/message/672787962",
-          "published": "2027-01-01T21:17:24Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$NVDA $SOXL now that $ANT banned $SPCX from using Claude, guess who SpaceX is going to use?!?!? Nvidia???",
+          "url": "https://stocktwits.com/TickrTalk0007/message/672797131",
+          "published": "2027-01-02T02:39:19Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Short sales in $NVDA came to 23.3% of its off-exchange volume (neutral) yesterday (Thursday, Dec 31). That is below the 31.8% average of the 20 sessions before. In numbers, 14.3 million of 61.3 million off-exchange shares for this one sessi",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672797113",
+          "published": "2027-01-02T02:38:14Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -1340,7 +1655,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -1.3316735152769321,
       "rawRelativeVolume": 0.5633331009282565,
-      "sentiment": 0.009803921568627454,
+      "sentiment": 0.02745098039215687,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -1348,7 +1663,7 @@ window.SIGNALDESK_DATA = {
         "title": "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
         "published": "Fri, 01 Jan 2027 08:25:00 GMT",
-        "observedAt": "2027-01-01T21:20:28.718Z",
+        "observedAt": "2027-01-02T02:42:01.481Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -1373,7 +1688,7 @@ window.SIGNALDESK_DATA = {
         "StockTwits",
         "ApeWisdom",
         "Hacker News",
-        "MarketWatch"
+        "Google News"
       ],
       "momentum": null,
       "description": "Nvidia Corporation is an American multinational technology company headquartered in Santa Clara, California.  The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance…",
@@ -1382,67 +1697,8 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 6,
-        "Hacker News": 19,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 2,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 69.22354770685068,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Nvidia"
-    },
-    {
-      "ticker": "RBRK",
-      "name": "Rubrik, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001943896",
-        "name": "Rubrik, Inc.",
-        "observedAt": "2027-01-01T21:22:46.448Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Rubrik"
-      ],
-      "mentions": 12,
-      "aliases": [
-        "rubrik"
-      ],
-      "lastPrice": 167.97,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": 2.0349926996582335,
-      "relativeVolume": 1.7913775987020892,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
+        "ApeWisdom": 5,
+        "Hacker News": 18,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 3,
@@ -1454,64 +1710,130 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 71.35397506442357,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Nvidia"
+    },
+    {
+      "ticker": "WM",
+      "name": "Waste Management Inc",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000823768",
+        "name": "Waste Management Inc",
+        "observedAt": "2027-01-02T02:44:22.171Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Waste Management",
+        "Waste Management, Inc."
+      ],
+      "mentions": 29,
+      "aliases": [
+        "waste management",
+        "waste"
+      ],
+      "lastPrice": 240.21,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.24501787553175003,
+      "relativeVolume": 0.5448644301470589,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 1,
+        "Hacker News": 17,
+        "4chan": 3,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "latest": [
         {
-          "source": "StockTwits",
-          "title": "Cybersecurity was the leading theme at the end of 2026 \n \nIs it getting extended in the short-term, or can it lead in early 2027? \n \nETFs: $CIBR, BUG, HACK \nStocks: $RBRK, TENB, RPD, S, RDWR,$NET, CHKP, NTSK, PANW, FTNT, OKTA, ZS, $PLTR, QL",
-          "url": "https://stocktwits.com/StageAnalysis/message/672784554",
-          "published": "2027-01-01T18:23:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "source": "Hacker News",
+          "title": "You can have your opinion, but I still think you are reading too much technical risk assessment into a purely prescriptive compliance guidance. \"Deprecated\" and \"Disallowed\" are not terms that convey a technical risk assessment, they are co",
+          "url": "https://news.ycombinator.com/item?id=51144789",
+          "published": "2027-01-01T09:48:26Z",
+          "observedAt": "2027-01-02T02:44:22.082Z",
+          "companyMatch": null
+        },
+        {
+          "source": "4chan",
+          "title": "I am sincere when I say this but would asking about how to sell a not used but owned sex doll fall under this board with business and finances? Im stuck with an expensive ass embarassing paper weight that I want gone but I detest waste.",
+          "url": "https://boards.4chan.org/biz/thread/63114472",
+          "published": "2026-12-31T15:14:49.000Z",
+          "observedAt": "2027-01-02T02:41:35.906Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "waste"
+          }
+        },
+        {
+          "source": "Hacker News",
+          "title": "What you describe is largely owed to the rise of two families of subcultures that have for many decades embraced anti-intellectualism in escalating fashion. One of these is startup, management, and business culture. On the other side is mod",
+          "url": "https://news.ycombinator.com/item?id=50924416",
+          "published": "2026-12-16T19:11:21Z",
+          "observedAt": "2027-01-02T02:44:22.082Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$RBRK RBRK is a few steps ahead of everyone, and I don’t think people see this part yet.  I’ve been hinting at it for 18 months, since RBRK announced it was buying Predibase.\n\nPalantir’s Karp keeps warning that when you feed your company’s ",
-          "url": "https://stocktwits.com/Fire15/message/672780839",
-          "published": "2027-01-01T15:42:35Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@Techdamentals  Growing, yes, net income up 36.0 percent to $820 million on $6.85 billion of sales is a toll doing its job. Do you see margin or volume carrying $WM next?",
+          "url": "https://stocktwits.com/ScarcityFile/message/672713407",
+          "published": "2026-12-31T13:38:28Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$RBRK rug about to be pulled here..",
-          "url": "https://stocktwits.com/DonJuanCapistran/message/672774363",
-          "published": "2027-01-01T03:47:40Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@Atlas358  Beautiful trash, $WM at $240 still collects on routes and landfills nobody wants to permit again. Is pricing power your favorite part too?",
+          "url": "https://stocktwits.com/ScarcityFile/message/672713240",
+          "published": "2026-12-31T13:36:02Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$RBRK $CRWD $NET  \n \nI think at least part of the reason $RBRK  is up is because the market is starting to understand why $RBRK&#39;s offerings matter for enterprise \n \nStock is becoming  less misunderstood combined with people looking for ",
-          "url": "https://stocktwits.com/KoolMandate/message/672770662",
-          "published": "2027-01-01T00:30:06Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$RBRK Great end of the year...Going bigger next year for this cyber stock...People are now realizing what they do is very important!",
-          "url": "https://stocktwits.com/Wake44/message/672768421",
-          "published": "2026-12-31T23:14:40Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$RBRK Goooo!",
-          "url": "https://stocktwits.com/Wayshegoes1/message/672766793",
-          "published": "2026-12-31T22:29:36Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$WM this will for always be my favorite stock",
+          "url": "https://stocktwits.com/Atlas358/message/672697699",
+          "published": "2026-12-31T02:24:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
         "ApeWisdom",
-        "Google News",
-        "StockTwits"
+        "4chan",
+        "StockTwits",
+        "Hacker News"
       ],
       "marketWindow": {
         "asOf": "2026-12-31T21:00:02.000Z",
@@ -1519,23 +1841,19 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 2.0349926996582335,
-      "rawRelativeVolume": 1.7913775987020892,
-      "sentiment": 0.049999999999999996,
+      "rawPriceMove": -0.24501787553175003,
+      "rawRelativeVolume": 0.5448644301470589,
+      "sentiment": 0.09310344827586207,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-        "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-        "observedAt": "2027-01-01T21:20:28.740Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "RBRK"
-        },
-        "isNewsArticle": true
+        "source": "Hacker News",
+        "title": "You can have your opinion, but I still think you are reading too much technical risk assessment into a purely prescriptive compliance guidance. \"Deprecated\" and \"Disallowed\" are not terms that convey a technical risk assessment, they are co",
+        "url": "https://news.ycombinator.com/item?id=51144789",
+        "published": "2027-01-01T09:48:26Z",
+        "observedAt": "2027-01-02T02:44:22.082Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
@@ -1547,23 +1865,28 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "StockTwits",
         "ApeWisdom",
-        "Google News"
+        "Hacker News",
+        "4chan"
       ],
       "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan",
         "Google News"
       ],
       "momentum": null,
-      "description": "Rubrik, Inc.  is an American cloud data management and data security company based in Palo Alto, California, founded in January 2014.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Rubrik",
+      "description": "Waste Management, Inc. , doing business as WM, is an American waste management company operating in North America.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Waste_Management%2C_Inc.",
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 1,
+        "Hacker News": 17,
+        "4chan": 3,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 4,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -1572,53 +1895,56 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "previousExcludedNewsSources": [],
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 67.95316087741327,
+      "signalScore": 70.59910211346883,
       "profileIdentityVersion": 3,
-      "profileTitle": "Rubrik"
+      "profileTitle": "Waste Management, Inc."
     },
     {
-      "ticker": "DAL",
-      "name": "Delta Air Lines, Inc.",
+      "ticker": "MU",
+      "name": "Micron Technology Inc",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000027904",
-        "name": "Delta Air Lines, Inc.",
-        "observedAt": "2027-01-01T21:22:46.448Z",
+        "cik": "0000723125",
+        "name": "Micron Technology Inc",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
-      "providerNames": [],
-      "mentions": 27,
-      "aliases": [
-        "delta air lines",
-        "delta"
+      "providerNames": [
+        "Micron Technology",
+        "Micron Technology, Inc."
       ],
-      "lastPrice": 81.71,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "mentions": 30,
+      "aliases": [
+        "micron technology",
+        "micron"
+      ],
+      "lastPrice": 680.03,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -3.267433622371807,
-      "relativeVolume": 1.229306777631299,
+      "priceMove": -2.605191983381294,
+      "relativeVolume": 0.7318804380643922,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 13,
-        "ApeWisdom": 1,
-        "Hacker News": 1,
+        "StockTwits": 8,
+        "ApeWisdom": 4,
+        "Hacker News": 6,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 12,
@@ -1630,405 +1956,95 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 0,
+        "FINRA Short Volume": 1,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$NFLX January already has plans, and the big earnings start in 12 days. \n \nDelta goes first on the 12th. Taiwan Semi and JPMorgan share the 14th. Netflix is on the 21st, and options that week are priced for a move of about 11% in either dir",
-          "url": "https://stocktwits.com/TraderX_Research/message/672773430",
-          "published": "2027-01-01T02:50:26Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$APLD crash Red Monday. High oil prices, Inflation, Rate Hikes, \n2027 worst than 2026. \n$NVDA $MU $SPY",
+          "url": "https://stocktwits.com/Karimahmadali/message/672796997",
+          "published": "2027-01-02T02:33:17Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$SCO $JETS $DAL $RCL \n🛢️ Oil &amp; Hedge Plays:\n\nWith oil surging hard today, my oil-drop hedge stocks took a serious beating! 💥 Double-leveraged SCO plunged a massive 7.81%, JETS fell 3.26%, DAL dropped 2.98%, and RCL slipped 2.92%. ✈️🚢",
-          "url": "https://stocktwits.com/Str8ahed/message/672770056",
-          "published": "2027-01-01T00:07:54Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "📊 Fred Yevich Daily Drop™\n\nThursday, December 31, 2026 | 2 PM ET\n$DAL \n\nFirst major earnings announcements 2027 is Delta Air Lines.\n\nThe company has officially scheduled its fourth-quarter and full-year 2026 earnings conference call.\n\n📅 T",
-          "url": "https://stocktwits.com/Fred_Yevich_Daily/message/672767340",
-          "published": "2026-12-31T22:42:59Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$MU Not this time bud, MOABS getting dropped over the weekend this next week as a snapshots going to be a really massive drop to reset and bit, some resolution will come but not for weeks and then probably go back up around late Feb, March ",
+          "url": "https://stocktwits.com/MarcusCrassus7/message/672796778",
+          "published": "2027-01-02T02:25:04Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "Google News",
-          "title": "Delta Air Lines (DAL) Falls 3.3%, GF Score 82/100 - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWp6ZXoxSVJCU21ZUEdaUDc0UDZ1aUZjc1ZiY2tQanQ0MG5YZEpvWGMxc2lLcXZsMEttaHVCejRuVThlUHMzWTk0OEpEcl91RHBvb1VNdFB5d0ozSDVSYkFmb2JnRGFGMzg4UnRrUFZGWWlRb0NSMGN1VXdXZDN4azdtZ2JReldNYUE?oc=5",
-          "published": "Thu, 31 Dec 2026 22:21:22 GMT",
-          "observedAt": "2027-01-01T21:22:02.387Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "symbol",
-            "value": "DAL"
-          }
-        },
-        {
-          "source": "Google News",
-          "title": "Delta Shares Rise as Falling Oil Prices Lift Airline Stocks - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDRoMTFqbkE0UXhYQjN4Z2ltdXVORDltRjlfUHZ2SDBRanhPbkxKelJKS2J6TS1FdmxGYTEzWjVKSEYzR1VaVVowNXZPVHNIYXZFX0ZuMnpUU0Y4WktDUnpZVGdGSzI5bUFuM3ZhaXVpWXdwZVlJdHZvRHVpLWRiZHROaFUxbjVTS1FaWVpIckNrazlKZzF2UjBvcWtDMTZKcXN6MHkwQTdEckZ3dDBsNEJWa2JvQQ?oc=5",
-          "published": "Wed, 30 Dec 2026 18:00:54 GMT",
-          "observedAt": "2027-01-01T21:22:02.387Z",
+          "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron? - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTdOMXdXTFhzZTI5VlBmYm1jdDJJU0NVUlNVeTFUOExXbHVwT2ZLd2JfcmVCb3E5TnBvc0M0N3F4ZUJudGU4WEpibndYenhJQ1pjZDhqMDlMbDR3d2hCNnlsVkNIQXA5LUFyT2ZWUlVWZ0gwTEpRcmQ4SEEyRlRCR1pGa3BURElpUElrUThXMHVoSWFoVmVPRC1YRXJ2a0NzMngyZFRrMGZqMjhOYWxhZHMxREhxZmp1dHZ0MWVBUDhMLUZEOWRRODdjN25sZw?oc=5",
+          "published": "Fri, 01 Jan 2027 13:02:17 GMT",
+          "observedAt": "2027-01-02T02:43:39.727Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
-            "value": "delta"
+            "value": "micron"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaXB3RkJJX1NVSkQ0M0lPRjg3cU05NURHRTVzeDZnVUNKUnpPMlBFSXdzaVNZblREZWowem1pdTdad1NndjhDd29qVkJpbUhwTDJlaXlkeUx0TFd6OFdGbU12OGJ2OVdIbEs2NlF6UVNBbjZRRm1hQlc3UjkwYm5Xbm1NdlN1S1U5by1XSmZiZF9vb1JmbTIxT3Njcnpnei1ReWc3NFhxZXVrbXR5bkh5aERpekpJNFJtMDBqUWQ4WkVYd0daVG9rZHZUVGVVNjhvRUdYR0w3ZkxsMk01d3ZTS3JRdGg2c2lMRUNmMEVxQ0VJZmxTNFJzMkxhOEpXM19xUk1hREs4bng4U0JKR1diQU9uUlBMZlNzQV9ReFI1V1ozUmYtNVZZOE1tNA?oc=5",
+          "published": "Thu, 31 Dec 2026 14:18:00 GMT",
+          "observedAt": "2027-01-02T02:43:39.727Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "micron"
           }
         },
         {
           "source": "StockTwits",
-          "title": "$DAL  \n \n₿ull Board alert: $DAL  \nTimeframe: 4H (Adaptive) \nNew trend: 🔴 Bear (red) \nFlip date: 12/31/26 (4H bar) \n \nAirlines on anyone&#39;s radar for the first week back?",
-          "url": "https://stocktwits.com/BullBoardTrend/message/672787782",
-          "published": "2027-01-01T21:08:29Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "$QQQ $MU  MF Trump is fully committed for vengeancing his ass fire from election from investors by bombing mountains. Fucking clown",
+          "url": "https://stocktwits.com/OwnerOfQQQ/message/672797092",
+          "published": "2027-01-02T02:37:18Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$META $MU $NVDA \n\n$ANT \n\nhttps://x.com/liquidtrading/status/2139033404607721694?EC=NoR-AcbJLkZ3IaZs8o4&amp;s=57",
+          "url": "https://stocktwits.com/emeraldbayrider/message/672797020",
+          "published": "2027-01-02T02:34:08Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "StockTwits",
         "ApeWisdom",
         "Google News",
+        "StockTwits",
         "Hacker News"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
+        "asOf": "2026-12-31T21:00:01.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -3.267433622371807,
-      "rawRelativeVolume": 1.229306777631299,
-      "sentiment": -0.024691358024691353,
+      "rawPriceMove": -2.605191983381294,
+      "rawRelativeVolume": 0.7318804380643922,
+      "sentiment": 0.02333333333333333,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "Google News",
-        "title": "Delta Air Lines (DAL) Falls 3.3%, GF Score 82/100 - GuruFocus",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWp6ZXoxSVJCU21ZUEdaUDc0UDZ1aUZjc1ZiY2tQanQ0MG5YZEpvWGMxc2lLcXZsMEttaHVCejRuVThlUHMzWTk0OEpEcl91RHBvb1VNdFB5d0ozSDVSYkFmb2JnRGFGMzg4UnRrUFZGWWlRb0NSMGN1VXdXZDN4azdtZ2JReldNYUE?oc=5",
-        "published": "Thu, 31 Dec 2026 22:21:22 GMT",
-        "observedAt": "2027-01-01T21:22:02.387Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "DAL"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": "Delta Air Lines, Inc.  is a major airline in the United States headquartered in Atlanta, Georgia.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Delta_Air_Lines",
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 67.20534377415714,
-      "sector": "Transportation",
-      "industry": "Airlines",
-      "profileIdentityVersion": 3,
-      "profileTitle": "Delta Air Lines"
-    },
-    {
-      "ticker": "UUP",
-      "name": "Invesco DB US Dollar Index Bullish Fund",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001383151",
-        "name": "Invesco DB US Dollar Index Bullish Fund",
-        "observedAt": "2027-01-01T21:22:46.448Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [],
-      "mentions": 18,
-      "aliases": [
-        "invesco db us dollar index bullish fund",
-        "invesco"
-      ],
-      "lastPrice": 30.12,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 0.5340484660103728,
-      "relativeVolume": 1.282080964216404,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 12,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 6,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$SPY got beat by the dollar in 2026. UUP, the ETF that follows the dollar against the euro, the yen and a few others, went from 27.03 to 30.12. That&#39;s 11.4%, next to 6.1% for SPY. \n \nWhy it matters: a stronger dollar shrinks overseas sa",
-          "url": "https://stocktwits.com/TraderX_Research/message/672783799",
-          "published": "2027-01-01T17:49:39Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Reserve Holding Of The #Dollar, The #Euro, And The Impacts Of Sanctions And #Tariffs \nMentions: $UUP $FXC $FXA $FXB $FXY https://talkmarkets.com/article/reserve-holding-of-the-dollar-the-euro-and-the-impacts-of-sanctions-and-tariffs",
-          "url": "https://stocktwits.com/TalkMarkets/message/672787444",
-          "published": "2027-01-01T20:49:27Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "@howardlindzon bummer. I had to back away from TLT. What’s left to buy? $UUP ? Seems a little late for that.",
-          "url": "https://stocktwits.com/AskLou/message/672786907",
-          "published": "2027-01-01T20:20:49Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$UUP $FXE Dollar positioning looks calm until you check the euro.\n\nLeveraged funds are only slightly long Dollar Index futures, with the COT index at 58 out of 100.\n\nIn euro futures they hold their biggest net short in 3 years, with the COT",
-          "url": "https://stocktwits.com/tradernomad/message/672778752",
-          "published": "2027-01-01T13:43:02Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$DXY $UUP Calling a dollar top after its best December since 2009? History leans the other way. \n \nSince 1973, after a December up 1% or more, January closed higher 9 of 10 times, one barely. By March only 5 of the 10 were still higher. Sma",
-          "url": "https://stocktwits.com/RealTradeMaster/message/672776960",
-          "published": "2027-01-01T09:30:49Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "The Financial Plumbing Changes... And We’ve Got An Interesting Quarter Ahead \n$UUP $TLT $BTC.X  \nhttps://talkmarkets.com/article/the-financial-plumbing-changes-and-weve-got-an-interesting-quarter-ahead",
-          "url": "https://stocktwits.com/TalkMarkets/message/672774158",
-          "published": "2027-01-01T03:35:32Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits",
-        "Google News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 0.5340484660103728,
-      "rawRelativeVolume": 1.282080964216404,
-      "sentiment": 0.12777777777777777,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "Invesco DB US Dollar Index Bullish Fund (UUP) - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUFaaEdETDF5MDc5dy1JY1gwWVVyVTdrRlRLRl9GRjluWW9tbnR4SDBwOFhqV0ltOWptWUhUaEhIVl9yMlYzVHJQaURDUnFWLThLS2xPMHNaMUZCcDY2bVh1RVRncVZ3U3BETlR0OG02dWZsaEtfd0x1VWdGYWs0eGZRLWFMOF9qdV9Jby1acmY?oc=5",
-        "published": "Thu, 31 Dec 2026 22:50:20 GMT",
-        "observedAt": "2027-01-01T21:22:10.376Z",
+        "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron? - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTdOMXdXTFhzZTI5VlBmYm1jdDJJU0NVUlNVeTFUOExXbHVwT2ZLd2JfcmVCb3E5TnBvc0M0N3F4ZUJudGU4WEpibndYenhJQ1pjZDhqMDlMbDR3d2hCNnlsVkNIQXA5LUFyT2ZWUlVWZ0gwTEpRcmQ4SEEyRlRCR1pGa3BURElpUElrUThXMHVoSWFoVmVPRC1YRXJ2a0NzMngyZFRrMGZqMjhOYWxhZHMxREhxZmp1dHZ0MWVBUDhMLUZEOWRRODdjN25sZw?oc=5",
+        "published": "Fri, 01 Jan 2027 13:02:17 GMT",
+        "observedAt": "2027-01-02T02:43:39.727Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
-          "value": "invesco db us dollar index bullish fund"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 67.20261492655168,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
-    },
-    {
-      "ticker": "DKNG",
-      "name": "DraftKings Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001883685",
-        "name": "DraftKings Inc.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "DraftKings Inc"
-      ],
-      "mentions": 24,
-      "aliases": [
-        "draftkings"
-      ],
-      "lastPrice": 17.42,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": 0.4034560057130321,
-      "relativeVolume": 0.8408413973997623,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 12,
-        "ApeWisdom": 0,
-        "Hacker News": 4,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 8,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$DKNG If I hadn’t taken an early exit 4 profit, I would have lost by $5 +11.5 bet, but I would have won my live in game $3 +14.5 bet\n\nDon’t forget rose bowl tx wake forest game pod until 1/2/27",
-          "url": "https://stocktwits.com/jewell69/message/672787297",
-          "published": "2027-01-01T20:41:28Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Google News",
-          "title": "Can DKNG's 300-Basis-Point Parlay Mix Gain Lift Sportsbook Margins? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjVTZXh5a21VOUFZNEY1dFdBT3VQS05PMEtaUVZrNHlrSWtiWDFuT1VxUDRBRE9CaGxtNlROUHlXNmdwYlljUFJBU3VvMFl4RkZkNmZwOFlpWTB6b28tQS1DYkU0S1RMODJ5TzlWYTl0bGx1WVdNa3psYlRvRk83Y1RXdDI3RVJ0WE1qd3NGSVBjVjc5ZnVUR25lc3R1SUNZMk1vM2NGdlFzVG1oUDJNZjliaktQZzRCUHZCNmdzNDVsTjVNZGpFNFVXYjlrbEJZTks4MVc1R2RaNkFCZlh3RGJHdjk?oc=5",
-          "published": "Thu, 31 Dec 2026 10:32:42 GMT",
-          "observedAt": "2027-01-01T21:22:06.286Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "symbol",
-            "value": "DKNG"
-          }
-        },
-        {
-          "source": "Google News",
-          "title": "DraftKings Has Fallen Enough To Bet On (Upgrade) (NASDAQ:DKNG) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazVQQUJyTUVQRGdqdWNmWExvbTBNSXR4N0plUEh6ZnVZdUxPdHcxT21JanFIMlFVQm1wWENFMjRnUm9ZWV9DUWFWOXJBM25oUDJENDN2Z243S01nTTdTckoyYUotSmdhVk1OMTM3MXNjRlVsRlNNcGU1LWhnOXItMndKbzQ0OEJhVmJncHlENU0?oc=5",
-          "published": "Wed, 30 Dec 2026 22:53:56 GMT",
-          "observedAt": "2027-01-01T21:22:06.286Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "exchange-symbol",
-            "value": "DKNG"
-          }
-        },
-        {
-          "source": "Google News",
-          "title": "Can DKNG's 300-Basis-Point Parlay Mix Gain Lift Sportsbook Margins? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGhHNkpHQXdhRnhuc2Y3VDRIek1UaXlPVDY2Q2p4eXA1UHAwS1o0b04wZk12bnQxUjl5YjMxNldhalp1Rk40UzdkU2lrRmIwMktuejdwZXlkRWlwdWQ2ZHdid0FfUjVGc1lXeEFtaVVMaVoxWk04TDBQU3VGRzVMUHBjZmNpR3N0aVlQYUFSeXc2TkFrQjVnbzZZd0VYLUVNS29CNko3eTVkeGd2VDlPZks4QnhnOFR0XzU0bWJVTQ?oc=5",
-          "published": "Wed, 30 Dec 2026 13:55:00 GMT",
-          "observedAt": "2027-01-01T21:22:06.286Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "symbol",
-            "value": "DKNG"
-          }
-        },
-        {
-          "source": "StockTwits",
-          "title": "$DKNG I see this is trending. I&#39;m honestly not trolling when I say this DraftKings stock has been holding on better than I expected.",
-          "url": "https://stocktwits.com/Padi0612/message/672787618",
-          "published": "2027-01-01T20:59:15Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "@lk90046 Lenny, stop copying other people comments and pertaining they are yours. You are a very dishonest loser and a $DKNG bagholder. \nhttps://x.com/CorruptionFeed/status/2139026864052297806?Dk=phfLw1XngfXKHnHiMT8&amp;s=20",
-          "url": "https://stocktwits.com/dWhitaker/message/672787394",
-          "published": "2027-01-01T20:47:01Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits",
-        "Google News",
-        "Hacker News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 0.4034560057130321,
-      "rawRelativeVolume": 0.8408413973997623,
-      "sentiment": 0.05833333333333333,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "Can DKNG's 300-Basis-Point Parlay Mix Gain Lift Sportsbook Margins? - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjVTZXh5a21VOUFZNEY1dFdBT3VQS05PMEtaUVZrNHlrSWtiWDFuT1VxUDRBRE9CaGxtNlROUHlXNmdwYlljUFJBU3VvMFl4RkZkNmZwOFlpWTB6b28tQS1DYkU0S1RMODJ5TzlWYTl0bGx1WVdNa3psYlRvRk83Y1RXdDI3RVJ0WE1qd3NGSVBjVjc5ZnVUR25lc3R1SUNZMk1vM2NGdlFzVG1oUDJNZjliaktQZzRCUHZCNmdzNDVsTjVNZGpFNFVXYjlrbEJZTks4MVc1R2RaNkFCZlh3RGJHdjk?oc=5",
-        "published": "Thu, 31 Dec 2026 10:32:42 GMT",
-        "observedAt": "2027-01-01T21:22:06.286Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "DKNG"
+          "value": "micron"
         },
         "isNewsArticle": true
       },
@@ -2041,22 +2057,223 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
+        "ApeWisdom",
         "Hacker News",
         "Google News"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "Google News"
+      ],
       "momentum": null,
-      "description": "DraftKings Inc.  is an American digital sports entertainment gambling company based in Boston, Massachusetts.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/DraftKings",
-      "previousSources": null,
+      "description": "Micron Technology, Inc.  is an American multinational semiconductor company that manufactures computer memory and computer data storage products, including dynamic random-access memory (DRAM), flash memory, High Bandwidth Memory (HBM), and solid-state drives (SSDs).",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Micron_Technology",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 4,
+        "Hacker News": 6,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 3,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 66.46660318419336,
-      "sector": "Consumer Services",
-      "industry": "Movies Or Entertainment",
+      "signalScore": 70.25113879004243,
       "profileIdentityVersion": 3,
-      "profileTitle": "DraftKings"
+      "profileTitle": "Micron Technology"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001318605",
+        "name": "Tesla, Inc.",
+        "observedAt": "2027-01-02T02:44:22.171Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Tesla"
+      ],
+      "mentions": 28,
+      "aliases": [
+        "tesla"
+      ],
+      "lastPrice": 389.99,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 0.6321905870511291,
+      "relativeVolume": 0.7747799881221367,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 1,
+        "Hacker News": 14,
+        "4chan": 5,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$SPY $QQQ $TSLA $BTC.X $DJT \n🚨Fox News: All of the Gulf states and US bases have come under missile fire from Iran",
+          "url": "https://stocktwits.com/TheBullofWalllStreet/message/672796998",
+          "published": "2027-01-02T02:33:21Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY Happy New Year, here is your receipt. \n \nOptions flow, gamma levels, dark pools and the Reload Bot, all open for the first 30 days on Ultra for new members. $54.99 a month after that. \n \nCode XMAS, through Sunday Jan 3 at 8 PM ET: \ntra",
+          "url": "https://stocktwits.com/TraderX_Research/message/672796748",
+          "published": "2027-01-02T02:24:01Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$DJT $SPY $QQQ $NVDA $TSLA \n\nDonald Trump will start a NUCLEAR WAR by Monday, January 4th, 2027.",
+          "url": "https://stocktwits.com/Paul_Alveo/message/672796684",
+          "published": "2027-01-02T02:21:32Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X $DJT $QQQ $SPY $TSLA calm down",
+          "url": "https://stocktwits.com/AmericanDeams/message/672796626",
+          "published": "2027-01-02T02:19:43Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY $QQQ $DIA $NVDA $TSLA  I hear from a reliable source that Iran is begging for a deal on one condition. The condition is full and total release of the Epstein files.",
+          "url": "https://stocktwits.com/MajorMW/message/672796593",
+          "published": "2027-01-02T02:18:17Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY $QQQ $BTC.X $DJT $TSLA \n🚨 Reports: Bases in the regions are under heavy attacks by Iran! \nFuck Trump",
+          "url": "https://stocktwits.com/TheBullofWalllStreet/message/672796507",
+          "published": "2027-01-02T02:14:58Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "4chan",
+        "StockTwits",
+        "Hacker News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.6321905870511291,
+      "rawRelativeVolume": 0.7747799881221367,
+      "sentiment": -0.05357142857142857,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan",
+        "Google News"
+      ],
+      "momentum": null,
+      "description": "Tesla, Inc.  is an American multinational automotive and clean energy company.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Tesla%2C_Inc.",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 3,
+        "Hacker News": 15,
+        "4chan": 4,
+        "GDELT News": 0,
+        "Google News": 2,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 67.65571506916422,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Tesla, Inc."
     },
     {
       "ticker": "WMT",
@@ -2065,13 +2282,13 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000104169",
         "name": "Walmart Inc.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
         "Walmart"
       ],
-      "mentions": 29,
+      "mentions": 28,
       "aliases": [
         "walmart"
       ],
@@ -2088,7 +2305,7 @@ window.SIGNALDESK_DATA = {
         "Reddit Finance": 0,
         "StockTwits": 8,
         "ApeWisdom": 1,
-        "Hacker News": 16,
+        "Hacker News": 15,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 0,
@@ -2105,11 +2322,19 @@ window.SIGNALDESK_DATA = {
       },
       "latest": [
         {
+          "source": "StockTwits",
+          "title": "$CL had a better 2026 than NVIDIA. Toothpaste up about 19%, chips down about 28%. \n \nThe boring aisle also had soda up about 33% and bulk buying up about 22%. \n \n30 days of Basic, Pro or Ultra free through Sunday: traderxresearch.com/?ref=X",
+          "url": "https://stocktwits.com/TraderX_Research/message/672792863",
+          "published": "2027-01-02T00:21:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
           "source": "MarketWatch",
           "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
           "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
           "published": "Fri, 01 Jan 2027 17:00:00 GMT",
-          "observedAt": "2027-01-01T21:21:54.696Z",
+          "observedAt": "2027-01-02T02:43:24.289Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -2121,7 +2346,7 @@ window.SIGNALDESK_DATA = {
           "title": "$WMT weekend chart check: 1 year view.",
           "url": "https://stocktwits.com/SK77777/message/672781263",
           "published": "2027-01-01T16:01:16Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -2129,7 +2354,7 @@ window.SIGNALDESK_DATA = {
           "title": "$TGT Target hit the bullseye in 2026. Up 60.6%, and none of the other six on this board were close. \n \nCostco was next at 25.4%, then Dollar Tree at 19.9%. Walmart did 10.6%, Kroger 9.0%, Dollar General 6.1% and BJ&#39;s 4.8%. \n \nThe catch:",
           "url": "https://stocktwits.com/TraderX_Research/message/672781010",
           "published": "2027-01-01T15:50:12Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -2137,7 +2362,7 @@ window.SIGNALDESK_DATA = {
           "title": "Three events that start every year and folks always tend to play catch-up: CES, $JPM Healthcare Conference, and the ICR Conference. \n \nSome companies pre-release into their events so present binary opportunities. Either way. good info to kn",
           "url": "https://stocktwits.com/OMillionaires/message/672780713",
           "published": "2027-01-01T15:37:29Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -2145,15 +2370,7 @@ window.SIGNALDESK_DATA = {
           "title": "$NVDA Hedge Funds say Ai no good no moe. China export controe. Hedge Funds scared  🙀 &#39;too much uncertanteeth&#39; 🥶 &#39;Professional&#39; Money Managers say that NVDA 75% revenue growth, high margin  and Forward PE of 8 doesn&#39;t i",
           "url": "https://stocktwits.com/Mahaperrotta/message/672778687",
           "published": "2027-01-01T13:37:14Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$WMT weekend chart check: 1 year view.",
-          "url": "https://stocktwits.com/SK77777/message/672775667",
-          "published": "2027-01-01T05:50:35Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -2173,7 +2390,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -0.07299517399041999,
       "rawRelativeVolume": 0.5006301620786485,
-      "sentiment": -0.022988505747126436,
+      "sentiment": -0.023809523809523808,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -2181,7 +2398,7 @@ window.SIGNALDESK_DATA = {
         "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
         "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
         "published": "Fri, 01 Jan 2027 17:00:00 GMT",
-        "observedAt": "2027-01-01T21:21:54.696Z",
+        "observedAt": "2027-01-02T02:43:24.289Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -2217,8 +2434,8 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 14,
+        "ApeWisdom": 1,
+        "Hacker News": 16,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 0,
@@ -2237,13 +2454,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 64.3063101505558,
+      "signalScore": 64.65799864509599,
       "profileIdentityVersion": 3,
       "profileTitle": "Walmart"
     },
@@ -2254,7 +2471,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000831259",
         "name": "Freeport-Mcmoran Inc",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -2299,16 +2516,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "FCX $56.30, price +12.5%, volume 3.5x",
           "url": "https://finance.yahoo.com/quote/FCX",
-          "published": "2027-01-01T21:21:39.688Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:43:08.877Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
           "title": "1 social mentions on ApeWisdom (down from 10 a day ago)",
           "url": "https://apewisdom.io/stocks/FCX/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
@@ -2316,7 +2533,7 @@ window.SIGNALDESK_DATA = {
           "title": "FCX FINRA short volume 38% of reported volume (6,460,781.203 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
@@ -2347,9 +2564,7 @@ window.SIGNALDESK_DATA = {
         "ApeWisdom"
       ],
       "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Google News"
+        "ApeWisdom"
       ],
       "momentum": null,
       "description": "Freeport-McMoRan Inc. , often called Freeport, is an American mining company based in the Freeport-McMoRan Center, in Phoenix, Arizona.",
@@ -2357,12 +2572,12 @@ window.SIGNALDESK_DATA = {
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 13,
-        "ApeWisdom": 3,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 14,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -2378,13 +2593,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 63.24128486977019,
+      "signalScore": 64.408776757141,
       "profileIdentityVersion": 3,
       "profileTitle": "Freeport-McMoRan"
     },
@@ -2395,7 +2610,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000887733",
         "name": "Central Garden & Pet Co",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -2439,7 +2654,7 @@ window.SIGNALDESK_DATA = {
           "title": "$CENT - Central Garden &amp; Pet Company - 10K - Updated Risk Factors \n \nCentral adds closing and integration risks for its pending TRIXIE acquisition, including euro exchange-rate exposure, dependence on key managers, conversion to U.S. GA",
           "url": "https://stocktwits.com/d_risk/message/670205258",
           "published": "2026-11-25T18:49:27Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -2447,7 +2662,7 @@ window.SIGNALDESK_DATA = {
           "title": "Central Garden &amp; Pet reported disappointing fiscal Q4 2026 results, missing revenue expectations and issuing FY2027 earnings guidance significantly below Wall Street estimates. Revenue fell 21% year over year to $537 million, versus app",
           "url": "https://stocktwits.com/topstockalerts/message/670020707",
           "published": "2026-11-24T01:23:08Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -2455,7 +2670,7 @@ window.SIGNALDESK_DATA = {
           "title": "https://www.marketbeat.com/earnings/reports/2026-11-23-central-garden-pet-stock/\n\n$CENT Central Garden &amp; Pet Earnings Transcript",
           "url": "https://stocktwits.com/EarningsInsider/message/670011964",
           "published": "2026-11-23T22:47:25Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -2463,7 +2678,7 @@ window.SIGNALDESK_DATA = {
           "title": "$CENT Q4 &#39;26 Earnings Results &amp; Recap\n\nCentral Garden &amp; Pet expects fiscal 2027 non-GAAP EPS of $2.65 or better; outlook reflects a prudent view of current market conditions, a challenging first quarter, and opportunities for im",
           "url": "https://stocktwits.com/StocktwitsEarnings/message/670011513",
           "published": "2026-11-23T22:41:15Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -2471,7 +2686,7 @@ window.SIGNALDESK_DATA = {
           "title": "Central Garden & Pet Company (CENT) Stock Forecasts - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFFWbENHcmlkZjlZbnBQc0pOb2RpMGxGRTQ0d2hWVVp4d3hkUlBNek9fUDdYU0ZnV0c4azFOMVYtblF5aFR3RFEySHJpZHpwamFtRXZDazNwVWxkN0lqajhHai1kT2NhWEF0X2dDRXQzMG9zLVFQMjdtRlhFQmVBclVIQ0c0OUM0Uk51ZnEwYTBWSGlf?oc=5",
           "published": "Thu, 31 Dec 2026 08:03:45 GMT",
-          "observedAt": "2027-01-01T21:21:58.187Z",
+          "observedAt": "2027-01-02T02:43:27.671Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -2483,7 +2698,7 @@ window.SIGNALDESK_DATA = {
           "title": "Central Garden & Pet Company (CENT) Stock Forecasts - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMUxySmtFQmNlaXBLbUIyTjc2LUtVc2Q5bkt0eG85RV9XTjU1dThfYV91ZWp0RWxnZzgycDZKZGVySUpXRWxBMXIwQzlsZkV1UHlFM3pmY1p5MEUyQWNQMXpTQzItc2Jfb1BDektHTkQxMWpabFVIUm84cHdRNWZhR1BoX2NFeHZERWFXajFGMA?oc=5",
           "published": "Thu, 31 Dec 2026 01:19:41 GMT",
-          "observedAt": "2027-01-01T21:21:58.187Z",
+          "observedAt": "2027-01-02T02:43:27.671Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -2513,7 +2728,7 @@ window.SIGNALDESK_DATA = {
         "title": "Central Garden & Pet Company (CENT) Stock Forecasts - Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFFWbENHcmlkZjlZbnBQc0pOb2RpMGxGRTQ0d2hWVVp4d3hkUlBNek9fUDdYU0ZnV0c4azFOMVYtblF5aFR3RFEySHJpZHpwamFtRXZDazNwVWxkN0lqajhHai1kT2NhWEF0X2dDRXQzMG9zLVFQMjdtRlhFQmVBclVIQ0c0OUM0Uk51ZnEwYTBWSGlf?oc=5",
         "published": "Thu, 31 Dec 2026 08:03:45 GMT",
-        "observedAt": "2027-01-01T21:21:58.187Z",
+        "observedAt": "2027-01-02T02:43:27.671Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
@@ -2565,50 +2780,49 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 62.18871907704443
+      "signalScore": 63.33677963839993
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology Inc",
+      "ticker": "VG",
+      "name": "Venture Global, Inc.",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000723125",
-        "name": "Micron Technology Inc",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "cik": "0002007855",
+        "name": "Venture Global, Inc.",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Micron Technology",
-        "Micron Technology, Inc."
+        "Venture Global Inc"
       ],
-      "mentions": 21,
+      "mentions": 23,
       "aliases": [
-        "micron technology",
-        "micron"
+        "venture global",
+        "venture"
       ],
-      "lastPrice": 680.03,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "lastPrice": 11.54,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -2.605191983381294,
-      "relativeVolume": 0.7318804380643922,
+      "priceMove": 0.08673258682054819,
+      "relativeVolume": 0.6218309414660717,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 4,
-        "Hacker News": 6,
+        "StockTwits": 12,
+        "ApeWisdom": 1,
+        "Hacker News": 2,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 8,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -2617,87 +2831,91 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "💾 $MU \n\nTrading 45% below its highs near $680 after a brutal 9-day slide, leaving it at a dirt-cheap 4x forward P/E! 📉👀 It’s bound to turn around—another phenomenal risk/reward play! 🚀💵",
-          "url": "https://stocktwits.com/Str8ahed/message/672787646",
-          "published": "2027-01-01T21:00:52Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$VG Any opinions on actually “trading” this going forward over the next few months? I had regrets about missing the last wave of spikes/drops during oil price fluctuations with war news and just been holding. Thinking of taking big profits ",
+          "url": "https://stocktwits.com/Takedaprofits/message/672793737",
+          "published": "2027-01-02T00:43:15Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Google News",
+          "title": "Venture Global: Guidance Raised Again, But 2027 Is The Real Test (NYSE:VG) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTFFc2gxWXFNRUw0VHk1Y3UwNk5sdTNBQ2xNUzAxYm4zeDVmVEg5RGdoVGEwNDVPQXlMUFFNdkRtVXJtWFRyX3B5OWtuT2gzcWFRVTcyXzF4RXcweG41SVFQekMzTlJuZ1I0TlZyYUFIRlloR2tPZ2dfTnhMWTYyWWVHNTdlaXlDOHNoYl9JN1pUazhMLVB5ZTBRT3l0eHkwRzQyeA?oc=5",
+          "published": "Thu, 31 Dec 2026 07:21:43 GMT",
+          "observedAt": "2027-01-02T02:43:37.191Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "exchange-symbol",
+            "value": "VG"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$VG Copy N Paste 2026? Happy New Year 2027!",
+          "url": "https://stocktwits.com/LibranofJoy/message/672797194",
+          "published": "2027-01-02T02:42:06Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$MU $QQQ $SPY one more headline for the Monday draw down",
-          "url": "https://stocktwits.com/Alvi722/message/672787994",
-          "published": "2027-01-01T21:18:52Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$VG Qatar LNG facilities better be on the retaliation list  …glad i bought back in Thurs.Should get back to $14 but will take some oil infrastructure damages to go beyond that …each new escalation has had less of a pop",
+          "url": "https://stocktwits.com/Twrpman/message/672796646",
+          "published": "2027-01-02T02:20:20Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NVDA $META $MU $AMZN",
-          "url": "https://stocktwits.com/Lawley/message/672787950",
-          "published": "2027-01-01T21:16:57Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$VG @lunchtrader0404 lol…sorry bud.",
+          "url": "https://stocktwits.com/Bibjes/message/672796462",
+          "published": "2027-01-02T02:13:28Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NVDA $MU $BE $NBIS",
-          "url": "https://stocktwits.com/Srinivas111/message/672787935",
-          "published": "2027-01-01T21:16:02Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$AMZN $META $MU $NVDA Vera Rubin is the fastest product ramp in $NVDA&#39;s history, surpassing Blackwell and Blackwell Ultra.",
-          "url": "https://stocktwits.com/Lawley/message/672787858",
-          "published": "2027-01-01T21:11:53Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$MU",
-          "url": "https://stocktwits.com/Fell1416/message/672787823",
-          "published": "2027-01-01T21:10:25Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$VG lawn mowing",
+          "url": "https://stocktwits.com/Kaizan/message/672796015",
+          "published": "2027-01-02T01:55:12Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
+        "StockTwits",
         "ApeWisdom",
         "Google News",
-        "StockTwits",
         "Hacker News"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -2.605191983381294,
-      "rawRelativeVolume": 0.7318804380643922,
-      "sentiment": 0.030158730158730156,
+      "rawPriceMove": 0.08673258682054819,
+      "rawRelativeVolume": 0.6218309414660717,
+      "sentiment": 0.02608695652173913,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "Google News",
-        "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-        "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-        "observedAt": "2027-01-01T21:20:28.736Z",
+        "title": "Venture Global: Guidance Raised Again, But 2027 Is The Real Test (NYSE:VG) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTFFc2gxWXFNRUw0VHk1Y3UwNk5sdTNBQ2xNUzAxYm4zeDVmVEg5RGdoVGEwNDVPQXlMUFFNdkRtVXJtWFRyX3B5OWtuT2gzcWFRVTcyXzF4RXcweG41SVFQekMzTlJuZ1I0TlZyYUFIRlloR2tPZ2dfTnhMWTYyWWVHNTdlaXlDOHNoYl9JN1pUazhMLVB5ZTBRT3l0eHkwRzQyeA?oc=5",
+        "published": "Thu, 31 Dec 2026 07:21:43 GMT",
+        "observedAt": "2027-01-02T02:43:37.191Z",
         "companyMatch": {
           "version": 1,
           "kind": "exchange-symbol",
-          "value": "MU"
+          "value": "VG"
         },
         "isNewsArticle": true
       },
@@ -2714,24 +2932,160 @@ window.SIGNALDESK_DATA = {
         "Hacker News",
         "Google News"
       ],
-      "previousCoverage": [
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 63.25862722440624,
+      "sector": "Industrial Services",
+      "industry": "Oil And Gas Pipelines"
+    },
+    {
+      "ticker": "TLT",
+      "name": "TLT",
+      "issuerIdentity": null,
+      "providerNames": [],
+      "mentions": 14,
+      "aliases": [
+        "tlt",
+        "ishares 20+ year treasury bond etf",
+        "blackrock institutional trust company n.a. - btc ishares 20+ year trea",
+        "ishares 20 year treasury bond etf",
+        "ishares"
+      ],
+      "lastPrice": 77.79,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": -1.743082229205628,
+      "relativeVolume": 1.7814214743476464,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$TLT The same AI revolution Wall Street is celebrating could ultimately become the biggest catalyst for a historic rally in long-term Treasuries.",
+          "url": "https://stocktwits.com/notoveryet/message/672796448",
+          "published": "2027-01-02T02:13:05Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TLT Jan .25 rate hike is now almost certain",
+          "url": "https://stocktwits.com/Jefftennis36/message/672796208",
+          "published": "2027-01-02T02:02:31Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TLT $UVXY CNN source reporting the administration is viewing this as the closing act of the war. 1-2 weeks, final salvo, declare victory and pull out all troops. Interesting, crazy as it seems, market might trade on that story and move hig",
+          "url": "https://stocktwits.com/jrh34/message/672797214",
+          "published": "2027-01-02T02:43:12Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "A single unusual contract led $TLT options yesterday (Thursday, Dec 31): 163,881 puts expiring in February 2027 for about $5.9M, with the $65.9M total on 1,130,227 contracts split close to evenly (neutral). As for the fund, it was at $78 at",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672797072",
+          "published": "2027-01-02T02:36:29Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TLT my portfolio 😞\n\nHope tlt get back to 80s soon",
+          "url": "https://stocktwits.com/HotYeilds/message/672796864",
+          "published": "2027-01-02T02:28:46Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$TLT oh and wait till pension funds rush in to lock in a 5.5% yield cause they owe someone  a pension check in 2057 💪🫵",
+          "url": "https://stocktwits.com/notoveryet/message/672796744",
+          "published": "2027-01-02T02:23:53Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
         "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.743082229205628,
+      "rawRelativeVolume": 1.7814214743476464,
+      "sentiment": 0.04285714285714285,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$TLT The same AI revolution Wall Street is celebrating could ultimately become the biggest catalyst for a historic rally in long-term Treasuries.",
+        "url": "https://stocktwits.com/notoveryet/message/672796448",
+        "published": "2027-01-02T02:13:05Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "previousCoverage": [
+        "ApeWisdom"
       ],
       "momentum": null,
-      "description": "Micron Technology, Inc.  is an American multinational semiconductor company that manufactures computer memory and computer data storage products, including dynamic random-access memory (DRAM), flash memory, High Bandwidth Memory (HBM), and solid-state drives (SSDs).",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Micron_Technology",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 6,
-        "Hacker News": 6,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -2747,15 +3101,15 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 61.83786526353589,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Micron Technology"
+      "signalScore": 62.6649807035866,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
     },
     {
       "ticker": "UA",
@@ -2764,7 +3118,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001336917",
         "name": "Under Armour, Inc.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.171Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -2809,7 +3163,7 @@ window.SIGNALDESK_DATA = {
           "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
           "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
           "published": "Fri, 01 Jan 2027 17:22:10 GMT",
-          "observedAt": "2027-01-01T21:21:54.086Z",
+          "observedAt": "2027-01-02T02:43:23.881Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -2821,7 +3175,7 @@ window.SIGNALDESK_DATA = {
           "title": "I am sincere when I say this but would asking about how to sell a not used but owned sex doll fall under this board with business and finances? Im stuck with an expensive ass embarassing paper weight that I want gone but I detest waste.",
           "url": "https://boards.4chan.org/biz/thread/63114472",
           "published": "2026-12-31T15:14:49.000Z",
-          "observedAt": "2027-01-01T21:19:55.440Z",
+          "observedAt": "2027-01-02T02:41:35.906Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -2833,7 +3187,7 @@ window.SIGNALDESK_DATA = {
           "title": "$NKE under armour is the future of athletic globals brands. Already hit their initial slump and started the turn around. Has market gap to actually grow in the near gloomy economy $UA $UAA",
           "url": "https://stocktwits.com/ValuationPolice91/message/672653198",
           "published": "2026-12-30T16:44:40Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -2841,7 +3195,7 @@ window.SIGNALDESK_DATA = {
           "title": "why the fuck is it back under 50k?????",
           "url": "https://boards.4chan.org/biz/thread/63114586",
           "published": "2026-12-31T15:58:33.000Z",
-          "observedAt": "2027-01-01T21:19:55.501Z",
+          "observedAt": "2027-01-02T02:41:35.488Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -2853,7 +3207,7 @@ window.SIGNALDESK_DATA = {
           "title": "$STRL a director bought 1,000 shares for about 297,000 dollars, and that&#39;s the SMALLEST line on this receipt. \n \nWe added up six insider buys that hit the SEC between Monday and Wednesday: 88.5 million dollars. Universal Technical Insti",
           "url": "https://stocktwits.com/TraderX_Research/message/672716783",
           "published": "2026-12-31T14:23:34Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -2861,7 +3215,7 @@ window.SIGNALDESK_DATA = {
           "title": "And just like that >BTC will never be under 50k again! Thank you for playing, now we march towards 320k >t. Blockchain Enthusiast",
           "url": "https://boards.4chan.org/biz/thread/63113710",
           "published": "2026-12-31T05:05:02.000Z",
-          "observedAt": "2027-01-01T21:19:55.277Z",
+          "observedAt": "2027-01-02T02:41:35.475Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -2893,7 +3247,7 @@ window.SIGNALDESK_DATA = {
         "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
         "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
         "published": "Fri, 01 Jan 2027 17:22:10 GMT",
-        "observedAt": "2027-01-01T21:21:54.086Z",
+        "observedAt": "2027-01-02T02:43:23.881Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -2920,7 +3274,7 @@ window.SIGNALDESK_DATA = {
         "ApeWisdom",
         "Hacker News",
         "4chan",
-        "Google News"
+        "CNBC"
       ],
       "momentum": null,
       "description": "Under Armour, Inc.  is an American sportswear company that manufactures footwear and apparel headquartered in Baltimore, Maryland, United States.",
@@ -2929,15 +3283,15 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 2,
+        "ApeWisdom": 1,
         "Hacker News": 4,
-        "4chan": 5,
+        "4chan": 4,
         "GDELT News": 0,
-        "Google News": 6,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
-        "CNBC": 0,
+        "CNBC": 2,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
@@ -2949,13 +3303,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 61.19622445816907,
+      "signalScore": 62.325962662251435,
       "profileIdentityVersion": 3,
       "profileTitle": "Under Armour"
     },
@@ -2966,7 +3320,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001500881",
         "name": "enCore Energy Corp.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -3011,7 +3365,7 @@ window.SIGNALDESK_DATA = {
           "title": "EnCore Energy Corp. (EU) Stock Price and Data - Business Insider",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KQjh4amQ4blBPT21wNTFqV05HT2FyUmhEdEp4Z1psbFcwYkUwN3FSVEM2T1FBeVFaUnZ0dnZpMjdFWWtQVEhlS1R0LU5SSTNqS05wQlB4V2JzQkczUWJaM01vYTlkUQ?oc=5",
           "published": "Thu, 31 Dec 2026 21:15:01 GMT",
-          "observedAt": "2027-01-01T21:22:07.474Z",
+          "observedAt": "2027-01-02T02:43:38.460Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -3023,7 +3377,7 @@ window.SIGNALDESK_DATA = {
           "title": "$EU cant even slowly average into a penny and see upside.... this market sucks everything jsut dumping always",
           "url": "https://stocktwits.com/Nakedshortingspoofer/message/672759079",
           "published": "2026-12-31T20:30:58Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3031,7 +3385,7 @@ window.SIGNALDESK_DATA = {
           "title": "$EU are u guys fucking  idiot its 0.34$ stupid stocktwit people wow",
           "url": "https://stocktwits.com/Pelomarket/message/672747780",
           "published": "2026-12-31T18:22:55Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3039,7 +3393,7 @@ window.SIGNALDESK_DATA = {
           "title": "enCore Energy (EU) Stock News, Feb-May 2021 - StockTitan",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94ejlJMXZRTTJBSkdobkRVa2d3dlNGME0wcmpJSGRNUXA2TkUzZ1VBOVdnWWlKbkJRaUJTclUxMHBvNUhxR2FEYVJYdjdXdVhzamF2QWVjaDdvOGs?oc=5",
           "published": "Thu, 31 Dec 2026 01:39:18 GMT",
-          "observedAt": "2027-01-01T21:22:07.474Z",
+          "observedAt": "2027-01-02T02:43:38.460Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -3051,7 +3405,7 @@ window.SIGNALDESK_DATA = {
           "title": "$EU (enCore Energy) — A uranium producer, with a possible 2027 catalyst map including Dewey Burdock hearing (JAN 20, 2027) and Dewey Burdock permits (END OF 2027). The roadmap shows possible milestones, which may move. \n \nGet our free newsl",
           "url": "https://stocktwits.com/Merlintrader/message/672592749",
           "published": "2026-12-29T19:44:46Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3059,7 +3413,7 @@ window.SIGNALDESK_DATA = {
           "title": "$EU i bought more sry; seems to be my curse for anything i hold lately...",
           "url": "https://stocktwits.com/Nakedshortingspoofer/message/672584899",
           "published": "2026-12-29T18:22:30Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
@@ -3085,7 +3439,7 @@ window.SIGNALDESK_DATA = {
         "title": "EnCore Energy Corp. (EU) Stock Price and Data - Business Insider",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KQjh4amQ4blBPT21wNTFqV05HT2FyUmhEdEp4Z1psbFcwYkUwN3FSVEM2T1FBeVFaUnZ0dnZpMjdFWWtQVEhlS1R0LU5SSTNqS05wQlB4V2JzQkczUWJaM01vYTlkUQ?oc=5",
         "published": "Thu, 31 Dec 2026 21:15:01 GMT",
-        "observedAt": "2027-01-01T21:22:07.474Z",
+        "observedAt": "2027-01-02T02:43:38.460Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -3106,7 +3460,9 @@ window.SIGNALDESK_DATA = {
         "Google News"
       ],
       "previousCoverage": [
-        "ApeWisdom"
+        "StockTwits",
+        "ApeWisdom",
+        "Google News"
       ],
       "momentum": null,
       "description": null,
@@ -3114,12 +3470,12 @@ window.SIGNALDESK_DATA = {
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 3,
+        "StockTwits": 8,
+        "ApeWisdom": 4,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 0,
+        "Google News": 4,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -3135,49 +3491,50 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 60.12113015454369
+      "signalScore": 61.231021135720546
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc.",
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corp",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001321655",
-        "name": "Palantir Technologies Inc.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "cik": "0000936468",
+        "name": "Lockheed Martin Corp",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Palantir"
+        "Lockheed Martin Corp.",
+        "Lockheed Martin Corporation"
       ],
-      "mentions": 17,
+      "mentions": 22,
       "aliases": [
-        "palantir technologies",
-        "palantir"
+        "lockheed martin",
+        "lockheed"
       ],
-      "lastPrice": 210.54,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "lastPrice": 628.87,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -1.1177898691586807,
-      "relativeVolume": 0.8499623795907733,
+      "priceMove": -0.857624439080551,
+      "relativeVolume": 0.8479759992791303,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 4,
+        "StockTwits": 13,
+        "ApeWisdom": 1,
+        "Hacker News": 6,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 2,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -3186,87 +3543,91 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$PLTR …2027 prediction: this post below will be the most repetitive question on the PLTR board for 2027 \n\nIs it Monday yet?",
-          "url": "https://stocktwits.com/RoadWarrior66/message/672787947",
-          "published": "2027-01-01T21:16:45Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "BREAKING: US dropped MOAB on Iran during latest strikes. \n \nThis is the GBU-43 and it&#39;s used to target tunnels. Last used 10 years ago in Afghanistan. this was dropped from an MH-130 (Modified C-130).  \n \n$SPY $QQQ $SPCX $LMT $XLE",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672795951",
+          "published": "2027-01-02T01:53:01Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Google News",
+          "title": "Lockheed Martin (LMT) Falls 0.9%, GF Value Says Overvalued - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUEwR0E0d3pfZzJOT0thekpOcEU3WXQwUDJhU2tFdnQxT1hpRnhFNGlCVGRTVWYwTm5VWXNaNnVHMzJvMmZUN29SSFZlMW1IRWNzVWVVN3FZdTBrdVpUT3Q3T1EtRllrVUE2LTdPZ3RVVF9BVzhaa3pMcmNZRVV2bmhSR0MyVmdITzFVUGc4TTdlejd2WlRV?oc=5",
+          "published": "Fri, 01 Jan 2027 00:33:11 GMT",
+          "observedAt": "2027-01-02T02:43:35.251Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "LMT"
+          }
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY $BTC.X $ITA $LMT $RTX  Lame Duck President Strikes Iran and Prepares for a Second Round on Cuba, All in One Day https://rigatonicapital.substack.com/p/lame-duck-president-strikes-iran",
+          "url": "https://stocktwits.com/RigatoniCapital/message/672797008",
+          "published": "2027-01-02T02:33:46Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$PLTR \n\nWill PLTR be a $10T company  by the year 2050?",
-          "url": "https://stocktwits.com/BeRealistic/message/672787841",
-          "published": "2027-01-01T21:11:17Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "BREAKING: US struck Iran&#39;s Pickaxe Mountain nuclear site tonight, per Channel 12. \n \nIt is the deepest nuclear site in Iran between 80 and 150 meters. \n \n$SPY $QQQ $LMT $SPCX",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672796667",
+          "published": "2027-01-02T02:21:02Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$PLTR As part of the $10b deal ceiling with the military. Palantir&#39;s figure for the roll out of the Next Generation and Command NGC2 for the US army figure has been released. Just over $926m. This was announced I think in October,  but ",
-          "url": "https://stocktwits.com/10_Deadly_Cuts/message/672787798",
-          "published": "2027-01-01T21:09:29Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$NYT A war TIME TO FIGHT FOR YOUR COUNTRY!!! $LMT $PLTR",
+          "url": "https://stocktwits.com/PMBTDtrading/message/672796052",
+          "published": "2027-01-02T01:56:39Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$PLTR 2027 off to a good start 926 million NGC2 five year deal with U.S. Army. Cheers!",
-          "url": "https://stocktwits.com/puckdaddy5/message/672787234",
-          "published": "2027-01-01T20:38:50Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "told ya! $PLTR WILL FLIP $NVDA  😮‍💨",
-          "url": "https://stocktwits.com/Mentallyill_/message/672787155",
-          "published": "2027-01-01T20:33:55Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "ANOTHER PREDICTION FOR 2027:\n\n$PLTR TO BREAK INTO $1T MARKET CAP..",
-          "url": "https://stocktwits.com/SquidOptt/message/672786538",
-          "published": "2027-01-01T20:01:59Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$LMT $NVDA $QQQ $SPCX $SPY when are they not?",
+          "url": "https://stocktwits.com/Blaze_Equity/message/672794587",
+          "published": "2027-01-02T01:07:43Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
+        "StockTwits",
         "ApeWisdom",
         "Google News",
-        "StockTwits",
         "Hacker News"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.1177898691586807,
-      "rawRelativeVolume": 0.8499623795907733,
-      "sentiment": 0.05294117647058823,
+      "rawPriceMove": -0.857624439080551,
+      "rawRelativeVolume": 0.8479759992791303,
+      "sentiment": -0.0303030303030303,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "Google News",
-        "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-        "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-        "observedAt": "2027-01-01T21:20:28.740Z",
+        "title": "Lockheed Martin (LMT) Falls 0.9%, GF Value Says Overvalued - GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUEwR0E0d3pfZzJOT0thekpOcEU3WXQwUDJhU2tFdnQxT1hpRnhFNGlCVGRTVWYwTm5VWXNaNnVHMzJvMmZUN29SSFZlMW1IRWNzVWVVN3FZdTBrdVpUT3Q3T1EtRllrVUE2LTdPZ3RVVF9BVzhaa3pMcmNZRVV2bmhSR0MyVmdITzFVUGc4TTdlejd2WlRV?oc=5",
+        "published": "Fri, 01 Jan 2027 00:33:11 GMT",
+        "observedAt": "2027-01-02T02:43:35.251Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
-          "value": "PLTR"
+          "value": "LMT"
         },
         "isNewsArticle": true
       },
@@ -3283,188 +3644,19 @@ window.SIGNALDESK_DATA = {
         "Hacker News",
         "Google News"
       ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 4,
-        "Hacker News": 4,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 59.956615278610684
-    },
-    {
-      "ticker": "GBTC",
-      "name": "Grayscale Bitcoin Trust ETF",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001588489",
-        "name": "Grayscale Bitcoin Trust ETF",
-        "observedAt": "2027-01-01T21:22:46.449Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Grayscale Bitcoin Trust"
-      ],
-      "mentions": 12,
-      "aliases": [
-        "grayscale bitcoin trust etf",
-        "grayscale"
-      ],
-      "lastPrice": 37.88,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 2.047416729482787,
-      "relativeVolume": 0.7398599514094456,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 12,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$BTC.X $MSTR $IBIT $GBTC $FBTC \n\nIn an UPTREND, you have MASSIVE rallies of hundreds of percentage gains, followed by slow downward profit taking and accumulation.  Then it rockets again. \n\nIn a DOWNTREND, you have MASSIVE sell offs, follow",
-          "url": "https://stocktwits.com/Losing2Winning/message/672787814",
-          "published": "2027-01-01T21:09:58Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal \n\n$BTC.X $GBTC $BRRR $MSBT $BTCL\n\nhttps://stocktwits.com/news/cryptocurrency/markets/bitcoin-2027-back-to-back-annual-losses-brutal-2026-year/",
-          "url": "https://stocktwits.com/StocktwitsNews/message/672706777",
-          "published": "2026-12-31T10:16:36Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Bitcoin Was The ‘Biggest Loser’ Of 2026, Says Early Uber Investor Jason Calacanis — Doesn&#39;t See Another Record High Ever Again\n\n$BTC.X $IBIT $TAO.X $GTAO $GBTC\n\nhttps://stocktwits.com/news/cryptocurrency/markets/bitcoin-was-the-biggest-",
-          "url": "https://stocktwits.com/StocktwitsNews/message/672704957",
-          "published": "2026-12-31T08:04:20Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GBTC bottomed. undervalued.",
-          "url": "https://stocktwits.com/kamenrider888/message/672698549",
-          "published": "2026-12-31T02:47:42Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BTC.X $ETH.X $GBTC $IBIT $MSTR Merry Christmas and a Happy New Year ya filthy animals 🎅🏼 🎁 🌕",
-          "url": "https://stocktwits.com/WallStCrook/message/672694391",
-          "published": "2026-12-31T01:04:53Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Star dialing!!! \n\n$MSTR $IBIT $FBTC $BITB $GBTC",
-          "url": "https://stocktwits.com/JDRebel/message/672618917",
-          "published": "2026-12-30T05:19:44Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 2.047416729482787,
-      "rawRelativeVolume": 0.7398599514094456,
-      "sentiment": 0.075,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "StockTwits",
-        "title": "$BTC.X $MSTR $IBIT $GBTC $FBTC \n\nIn an UPTREND, you have MASSIVE rallies of hundreds of percentage gains, followed by slow downward profit taking and accumulation.  Then it rockets again. \n\nIn a DOWNTREND, you have MASSIVE sell offs, follow",
-        "url": "https://stocktwits.com/Losing2Winning/message/672787814",
-        "published": "2027-01-01T21:09:58Z",
-        "observedAt": "2027-01-01T21:22:46.372Z",
-        "companyMatch": null,
-        "isNewsArticle": false
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits"
-      ],
       "previousCoverage": [],
       "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
+      "description": "The Lockheed Martin Corporation is an American defense and aerospace manufacturer.  It is headquartered in North Bethesda, Maryland, United States.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Lockheed_Martin",
       "previousSources": null,
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 58.9668313932363,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
+      "signalScore": 61.01237235018367,
+      "sector": "Electronic Technology",
+      "industry": "Aerospace And Defense",
+      "profileIdentityVersion": 3,
+      "profileTitle": "Lockheed Martin"
     },
     {
       "ticker": "TH",
@@ -3473,13 +3665,13 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001712189",
         "name": "Target Hospitality Corp.",
-        "observedAt": "2027-01-01T21:22:46.449Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
         "Target Hospitality"
       ],
-      "mentions": 16,
+      "mentions": 15,
       "aliases": [
         "target hospitality",
         "target"
@@ -3498,7 +3690,7 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 1,
         "Hacker News": 1,
-        "4chan": 1,
+        "4chan": 0,
         "GDELT News": 0,
         "Google News": 3,
         "Bing News": 0,
@@ -3518,7 +3710,7 @@ window.SIGNALDESK_DATA = {
           "title": "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
           "published": "Fri, 01 Jan 2027 08:25:00 GMT",
-          "observedAt": "2027-01-01T21:20:28.720Z",
+          "observedAt": "2027-01-02T02:42:01.484Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -3530,7 +3722,7 @@ window.SIGNALDESK_DATA = {
           "title": "https://www.marketbeat.com/earnings/reports/2026-11-9-target-hospitality-corp-stock/\n\n$TH Target Hospitality Earnings Transcript",
           "url": "https://stocktwits.com/EarningsInsider/message/668571499",
           "published": "2026-11-09T15:09:25Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -3538,7 +3730,7 @@ window.SIGNALDESK_DATA = {
           "title": "$MNDY beat Q3 but fell ~5% premarket on soft Q4 outlook &amp; AI headwinds. $TH sales +30% &amp; EBITDA +59% but EPS miss sent shares ~9% lower. $QXO +~6% after prelim sales +79% to $4.9B &amp; EBITDA +85% from acquisitions. Full results No",
           "url": "https://stocktwits.com/notreload_ai/message/668555907",
           "published": "2026-11-09T13:16:18Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -3546,19 +3738,7 @@ window.SIGNALDESK_DATA = {
           "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
           "url": "https://seekingalpha.com/news/4687949-geely-auto-sets-full-year-sales-target-of-35m-vehicles-for-fy-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
           "published": "Fri, 01 Jan 2027 07:31:16 -0500",
-          "observedAt": "2027-01-01T21:21:55.481Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "target"
-          }
-        },
-        {
-          "source": "4chan",
-          "title": "Rate my business idea: >deep dive extreme immersion virtual reality, an entire simulated world Target demographic: >nepo babies that were handheld and sheltered their entire lives, born with a silver spoon up their ass The sell: >you've liv",
-          "url": "https://boards.4chan.org/biz/thread/63112631",
-          "published": "2026-12-30T20:52:08.000Z",
-          "observedAt": "2027-01-01T21:19:55.643Z",
+          "observedAt": "2027-01-02T02:43:25.000Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -3570,14 +3750,21 @@ window.SIGNALDESK_DATA = {
           "title": "You're not going to hear any bitterness as a foreigner because bitter people aren't going to talk to you or at least share their unadulterated opinions. That's how it works everywhere notwithstanding the occasional very uncomfortable intera",
           "url": "https://news.ycombinator.com/item?id=50899806",
           "published": "2026-12-15T01:33:22Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.082Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Cluster buy at $TH: 3 insiders bought $608K of stock from Nov 11 to Nov 13. \n \n• Buyers: CEO, CCO and a director. \n• Average price $11.50 — 47% below the 52-week high. \n• Cluster strength 70/100 — Strong. \n• Stock down 36% in the 90 days be",
+          "url": "https://stocktwits.com/openmarketalerts/message/669401388",
+          "published": "2026-11-17T21:37:08Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
         "ApeWisdom",
-        "4chan",
         "Google News",
         "Financial Media",
         "StockTwits",
@@ -3591,7 +3778,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -0.6010549744145166,
       "rawRelativeVolume": 0.7004980899801574,
-      "sentiment": 0.04166666666666667,
+      "sentiment": 0.08888888888888888,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -3599,7 +3786,7 @@ window.SIGNALDESK_DATA = {
         "title": "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
         "published": "Fri, 01 Jan 2027 08:25:00 GMT",
-        "observedAt": "2027-01-01T21:20:28.720Z",
+        "observedAt": "2027-01-02T02:42:01.484Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -3618,21 +3805,397 @@ window.SIGNALDESK_DATA = {
         "StockTwits",
         "ApeWisdom",
         "Hacker News",
+        "Google News",
+        "Financial Media"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
         "4chan",
         "Google News",
         "Financial Media"
       ],
-      "previousCoverage": [],
       "momentum": null,
       "description": "Target Hospitality is a company that provides workforce lodging and other temporary, modular housing used for oil, gas and mining operations; large-scale events; and disaster relief.  Target Hospitality is based in The Woodlands, Texas, and also has offices in Williston, North D…",
       "descriptionUrl": "https://en.wikipedia.org/wiki/Target_Hospitality",
-      "previousSources": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 1,
+        "Hacker News": 1,
+        "4chan": 1,
+        "GDELT News": 0,
+        "Google News": 3,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 2,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 58.11184159839938,
+      "signalScore": 59.55170310444779,
       "profileIdentityVersion": 3,
       "profileTitle": "Target Hospitality"
+    },
+    {
+      "ticker": "SPY",
+      "name": "Spdr S&P 500 Etf Trust",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000884394",
+        "name": "Spdr S&P 500 Etf Trust",
+        "observedAt": "2027-01-02T02:44:22.172Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "SPDR S&P 500 ETF Trust",
+        "State Street SPDR S&P 500 ETF Trust"
+      ],
+      "mentions": 17,
+      "aliases": [
+        "spdr s p 500 etf trust"
+      ],
+      "lastPrice": 723.41,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": -0.8497670640534194,
+      "relativeVolume": 1.2790103752868944,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 11,
+        "ApeWisdom": 6,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$SPY big calls money after open drop. Shit doesn&#39;t matter the US except for a few week news cycle. easy call money on the fear",
+          "url": "https://stocktwits.com/Mountstock/message/672797150",
+          "published": "2027-01-02T02:40:13Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X $SPY brother we aren’t playing chess the game was over when we lost all our allies. This is a last hurrah from a dying super power",
+          "url": "https://stocktwits.com/ZZTopG/message/672797230",
+          "published": "2027-01-02T02:43:41Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY trump isn&#39;t dumb 3 day weekend. Axios post coming Sunday night of a deal",
+          "url": "https://stocktwits.com/Bigblock6/message/672797228",
+          "published": "2027-01-02T02:43:38Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X $QQQ $SPY",
+          "url": "https://stocktwits.com/Dexss/message/672797216",
+          "published": "2027-01-02T02:43:13Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X $SPY this guy is soooooo touched.  He says the stupidest shit. If a was Marxist I would tell this guy quit embarrassing us.  China is a paper tiger. Their whole economy subsidized .  Even mao would purge this guy👇",
+          "url": "https://stocktwits.com/Tommyboy888/message/672797210",
+          "published": "2027-01-02T02:42:59Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$SPY $QQQ JPMorgan:",
+          "url": "https://stocktwits.com/SamsonCapital/message/672797195",
+          "published": "2027-01-02T02:42:13Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -0.8497670640534194,
+      "rawRelativeVolume": 1.2790103752868944,
+      "sentiment": -0.01764705882352941,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$SPY big calls money after open drop. Shit doesn&#39;t matter the US except for a few week news cycle. easy call money on the fear",
+        "url": "https://stocktwits.com/Mountstock/message/672797150",
+        "published": "2027-01-02T02:40:13Z",
+        "observedAt": "2027-01-02T02:44:22.080Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "momentum": null,
+      "description": "The SPDR S&P 500 ETF Trust, commonly known by its ticker symbol SPY, is an exchange-traded fund (ETF) that seeks to track, before expenses, the price and yield performance of the S&P 500 by holding, as far as practicable, a portfolio of common stocks included in the index, with…",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/SPDR_S%26P_500_ETF_Trust",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 6,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 59.207693837037894,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds",
+      "profileIdentityVersion": 3,
+      "profileTitle": "SPDR S&P 500 ETF Trust"
+    },
+    {
+      "ticker": "XRP",
+      "name": "Bitwise XRP ETF",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0002039525",
+        "name": "Bitwise XRP ETF",
+        "observedAt": "2027-01-02T02:44:22.172Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [],
+      "mentions": 14,
+      "aliases": [
+        "bitwise xrp etf",
+        "bitwise"
+      ],
+      "lastPrice": 8.26,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": 0.24272123103616927,
+      "relativeVolume": 0.734637970082862,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 6,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$XRP nothing but bad news this week for the economy, crypto and XRP this week. Will be interesting to see if this is a relief rally or if it is done going down on bad news. That’s when you know a bottom is in.",
+          "url": "https://stocktwits.com/BillyBlanks77/message/672687106",
+          "published": "2026-12-30T22:32:36Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BTC.X $ETH $XRP $ZEC.X $DOGE.X",
+          "url": "https://stocktwits.com/PIMPC/message/672796487",
+          "published": "2027-01-02T02:14:34Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$NOW $XRP \nThis guy needs to stop bombing countries just to make the market dip….",
+          "url": "https://stocktwits.com/DUUUUVAL_Dipbuyer78/message/672791905",
+          "published": "2027-01-01T23:54:01Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$XRP Daily Analysis 🔴 Mildly Bearish\n\n📍 $8.26 (+0.2% today) | 1M -23.0% | 3M -50.7%\n🏁 vs S&amp;P 500 (3M): 46.7% behind\n\n📊 What the chart says\n• Downtrend: price below 50DMA ($10.88) and 200DMA ($13.51)\n• RSI 36 shows weak momentum, MAC",
+          "url": "https://stocktwits.com/CapitalMonk/message/672770669",
+          "published": "2027-01-01T00:30:19Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$XRP Daily Analysis 🔴 Mildly Bearish\n\n📍 $8.32 (-2.2% today) | 1M -21.4% | 3M -50.1%\n🏁 vs S&amp;P 500 (3M): 46.8% behind\n\n📊 What the chart says\n• Downtrend: price below 50DMA ($11.14) and 200DMA ($13.60)\n• RSI 36 shows weak momentum, MAC",
+          "url": "https://stocktwits.com/CapitalMonk/message/672696785",
+          "published": "2026-12-31T01:58:18Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "4chan",
+          "title": "MASSIVE BOOOOOOM XRP AT $73,000?! Some are circulating extraordinary XRP price claims, even suggesting a correction toward $50K–$70K based on seasonal market patterns.",
+          "url": "https://boards.4chan.org/biz/thread/63112009",
+          "published": "2026-12-30T17:42:22.000Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "4chan",
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.24272123103616927,
+      "rawRelativeVolume": 0.734637970082862,
+      "sentiment": 0.11904761904761904,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$XRP nothing but bad news this week for the economy, crypto and XRP this week. Will be interesting to see if this is a relief rally or if it is done going down on bad news. That’s when you know a bottom is in.",
+        "url": "https://stocktwits.com/BillyBlanks77/message/672687106",
+        "published": "2026-12-30T22:32:36Z",
+        "observedAt": "2027-01-02T02:44:22.080Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "4chan"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "4chan"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 6,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 58.55645888505343
     },
     {
       "ticker": "CLSK",
@@ -3641,7 +4204,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000827876",
         "name": "Cleanspark, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -3685,7 +4248,15 @@ window.SIGNALDESK_DATA = {
           "title": "$CLSK $clsX looks like the dip was acquired large volume later day.",
           "url": "https://stocktwits.com/Cullousus/message/672766499",
           "published": "2026-12-31T22:22:38Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$CLSK Read &quot;Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts&quot; on SmartNews: https://l.smartnews.com/p-9bgTW3ss/20qEDr\n\nIs this possible!",
+          "url": "https://stocktwits.com/bluma520/message/672788294",
+          "published": "2027-01-01T21:31:53Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3693,7 +4264,7 @@ window.SIGNALDESK_DATA = {
           "title": "THE TEXAS TSUNAMI\nREVISED ARTICLE | PART 2 OF 2\nJanuary 1, 2027\n\n$FRMI $CLSK $APLD $BTDR  \n\nA reader challenged my original ranking of Fermi. They were right. I went back through the filings, permit records and company statements for all 14",
           "url": "https://stocktwits.com/10xorbust/message/672778425",
           "published": "2027-01-01T13:10:38Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3701,7 +4272,7 @@ window.SIGNALDESK_DATA = {
           "title": "THE TEXAS TSUNAMI\nREVISED ARTICLE | PART 1 OF 2\nJanuary 1, 2027\n\n$FRMI $CLSK $APLD $BTDR \n\nBefore you reinvest the proceeds of your year-end tax-loss sales, check how much of each company’s growth depends on Texas and how much it still has ",
           "url": "https://stocktwits.com/10xorbust/message/672778357",
           "published": "2027-01-01T13:01:46Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3709,7 +4280,7 @@ window.SIGNALDESK_DATA = {
           "title": "$CLSK Well I think we can all agree shorts won this year like by alot Maybe next year we see 2$ lol I am hoping for a rebound to 6 or 7$ but even thats not likely anytime soon so anyone got any predictions for the next couple of weeks I am ",
           "url": "https://stocktwits.com/alex32s4/message/672774816",
           "published": "2027-01-01T04:31:34Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -3717,19 +4288,7 @@ window.SIGNALDESK_DATA = {
           "title": "4 - CLEANSPARK, INC. (0000827876) (Issuer)",
           "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526516576/0001193125-26-516576-index.htm",
           "published": "2026-12-31T20:06:04-05:00",
-          "observedAt": "2027-01-01T21:20:03.286Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "cleanspark"
-          }
-        },
-        {
-          "source": "SEC Filings",
-          "title": "4 - CLEANSPARK, INC. (0000827876) (Issuer)",
-          "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526516575/0001193125-26-516575-index.htm",
-          "published": "2026-12-31T20:04:03-05:00",
-          "observedAt": "2027-01-01T21:20:03.292Z",
+          "observedAt": "2027-01-02T02:41:36.816Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -3750,7 +4309,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -1.6877589658467862,
       "rawRelativeVolume": 0.8272424185453886,
-      "sentiment": 0.056249999999999994,
+      "sentiment": 0.0375,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -3758,7 +4317,7 @@ window.SIGNALDESK_DATA = {
         "title": "4 - CLEANSPARK, INC. (0000827876) (Issuer)",
         "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526516576/0001193125-26-516576-index.htm",
         "published": "2026-12-31T20:06:04-05:00",
-        "observedAt": "2027-01-01T21:20:03.286Z",
+        "observedAt": "2027-01-02T02:41:36.816Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -3808,466 +4367,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 57.2792708391688
-    },
-    {
-      "ticker": "LABD",
-      "name": "Direxion Daily S&P Biotech Bear 3X Shares",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 13,
-      "aliases": [
-        "labd",
-        "direxion daily s&p biotech bear 3x shares",
-        "direxion daily s p biotech bear 3x shares"
-      ],
-      "lastPrice": 6.76,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 1.8072309627608085,
-      "relativeVolume": 0.8026675133418244,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 13,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$LABU $LABD …. Up Ahead (Contd) \n \nWe start the year with a big bang.  Dems taking control over Congress (good for Bio, uncertain for Semis), followed by Jobs Report data all week.  The week after we kickoff Earnings Season. \n \nI was planni",
-          "url": "https://stocktwits.com/SoundsAwesome/message/672787024",
-          "published": "2027-01-01T20:26:29Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$LABU $LABD …. Fundamentals &amp; Other Factors \n \nWho wrote: “My expectations for Oil remain that it will be range-bound between $75-85”.   Oil sold off all week hitting $75.95 for a low on Wednesday and shot back up on Thursday to close ",
-          "url": "https://stocktwits.com/SoundsAwesome/message/672786993",
-          "published": "2027-01-01T20:25:05Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$LABU $LABD …. Elliot Wave Perspective \n \nLast week I stated: “Structurally minor Wave c has not completed yet, but it could attempt to this week”.  MMs delivered as they had “more tax-loss selling to start the next year from a depressed po",
-          "url": "https://stocktwits.com/SoundsAwesome/message/672786981",
-          "published": "2027-01-01T20:24:39Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$LABU $LABD …. Weekly Summary! \n \nWhat a YEAR!  Iran war followed by ramped up Oil prices, and then inflation due to 2025 Tariffs finally showing at investors doorstep at the same time in 2nd half of 2026.  After losing grip on Congress, su",
-          "url": "https://stocktwits.com/SoundsAwesome/message/672786961",
-          "published": "2027-01-01T20:23:43Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "This is why I built Swing Scout 👇 \n \nFirst week in, JSmilez5 took just 2 trades — $LABD and $ANTD, both off the pullback entry. Both already profited enough to pay for the subscription AND the indicator. \n \n&quot;I would 100% recommend SS ",
-          "url": "https://stocktwits.com/MadMaverick/message/672781708",
-          "published": "2027-01-01T16:18:49Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "🎇 New year, same plan 🎆 \n \nSwing Scout week final: \n$CRML — max profit +25.8% (Target 1 hit) \n$GEMI — max profit +22.4% (Target 1 hit) \n$ANTD — max profit +19.1% from the dip zone \n$LABD — max profit +12.5% from the dip zone \n$ONON — clos",
-          "url": "https://stocktwits.com/MadMaverick/message/672778135",
-          "published": "2027-01-01T12:39:34Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 1.8072309627608085,
-      "rawRelativeVolume": 0.8026675133418244,
-      "sentiment": 0.023076923076923075,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "StockTwits",
-        "title": "$LABU $LABD …. Up Ahead (Contd) \n \nWe start the year with a big bang.  Dems taking control over Congress (good for Bio, uncertain for Semis), followed by Jobs Report data all week.  The week after we kickoff Earnings Season. \n \nI was planni",
-        "url": "https://stocktwits.com/SoundsAwesome/message/672787024",
-        "published": "2027-01-01T20:26:29Z",
-        "observedAt": "2027-01-01T21:22:46.372Z",
-        "companyMatch": null,
-        "isNewsArticle": false
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 57.26135970810025,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Cruises Ltd",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0000884887",
-        "name": "Royal Caribbean Cruises Ltd",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Royal Caribbean Group",
-        "Royal Caribbean Cruises Ltd."
-      ],
-      "mentions": 21,
-      "aliases": [
-        "royal caribbean cruises",
-        "royal"
-      ],
-      "lastPrice": 297.06,
-      "quoteAsOf": "2026-12-31T21:03:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -3.203106708994241,
-      "relativeVolume": 0.6251135170137326,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 13,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 8,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$RCL fell with cruise names on today&#39;s oil jump, but about half of next year&#39;s fuel bill is already swapped. 53% of forecast 2027 consumption was hedged at roughly $405 a metric ton as of the Q3 release, vs $778 net bunker pricing i",
-          "url": "https://stocktwits.com/KryptonResearch14/message/672770735",
-          "published": "2027-01-01T00:33:00Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SCO $JETS $DAL $RCL \n🛢️ Oil &amp; Hedge Plays:\n\nWith oil surging hard today, my oil-drop hedge stocks took a serious beating! 💥 Double-leveraged SCO plunged a massive 7.81%, JETS fell 3.26%, DAL dropped 2.98%, and RCL slipped 2.92%. ✈️🚢",
-          "url": "https://stocktwits.com/Str8ahed/message/672770056",
-          "published": "2027-01-01T00:07:54Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$QQQ $SPY $NCLH $RCL \nIran strike won&#39;t be happening. On Monday oil price will drop and those cruise and airline stocks will rally. Buy before market closes.",
-          "url": "https://stocktwits.com/Agayay/message/672751523",
-          "published": "2026-12-31T19:04:39Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Who is keep a close eye watch on $RCL ?\nI think i am buying more right away, wanna give some benefit 🤔 of doubt",
-          "url": "https://stocktwits.com/Forecastis_/message/672787690",
-          "published": "2027-01-01T21:03:28Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$RCL \n Fading from 325.00 to 297.00 Weekly chart stochastics starting to rollover.",
-          "url": "https://stocktwits.com/MikeCaymanTrades/message/672787271",
-          "published": "2027-01-01T20:40:28Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Royal Caribbean faced mounting geopolitical and energy-cost pressures during the final trading session of 2026. Concerns began earlier in the week following U.S. military strikes on Cuban military facilities and a naval shipyard in Havana, ",
-          "url": "https://stocktwits.com/topstockalerts/message/672765311",
-          "published": "2026-12-31T21:57:39Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits",
-        "Google News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:03:01.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -3.203106708994241,
-      "rawRelativeVolume": 0.6251135170137326,
-      "sentiment": -0.014285714285714285,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "Royal Caribbean (RCL) Sees a More Significant Dip Than Broader Market: Some Facts to Know - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhqakRweDVxLU11QlgxRFZ4M0NBblduYTJXY3k1VWpJR0F4aTdMMVdkZ2hjZ0pHR3lSYzhiZmM1d3F6S29wSVd4YURGeXNnNV9wbDRhQWZDMFdEUjZMRlFBVTBCb0JHYjhhUWdRWkJiUlV0VDJRcTJXZHVvUlpHOGZuZGJxUnltbEFHa0lJUHBMMjdZSWtOQjN3?oc=5",
-        "published": "Thu, 31 Dec 2026 21:45:03 GMT",
-        "observedAt": "2027-01-01T21:22:05.186Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "RCL"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 56.48251882147788,
-      "sector": "Consumer Services",
-      "industry": "Hotels Or Resorts Or Cruiselines"
-    },
-    {
-      "ticker": "XRP",
-      "name": "Bitwise XRP ETF",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0002039525",
-        "name": "Bitwise XRP ETF",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [],
-      "mentions": 14,
-      "aliases": [
-        "bitwise xrp etf",
-        "bitwise"
-      ],
-      "lastPrice": 8.26,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 0.24272123103616927,
-      "relativeVolume": 0.734637970082862,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 6,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$XRP nothing but bad news this week for the economy, crypto and XRP this week. Will be interesting to see if this is a relief rally or if it is done going down on bad news. That’s when you know a bottom is in.",
-          "url": "https://stocktwits.com/BillyBlanks77/message/672687106",
-          "published": "2026-12-30T22:32:36Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$XRP Daily Analysis 🔴 Mildly Bearish\n\n📍 $8.26 (+0.2% today) | 1M -23.0% | 3M -50.7%\n🏁 vs S&amp;P 500 (3M): 46.7% behind\n\n📊 What the chart says\n• Downtrend: price below 50DMA ($10.88) and 200DMA ($13.51)\n• RSI 36 shows weak momentum, MAC",
-          "url": "https://stocktwits.com/CapitalMonk/message/672770669",
-          "published": "2027-01-01T00:30:19Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$XRP Daily Analysis 🔴 Mildly Bearish\n\n📍 $8.32 (-2.2% today) | 1M -21.4% | 3M -50.1%\n🏁 vs S&amp;P 500 (3M): 46.8% behind\n\n📊 What the chart says\n• Downtrend: price below 50DMA ($11.14) and 200DMA ($13.60)\n• RSI 36 shows weak momentum, MAC",
-          "url": "https://stocktwits.com/CapitalMonk/message/672696785",
-          "published": "2026-12-31T01:58:18Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "4chan",
-          "title": "MASSIVE BOOOOOOM XRP AT $73,000?! Some are circulating extraordinary XRP price claims, even suggesting a correction toward $50K–$70K based on seasonal market patterns.",
-          "url": "https://boards.4chan.org/biz/thread/63112009",
-          "published": "2026-12-30T17:42:22.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$XRP Daily Analysis 🔴 Mildly Bearish\n\n📍 $8.34 (-2.0% today) | 1M -21.3% | 3M -50.1%\n🏁 vs S&amp;P 500 (3M): 47.0% behind\n\n📊 What the chart says\n• Downtrend: price below 50DMA ($11.14) and 200DMA ($13.60)\n• RSI 37 shows weak momentum, MAC",
-          "url": "https://stocktwits.com/CapitalMonk/message/672581752",
-          "published": "2026-12-29T17:48:58Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SKYD $XRP $UAA\n\nSome good news for investors in Skydance? HBO’s new series adaptation of “Harry Potter&quot; is breaking records.\n\nhttps://www.earlybird.email/p/hbo-s-harry-potter-series-draws-a-record-46-8-million-viewers",
-          "url": "https://stocktwits.com/EarlyBirdEmail/message/672550619",
-          "published": "2026-12-29T11:45:19Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "4chan",
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 0.24272123103616927,
-      "rawRelativeVolume": 0.734637970082862,
-      "sentiment": 0.0976190476190476,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "StockTwits",
-        "title": "$XRP nothing but bad news this week for the economy, crypto and XRP this week. Will be interesting to see if this is a relief rally or if it is done going down on bad news. That’s when you know a bottom is in.",
-        "url": "https://stocktwits.com/BillyBlanks77/message/672687106",
-        "published": "2026-12-30T22:32:36Z",
-        "observedAt": "2027-01-01T21:22:46.371Z",
-        "companyMatch": null,
-        "isNewsArticle": false
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "4chan"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "4chan"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 6,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 56.47863621416577
+      "signalScore": 57.430919978198936
     },
     {
       "ticker": "DJT",
@@ -4276,7 +4382,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001849635",
         "name": "Trump Media & Technology Group Corp.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -4319,16 +4425,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "DJT $1.72, price +5.8%, volume 1.6x",
           "url": "https://finance.yahoo.com/quote/DJT",
-          "published": "2027-01-01T21:21:36.865Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:43:04.429Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "2 social mentions on ApeWisdom (down from 9 a day ago)",
+          "title": "2 social mentions on ApeWisdom (down from 7 a day ago)",
           "url": "https://apewisdom.io/stocks/DJT/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
@@ -4336,7 +4442,7 @@ window.SIGNALDESK_DATA = {
           "title": "DJT FINRA short volume 65% of reported volume (10,132,122.572 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
@@ -4376,548 +4482,10 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 0,
-        "ApeWisdom": 3,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 56.341855122933964,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Trump Media & Technology Group"
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001535527",
-        "name": "CrowdStrike Holdings, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "CrowdStrike"
-      ],
-      "mentions": 12,
-      "aliases": [
-        "crowdstrike"
-      ],
-      "lastPrice": 269.57,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.9298074409278545,
-      "relativeVolume": 0.7904409746700529,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
         "ApeWisdom": 1,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$KD $CRWD 🚨 New 2027 cybersecurity mandates, AI threat-detection directives, and a projected $26.7B spending surge kick off the new year.\n\nFresh January 1 developments point to tightening regulatory enforcement and accelerating enterprise ",
-          "url": "https://stocktwits.com/LongBullish/message/672786624",
-          "published": "2027-01-01T20:05:54Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BTQ EUROPE now heighten Cyber attack warnings and action!  The cyber threats are starting to gain momentum. What hasn’t quite hit reality yet is the pace of change and the breath ( the whole world ASAP), PQS 2017 means there will be an ove",
-          "url": "https://stocktwits.com/Top_Dog_Pro_Trader/message/672779626",
-          "published": "2027-01-01T14:41:04Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$CRWD it is so overvalued( obviously insider sees it) if it drops %50, it would be still overvalued. \n \nyou first buy overvalued stocks transfer your money to rich people, later complain about the gap between rich and others.",
-          "url": "https://stocktwits.com/appayip/message/672777975",
-          "published": "2027-01-01T12:19:15Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "The S&amp;P Ended 2026 Up 6% After A Four-Day Skid \nMentions: $NVDA $CRWD $ZS $SPY $QQQ https://talkmarkets.com/article/the-sp-ended-2026-up-6-after-a-four-day-skid",
-          "url": "https://stocktwits.com/TalkMarkets/message/672787407",
-          "published": "2027-01-01T20:47:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$KD $CRWD Virginia Gov. Abigail Spanberger declared a 45-day state of emergency (Executive Order 27) and activated the Virginia National Guard to combat a wave of AI-driven cyberattacks targeting state infrastructure. The order unlocks up t",
-          "url": "https://stocktwits.com/LongBullish/message/672786032",
-          "published": "2027-01-01T19:37:17Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPY $CRWD \n$PANW from $140’s \n\nStep your game up it’s 2027 kids",
-          "url": "https://stocktwits.com/PivotPoint_101Official/message/672785627",
-          "published": "2027-01-01T19:15:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "Google News",
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.9298074409278545,
-      "rawRelativeVolume": 0.7904409746700529,
-      "sentiment": 0.125,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-        "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-        "observedAt": "2027-01-01T21:20:28.741Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "CRWD"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Google News"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
-      ],
-      "momentum": null,
-      "description": "CrowdStrike Holdings, Inc.  is an American cybersecurity technology company based in Austin, Texas.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/CrowdStrike",
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 3,
-        "Hacker News": 17,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 55.79798373959564,
-      "profileIdentityVersion": 3,
-      "profileTitle": "CrowdStrike"
-    },
-    {
-      "ticker": "GME",
-      "name": "GameStop Corp.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001326380",
-        "name": "GameStop Corp.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "GameStop"
-      ],
-      "mentions": 23,
-      "aliases": [
-        "gamestop"
-      ],
-      "lastPrice": 20.88,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.14347129426605099,
-      "relativeVolume": 0.3505284825321791,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 2,
-        "4chan": 11,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "4chan",
-          "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
-          "url": "https://boards.4chan.org/biz/thread/63113902",
-          "published": "2026-12-31T08:21:33.000Z",
-          "observedAt": "2027-01-01T21:19:55.025Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "symbol",
-            "value": "GME"
-          }
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GME Daily MACD cross, rsi and price action slowly uptrending.  \n \nFirst real bullish signs starting to emerge since the $600M share filing",
-          "url": "https://stocktwits.com/Jaytrader153/message/672787860",
-          "published": "2027-01-01T21:12:00Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GME Happy New Year! 💎🙏🏻",
-          "url": "https://stocktwits.com/WaterWeaver7/message/672786828",
-          "published": "2027-01-01T20:17:19Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GME Superstonk is trying to claim that because GMEfloor . com or whatever it is now reads &quot;The floor is $500,000,000&quot; that somehow means the price of GME is going to go to $500,000,000 / share.  \n \nI will be fair here, and instea",
-          "url": "https://stocktwits.com/ArbiterOfFarts/message/672785156",
-          "published": "2027-01-01T18:53:58Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GME 2027 ANOTHER YEAR FOR COHEN 2 FACKIN’ BLOW IT &amp; DECREASE SHAREHOLDER VALUE",
-          "url": "https://stocktwits.com/Cheddar_Biscuits/message/672783339",
-          "published": "2027-01-01T17:29:33Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$GME following closely",
-          "url": "https://stocktwits.com/topstockalerts/message/672782102",
-          "published": "2027-01-01T16:34:02Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "4chan",
-        "StockTwits",
-        "Hacker News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.14347129426605099,
-      "rawRelativeVolume": 0.3505284825321791,
-      "sentiment": -0.05942028985507246,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "4chan",
-        "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
-        "url": "https://boards.4chan.org/biz/thread/63113902",
-        "published": "2026-12-31T08:21:33.000Z",
-        "observedAt": "2027-01-01T21:19:55.025Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "GME"
-        },
-        "isNewsArticle": false
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "4chan"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "4chan",
-        "Google News"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 2,
-        "4chan": 9,
-        "GDELT News": 0,
-        "Google News": 2,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 55.73440702255997
-    },
-    {
-      "ticker": "SPY",
-      "name": "Spdr S&P 500 Etf Trust",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0000884394",
-        "name": "Spdr S&P 500 Etf Trust",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "SPDR S&amp;P 500 ETF Trust",
-        "State Street SPDR S&P 500 ETF Trust"
-      ],
-      "mentions": 14,
-      "aliases": [
-        "spdr s p 500 etf trust"
-      ],
-      "lastPrice": 723.41,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -0.8497670640534194,
-      "relativeVolume": 1.2790103752868944,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 6,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$BTC.X Keep an eye on it this weekend.  It will let us know whether the markets gonna crash come Monday.  $DIA $SPY $QQQ",
-          "url": "https://stocktwits.com/Wolfie_Runs_Alone/message/672788016",
-          "published": "2027-01-01T21:19:36Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPY damn!",
-          "url": "https://stocktwits.com/AJakobi238/message/672788028",
-          "published": "2027-01-01T21:20:19Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPY just hoping for a trading week with good volume",
-          "url": "https://stocktwits.com/Tuffluck78/message/672788024",
-          "published": "2027-01-01T21:20:03Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPY Blowing up more mountains in Iran? To what end? Other than the obvious rampant insider trading.",
-          "url": "https://stocktwits.com/LizardOverlords/message/672788012",
-          "published": "2027-01-01T21:19:30Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$MU $QQQ $SPY one more headline for the Monday draw down",
-          "url": "https://stocktwits.com/Alvi722/message/672787994",
-          "published": "2027-01-01T21:18:52Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPY my definition of a Trump war is bombing empty bases and empty buildings with drones and then saying afterwards that the other side is begging to make a deal very badly while nothing is ever accomplished..basically  just a waste of time",
-          "url": "https://stocktwits.com/bulling/message/672787979",
-          "published": "2027-01-01T21:18:18Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.8497670640534194,
-      "rawRelativeVolume": 1.2790103752868944,
-      "sentiment": -0.02142857142857143,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "StockTwits",
-        "title": "$BTC.X Keep an eye on it this weekend.  It will let us know whether the markets gonna crash come Monday.  $DIA $SPY $QQQ",
-        "url": "https://stocktwits.com/Wolfie_Runs_Alone/message/672788016",
-        "published": "2027-01-01T21:19:36Z",
-        "observedAt": "2027-01-01T21:22:46.372Z",
-        "companyMatch": null,
-        "isNewsArticle": false
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom"
-      ],
-      "momentum": null,
-      "description": "The SPDR S&P 500 ETF Trust, commonly known by its ticker symbol SPY, is an exchange-traded fund (ETF) that seeks to track, before expenses, the price and yield performance of the S&P 500 by holding, as far as practicable, a portfolio of common stocks included in the index, with…",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/SPDR_S%26P_500_ETF_Trust",
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 7,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
         "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
@@ -4934,143 +4502,15 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 54.77287506563672,
+      "signalScore": 57.381977234793354,
       "profileIdentityVersion": 3,
-      "profileTitle": "SPDR S&P 500 ETF Trust"
-    },
-    {
-      "ticker": "USO",
-      "name": "United States Oil Fund, LP",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001327068",
-        "name": "United States Oil Fund, LP",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "United States Commodity Funds LLC - United States Oil Fund"
-      ],
-      "mentions": 2,
-      "aliases": [
-        "united states oil fund lp"
-      ],
-      "lastPrice": 136.25,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 4.5583627908022395,
-      "relativeVolume": 1.7010720142906122,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "USO $136.25, price +4.6%, volume 1.7x",
-          "url": "https://finance.yahoo.com/quote/USO",
-          "published": "2027-01-01T21:21:21.968Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "5 social mentions on ApeWisdom (up from 3 a day ago)",
-          "url": "https://apewisdom.io/stocks/USO/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 4.5583627908022395,
-      "rawRelativeVolume": 1.7010720142906122,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 1,
-        "ApeWisdom": 3,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 54.66375395711533
+      "profileTitle": "Trump Media & Technology Group"
     },
     {
       "ticker": "QQQ",
@@ -5114,27 +4554,11 @@ window.SIGNALDESK_DATA = {
       },
       "latest": [
         {
-          "source": "StockTwits",
-          "title": "$BTC.X Keep an eye on it this weekend.  It will let us know whether the markets gonna crash come Monday.  $DIA $SPY $QQQ",
-          "url": "https://stocktwits.com/Wolfie_Runs_Alone/message/672788016",
-          "published": "2027-01-01T21:19:36Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$ANT if this doesn’t have a massive gap down Monday I don’t know what will need to happen. When the short is too obvious it’s usually manipulated up or they drop it like a rock hard and fast right to fair value. I think the latter is coming",
-          "url": "https://stocktwits.com/VulgarBear/message/672787820",
-          "published": "2027-01-01T21:10:21Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
           "source": "Google News",
           "title": "Invesco QQQ ETF Slides as Big Tech Stocks Fall on the Last Trading Day of 2026 - TipRanks",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHM5amN3LU5OTlhSNTVXVl9XTlM3emJYN0dwSE9ha09pMXpBZ3BDNVNBN2NpLVROaDNaY3V0U3BrUXdYMFZaeDQ2QnRXczNOaFg2VjdKUlNCX1lNOWpVdzEyLTd0SW45ekkxV1hjcW1tbnBzcDJ0WFhYYnNZQVNmaEMxcXVhZTMxelJQVDRGZDFpcXJWZ2s4b3pRTjlfX2huV3dfRkNVbw?oc=5",
           "published": "Thu, 31 Dec 2026 20:13:15 GMT",
-          "observedAt": "2027-01-01T21:22:09.308Z",
+          "observedAt": "2027-01-02T02:43:41.010Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -5143,26 +4567,42 @@ window.SIGNALDESK_DATA = {
         },
         {
           "source": "StockTwits",
-          "title": "$MU $QQQ $SPY one more headline for the Monday draw down",
-          "url": "https://stocktwits.com/Alvi722/message/672787994",
-          "published": "2027-01-01T21:18:52Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$BTC.X $QQQ $SPY",
+          "url": "https://stocktwits.com/Dexss/message/672797216",
+          "published": "2027-01-02T02:43:13Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$QQQ weekly \nLFG",
-          "url": "https://stocktwits.com/Meatballtrades/message/672787932",
-          "published": "2027-01-01T21:15:59Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$SPY $QQQ JPMorgan:",
+          "url": "https://stocktwits.com/SamsonCapital/message/672797195",
+          "published": "2027-01-02T02:42:13Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$SPY $QQQ $IWM \n10yr rippidy-rippith",
-          "url": "https://stocktwits.com/_KRAT0S_/message/672787919",
-          "published": "2027-01-01T21:14:50Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$SPY $QQQ \nWell.. if you listened to Tucker, once again, this wouldn’t be news.",
+          "url": "https://stocktwits.com/_KRAT0S_/message/672797138",
+          "published": "2027-01-02T02:39:41Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$QQQ $SPY \n\nBuckle up ad trumps final 2 years come to a close there will be endless tariffs threats in order to extract favourable business opportunities for his business globally , he will go back to Manipulating th markets endlessly and p",
+          "url": "https://stocktwits.com/FatLoot/message/672797133",
+          "published": "2027-01-02T02:39:28Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$QQQ $SPY $NVDA hyperliquid bulls how ya doing?",
+          "url": "https://stocktwits.com/apynotes/message/672797109",
+          "published": "2027-01-02T02:38:05Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -5180,7 +4620,7 @@ window.SIGNALDESK_DATA = {
       },
       "rawPriceMove": -1.0617811076217842,
       "rawRelativeVolume": 0.8231285764517369,
-      "sentiment": -0.041666666666666664,
+      "sentiment": -0.022916666666666665,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
@@ -5188,7 +4628,7 @@ window.SIGNALDESK_DATA = {
         "title": "Invesco QQQ ETF Slides as Big Tech Stocks Fall on the Last Trading Day of 2026 - TipRanks",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHM5amN3LU5OTlhSNTVXVl9XTlM3emJYN0dwSE9ha09pMXpBZ3BDNVNBN2NpLVROaDNaY3V0U3BrUXdYMFZaeDQ2QnRXczNOaFg2VjdKUlNCX1lNOWpVdzEyLTd0SW45ekkxV1hjcW1tbnBzcDJ0WFhYYnNZQVNmaEMxcXVhZTMxelJQVDRGZDFpcXJWZ2s4b3pRTjlfX2huV3dfRkNVbw?oc=5",
         "published": "Thu, 31 Dec 2026 20:13:15 GMT",
-        "observedAt": "2027-01-01T21:22:09.308Z",
+        "observedAt": "2027-01-02T02:43:41.010Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -5220,7 +4660,7 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 6,
+        "ApeWisdom": 4,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -5240,49 +4680,46 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 53.42430276622119
+      "signalScore": 55.31634271974189
     },
     {
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp",
+      "ticker": "MAX",
+      "name": "MediaAlpha, Inc.",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001181412",
-        "name": "Space Exploration Technologies Corp",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "cik": "0001818383",
+        "name": "MediaAlpha, Inc.",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
-      "providerNames": [
-        "SpaceX",
-        "Space Exploration Technologies Corp."
-      ],
+      "providerNames": [],
       "mentions": 14,
       "aliases": [
-        "space exploration technologies"
+        "mediaalpha"
       ],
-      "lastPrice": 152.34,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "lastPrice": 13.14,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": 0.8874172185430407,
-      "relativeVolume": 0.5016132617185555,
+      "priceMove": -1.7937228130655014,
+      "relativeVolume": 0.594070348981791,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 3,
+        "ApeWisdom": 0,
         "Hacker News": 0,
-        "4chan": 0,
+        "4chan": 2,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 4,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -5291,86 +4728,94 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "latest": [
         {
+          "source": "4chan",
+          "title": "Im on this financial independence page and there are a shitton of people in their late 20s/early 30s with hundreds of thousands of dollers in their bank. U can assume they dont have their own business since this group is about living frugal",
+          "url": "https://boards.4chan.org/biz/thread/63117118",
+          "published": "2027-01-01T21:15:46.000Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "Google News",
+          "title": "Is MediaAlpha (MAX) Stock Undervalued Right Now? - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjV3clphQVE1cVljZ1QxRlRaWWVYbVdkUExPUEdaRlViWUxDRTItdmNfOHRmTFZ2QzZxQjhsR2hmd2o2SzlhQ1lBSE42RzZRM3dHVnVjeUFUSWlYTV9sbUN5SDlyVXkxN29fVkhsaTg2NGtxU1NxREhhR0FhLUk4VExR?oc=5",
+          "published": "Fri, 01 Jan 2027 13:40:00 GMT",
+          "observedAt": "2027-01-02T02:43:38.953Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "MAX"
+          }
+        },
+        {
+          "source": "Google News",
+          "title": "MediaAlpha, Inc. (MAX) Stock Price and Data - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XVUEyQjVmSjVhTmJNck5KWkI1N183QUxiUXBOWjJZNWFYZ1lUWjlRU3VqLV91cUhzazY4ZHJPM0pUa3pUcU4zRUNhR0RLRjdNTU1BYUpIeHJMam9HWHBuekc3ckF6SDQ?oc=5",
+          "published": "Fri, 01 Jan 2027 00:45:08 GMT",
+          "observedAt": "2027-01-02T02:43:38.954Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "symbol",
+            "value": "MAX"
+          }
+        },
+        {
           "source": "StockTwits",
-          "title": "$ANT if this doesn’t have a massive gap down Monday I don’t know what will need to happen. When the short is too obvious it’s usually manipulated up or they drop it like a rock hard and fast right to fair value. I think the latter is coming",
-          "url": "https://stocktwits.com/VulgarBear/message/672787820",
-          "published": "2027-01-01T21:10:21Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "The most recent Buybacks + Momentum signal on $MAX triggered on 2026-12-30. The expected return for the selected horizon is +5.82% with a historical profit probability of +58.04%. Learn more: https://axlfi.com/factors/stock/MAX/fund_buyback",
+          "url": "https://stocktwits.com/AXLFI_HQ/message/672691805",
+          "published": "2026-12-31T00:10:20Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Yields Rise, #Dollar Hits New Highs, QQQ Loses Its 21 EMA And One New Long Setup $DUOL $APP $QQQ $IONQ $SPCX https://talkmarkets.com/article/yields-rise-dollar-hits-new-highs-qqq-loses-its-21-ema-and-one-new-long-setup",
-          "url": "https://stocktwits.com/TalkMarkets/message/672787460",
-          "published": "2027-01-01T20:49:55Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@Grouphome chop chop huckleberries $MAX ……",
+          "url": "https://stocktwits.com/Doozio/message/672605947",
+          "published": "2026-12-29T22:48:31Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$SPCX Chat gpt assessing its rivals.",
-          "url": "https://stocktwits.com/Joe6102/message/672787789",
-          "published": "2027-01-01T21:08:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "BREAKING:  President Trump has decided to launch a new attack on Iran.   Secretary of state Marco Rubio and White House chief of staff Stephen Miller support another wave of airstrikes – NYT. \n \n$SPY $QQQ $NVDA $SPCX $GOOG",
-          "url": "https://stocktwits.com/GTA_Terminal/message/672787764",
-          "published": "2027-01-01T21:07:44Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$SPCX I put it in real layman terms so you can understand it 😂",
-          "url": "https://stocktwits.com/U_UnDaStan/message/672787612",
-          "published": "2027-01-01T20:59:09Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "The #Russell1000’s Biggest Winners And Losers Of 2026 $MRNA $SPCX $MSTR $COIN $QS https://talkmarkets.com/article/the-russell-1000s-biggest-winners-and-losers-of-2026",
-          "url": "https://stocktwits.com/TalkMarkets/message/672787398",
-          "published": "2027-01-01T20:47:20Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$MAX I&#39;ve got no problem giving a promising idea a little time to prove itself",
+          "url": "https://stocktwits.com/2LitRalph/message/672483555",
+          "published": "2026-12-28T13:14:35Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom",
+        "4chan",
         "Google News",
         "StockTwits"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 0.8874172185430407,
-      "rawRelativeVolume": 0.5016132617185555,
-      "sentiment": -0.02142857142857143,
+      "rawPriceMove": -1.7937228130655014,
+      "rawRelativeVolume": 0.594070348981791,
+      "sentiment": 0.06428571428571428,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "Google News",
-        "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment - Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14dDZrLVdFblppX3BrZUxzRlI5YTN3c1Y1QTRfNlZ6OTU5OW5JUGZuT0NZYzhONHRWU3RjcVN6aGYxQzJzRmEzQUp3?oc=5",
-        "published": "Wed, 30 Dec 2026 17:51:57 GMT",
-        "observedAt": "2027-01-01T21:20:28.639Z",
+        "title": "Is MediaAlpha (MAX) Stock Undervalued Right Now? - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjV3clphQVE1cVljZ1QxRlRaWWVYbVdkUExPUEdaRlViWUxDRTItdmNfOHRmTFZ2QzZxQjhsR2hmd2o2SzlhQ1lBSE42RzZRM3dHVnVjeUFUSWlYTV9sbUN5SDlyVXkxN29fVkhsaTg2NGtxU1NxREhhR0FhLUk4VExR?oc=5",
+        "published": "Fri, 01 Jan 2027 13:40:00 GMT",
+        "observedAt": "2027-01-02T02:43:38.953Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
-          "value": "SPCX"
+          "value": "MAX"
         },
         "isNewsArticle": true
       },
@@ -5383,79 +4828,52 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
+        "4chan",
         "Google News"
       ],
-      "previousCoverage": [
-        "ApeWisdom"
-      ],
+      "previousCoverage": [],
       "momentum": null,
       "description": null,
       "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 4,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
+      "previousSources": null,
       "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
+      "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 53.130611119645465
+      "signalScore": 54.77767907147633
     },
     {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001326801",
-        "name": "Meta Platforms, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "cik": "0001046179",
+        "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Meta Platforms (Facebook)"
+        "TSMC",
+        "Taiwan Semiconductor Manufacturing Company Limited"
       ],
-      "mentions": 12,
+      "mentions": 14,
       "aliases": [
-        "meta platforms",
-        "meta"
+        "taiwan semiconductor manufacturing",
+        "taiwan"
       ],
-      "lastPrice": 703.13,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "lastPrice": 339.09,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -0.2921201994178002,
-      "relativeVolume": 1.0626751216634716,
+      "priceMove": -0.6708081463642324,
+      "relativeVolume": 0.6188155022792307,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
+        "ApeWisdom": 3,
+        "Hacker News": 1,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 0,
@@ -5472,55 +4890,51 @@ window.SIGNALDESK_DATA = {
       },
       "latest": [
         {
-          "source": "CNBC",
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
-          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-          "published": "Fri, 01 Jan 2027 17:22:10 GMT",
-          "observedAt": "2027-01-01T21:21:54.078Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "meta"
-          }
-        },
-        {
           "source": "StockTwits",
-          "title": "$NVDA $META $MU $AMZN",
-          "url": "https://stocktwits.com/Lawley/message/672787950",
-          "published": "2027-01-01T21:16:57Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@Honeystocks The split inside $EEM is already huge heading into 2027: in full-year 2026 price returns, $EEM finished +3.1% while $TSM rose +11.6% — and TSMC alone is 15.3% of $EEM (iShares holdings as of Dec. 30, 2026). Meanwhile China drag",
+          "url": "https://stocktwits.com/KnowCH/message/672796455",
+          "published": "2027-01-02T02:13:20Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$AMZN $META $MU $NVDA Vera Rubin is the fastest product ramp in $NVDA&#39;s history, surpassing Blackwell and Blackwell Ultra.",
-          "url": "https://stocktwits.com/Lawley/message/672787858",
-          "published": "2027-01-01T21:11:53Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TSM looking at what is happening around the world rn, Taiwan is probably batshit scared",
+          "url": "https://stocktwits.com/orwell/message/672795909",
+          "published": "2027-01-02T01:51:43Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$META $500 in 2027",
-          "url": "https://stocktwits.com/MountCapital/message/672787730",
-          "published": "2027-01-01T21:05:54Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$NVDA $TSM end this war before Monday open thanks",
+          "url": "https://stocktwits.com/animeinvestor8/message/672789760",
+          "published": "2027-01-01T22:40:03Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$META oh geeze why are people just rolling over and let us turn them into slaves? $ANT $SPCX",
-          "url": "https://stocktwits.com/PMBTDtrading/message/672787100",
-          "published": "2027-01-01T20:31:16Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$PLTR  $ABCL  $NVDA  $TSM  $ONDS  \nWe ended up +15.04% for the whole of 2026 across all our portfolios.  \nI am going to take the position that geopolitics and just plain hate accounted for the relatively poor performance.  Most of our compa",
+          "url": "https://stocktwits.com/UncleTomFlorida/message/672789562",
+          "published": "2027-01-01T22:30:36Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$META this thing has been consolidating for two years now is 2027 where we take the next leg up to the 900s? 🤔🤷🏼‍♂️",
-          "url": "https://stocktwits.com/Padi0612/message/672786478",
-          "published": "2027-01-01T19:59:18Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TSM feels like peak pessimism.  I’m buying 🚀",
+          "url": "https://stocktwits.com/bullrider2026/message/672784675",
+          "published": "2027-01-01T18:29:49Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Hoping for this beast to enter the low 300s again $TSM",
+          "url": "https://stocktwits.com/YodaStockInvests/message/672779332",
+          "published": "2027-01-01T14:24:13Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -5528,29 +4942,30 @@ window.SIGNALDESK_DATA = {
       "attentionObservedSources": [
         "ApeWisdom",
         "CNBC",
-        "StockTwits"
+        "StockTwits",
+        "Hacker News"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -0.2921201994178002,
-      "rawRelativeVolume": 1.0626751216634716,
-      "sentiment": 0.024999999999999998,
+      "rawPriceMove": -0.6708081463642324,
+      "rawRelativeVolume": 0.6188155022792307,
+      "sentiment": 0.04285714285714286,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "CNBC",
-        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
-        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-        "published": "Fri, 01 Jan 2027 17:22:10 GMT",
-        "observedAt": "2027-01-01T21:21:54.078Z",
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "published": "Thu, 31 Dec 2026 17:03:21 GMT",
+        "observedAt": "2027-01-02T02:43:23.901Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
-          "value": "meta"
+          "value": "taiwan"
         },
         "isNewsArticle": true
       },
@@ -5564,20 +4979,81 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "StockTwits",
         "ApeWisdom",
+        "Hacker News",
         "CNBC"
       ],
       "previousCoverage": [
-        "ApeWisdom"
+        "ApeWisdom",
+        "CNBC"
       ],
       "momentum": null,
-      "description": "Meta Platforms, Inc. , headquartered in Menlo Park, California, is an American multinational technology company and is one of the Big Tech companies.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Meta_Platforms",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 0,
-        "ApeWisdom": 3,
+        "ApeWisdom": 2,
         "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 2,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 54.76341005289845
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000097476",
+        "name": "Texas Instruments Inc",
+        "observedAt": "2027-01-02T02:44:22.172Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Texas Instruments Inc.",
+        "Texas Instruments Incorporated"
+      ],
+      "mentions": 19,
+      "aliases": [
+        "texas instruments",
+        "texas"
+      ],
+      "lastPrice": 283.62,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -1.2052343368055163,
+      "relativeVolume": 0.5354107188484483,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 0,
+        "Hacker News": 7,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 0,
@@ -5592,122 +5068,60 @@ window.SIGNALDESK_DATA = {
         "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 53.063380845067066,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Meta Platforms"
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001327567",
-        "name": "Palo Alto Networks Inc",
-        "observedAt": "2027-01-01T21:22:46.450Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Palo Alto Networks",
-        "Palo Alto Networks, Inc."
-      ],
-      "mentions": 12,
-      "aliases": [
-        "palo alto networks",
-        "palo"
-      ],
-      "lastPrice": 514.17,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.6732928930083824,
-      "relativeVolume": 0.7318338435526636,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$PANW I still think there&#39;s gonna be a &quot;slight&quot; drop on Monday before it goes back up. But again, I might be wrong.",
-          "url": "https://stocktwits.com/PuffyCloudySky/message/672786862",
-          "published": "2027-01-01T20:18:43Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TXN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672796603",
+          "published": "2027-01-02T02:18:45Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$BTQ EUROPE now heighten Cyber attack warnings and action!  The cyber threats are starting to gain momentum. What hasn’t quite hit reality yet is the pace of change and the breath ( the whole world ASAP), PQS 2017 means there will be an ove",
-          "url": "https://stocktwits.com/Top_Dog_Pro_Trader/message/672779626",
-          "published": "2027-01-01T14:41:04Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TXN Good level map. One thing to add: Thursday&#39;s -1.2% came on roughly half normal volume (3.6M vs ~6.6M avg), typical of year-end sessions, so how price reacts at those levels once full volume returns tells you more. For scale, ATR(14",
+          "url": "https://stocktwits.com/waveriderai/message/672783449",
+          "published": "2027-01-01T17:34:52Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$AMD $ANET $CSCO $MU $PANW Nobody cares anymore. It’s 2027!",
-          "url": "https://stocktwits.com/TaxiTravisBickle/message/672785629",
-          "published": "2027-01-01T19:15:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@2bitinvestor  Could be, but $TXN has to earn it level by level. Thursday closed $283.62 under the 50-day near $289. Monday: $280.64 low holds or the 200-day around $274.41 is in play. Reclaim $287.48 first, then we can talk $300.",
+          "url": "https://stocktwits.com/CryptoAudiKing/message/672783055",
+          "published": "2027-01-01T17:15:20Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$SPY $CRWD \n$PANW from $140’s \n\nStep your game up it’s 2027 kids",
-          "url": "https://stocktwits.com/PivotPoint_101Official/message/672785627",
-          "published": "2027-01-01T19:15:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TXN closed 2026 at $283.62, -1.21% Thursday, sliding with the rest of the chip space — no company-specific shock I can verify, the whole sector sagged into year-end. It&#39;s under its 50-day near $289 and the next real support is Thursday",
+          "url": "https://stocktwits.com/CryptoAudiKing/message/672782954",
+          "published": "2027-01-01T17:11:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Best performers of 2026 \n$MU $AMD $CSCO $PANW $ANET",
-          "url": "https://stocktwits.com/josephe87/message/672785241",
-          "published": "2027-01-01T18:56:56Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TXN enters the first half of 2027 with its $7.5 billion $SLAB deal in the expected close window. Silicon Labs did $251 million of revenue in Q3, up 22%, so TI is paying roughly 7.5x that quarter annualized for about 1,200 wireless connecti",
+          "url": "https://stocktwits.com/KryptonResearch14/message/672782586",
+          "published": "2027-01-01T16:55:28Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$BB $CRWD $PANW $FTNT $SPY  \nCyber Security is the 2027 theme. It&#39;s just heating up! \nhttps://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
-          "url": "https://stocktwits.com/TheUnmaker/message/672781141",
-          "published": "2027-01-01T15:56:21Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$TXN weekend chart check: 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672782386",
+          "published": "2027-01-01T16:46:23Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom",
-        "Google News",
-        "StockTwits"
+        "StockTwits",
+        "Hacker News"
       ],
       "marketWindow": {
         "asOf": "2026-12-31T21:00:00.000Z",
@@ -5715,23 +5129,19 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.6732928930083824,
-      "rawRelativeVolume": 0.7318338435526636,
-      "sentiment": 0.075,
+      "rawPriceMove": -1.2052343368055163,
+      "rawRelativeVolume": 0.5354107188484483,
+      "sentiment": -0.03333333333333333,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-        "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-        "observedAt": "2027-01-01T21:20:28.737Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "PANW"
-        },
-        "isNewsArticle": true
+        "source": "StockTwits",
+        "title": "$TXN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672796603",
+        "published": "2027-01-02T02:18:45Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
@@ -5742,51 +5152,21 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
-        "Google News"
+        "Hacker News"
       ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Hacker News",
-        "Google News"
-      ],
+      "previousCoverage": [],
       "momentum": null,
-      "description": "Palo Alto Networks, Inc.  is an American multinational cybersecurity company with headquarters in Santa Clara, California.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 4,
-        "Hacker News": 2,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
+      "description": "Texas Instruments Incorporated (TI) is an American multinational semiconductor company headquartered in Dallas, Texas, United States.  It was one of the top 10 semiconductor companies worldwide based on sales volume in 2015.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Texas_Instruments",
+      "previousSources": null,
       "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
+      "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 52.99393017625844,
+      "signalScore": 54.030525985865836,
+      "sector": "Electronic Technology",
+      "industry": "Semiconductors",
       "profileIdentityVersion": 3,
-      "profileTitle": "Palo Alto Networks"
+      "profileTitle": "Texas Instruments"
     },
     {
       "ticker": "DRS",
@@ -5795,7 +5175,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001833756",
         "name": "Leonardo DRS, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [],
@@ -5838,7 +5218,7 @@ window.SIGNALDESK_DATA = {
           "title": "$DRS: the road Leonardo DRS travelled in 2026, on one card: the main stops of the year, each with its date. \n \nLatest on each side: \n✓ Raft acquisition completed (Nov 30) \n \nNext stop: New three-segment organization (Jan 4, 2027) \n \nThe ful",
           "url": "https://stocktwits.com/Merlintrader/message/672353563",
           "published": "2026-12-23T23:33:35Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -5846,7 +5226,7 @@ window.SIGNALDESK_DATA = {
           "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
           "url": "https://boards.4chan.org/biz/thread/63113902",
           "published": "2026-12-31T08:21:33.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -5854,7 +5234,7 @@ window.SIGNALDESK_DATA = {
           "title": "[author] This week, a long personal journey concluded. I found something that I've been searching for the better part of 30 years. There's an odd thing about chess. The rules that we use today were finalized in the 1400's. And yet, it was o",
           "url": "https://news.ycombinator.com/item?id=51124844",
           "published": "2026-12-30T21:43:04Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -5862,7 +5242,7 @@ window.SIGNALDESK_DATA = {
           "title": "Leonardo de Moura in Math for his work over Lean language This language is involved in all of the most significant mathematical breakthroughs of the recent year. It's the core technology in the AI transformation as it's been used in math an",
           "url": "https://news.ycombinator.com/item?id=51104648",
           "published": "2026-12-29T15:01:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -5870,7 +5250,7 @@ window.SIGNALDESK_DATA = {
           "title": "$HII $BWXT $CW $DRS — Submarine stocks | What HII’s Arkansas delivery tells us. HII delivered Arkansas to the Navy. Compare the latest submarine work at BWXT, Curtiss-Wright and Leonardo DRS. \n \nhttps://www.merlintrader.com/submarine-indust",
           "url": "https://stocktwits.com/Merlintrader/message/672168302",
           "published": "2026-12-21T20:35:32Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -5878,7 +5258,7 @@ window.SIGNALDESK_DATA = {
           "title": "$MRCY $DRS $CW $TDY — Defense Electronics Stocks from Mercury to Leonardo DRS. Leonardo DRS adds Raft and a Guam software role. Compare Mercury’s cash use, Curtiss-Wright’s margins and Teledyne’s imaging business. \n \nhttps://www.merlintrade",
           "url": "https://stocktwits.com/Merlintrader/message/672157085",
           "published": "2026-12-21T18:32:27Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
@@ -5904,7 +5284,7 @@ window.SIGNALDESK_DATA = {
         "title": "$DRS: the road Leonardo DRS travelled in 2026, on one card: the main stops of the year, each with its date. \n \nLatest on each side: \n✓ Raft acquisition completed (Nov 30) \n \nNext stop: New three-segment organization (Jan 4, 2027) \n \nThe ful",
         "url": "https://stocktwits.com/Merlintrader/message/672353563",
         "published": "2026-12-23T23:33:35Z",
-        "observedAt": "2027-01-01T21:22:46.371Z",
+        "observedAt": "2027-01-02T02:44:22.080Z",
         "companyMatch": null,
         "isNewsArticle": false
       },
@@ -5923,8 +5303,7 @@ window.SIGNALDESK_DATA = {
       "previousCoverage": [
         "StockTwits",
         "Hacker News",
-        "4chan",
-        "Google News"
+        "4chan"
       ],
       "momentum": null,
       "description": "Leonardo DRS, Inc.  is a United States–based defense contractor part of the Italian conglomerate Leonardo.",
@@ -5935,9 +5314,9 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 0,
         "Hacker News": 6,
-        "4chan": 4,
+        "4chan": 5,
         "GDELT News": 0,
-        "Google News": 2,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -5953,46 +5332,46 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 52.95945684427101,
+      "signalScore": 53.937136794205195,
       "profileIdentityVersion": 3,
       "profileTitle": "Leonardo DRS"
     },
     {
-      "ticker": "NKE",
-      "name": "NIKE, Inc.",
+      "ticker": "IQ",
+      "name": "iQIYI, Inc.",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000320187",
-        "name": "NIKE, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "cik": "0001722608",
+        "name": "iQIYI, Inc.",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Nike"
+        "iQIYI"
       ],
-      "mentions": 12,
+      "mentions": 11,
       "aliases": [
-        "nike"
+        "iqiyi"
       ],
-      "lastPrice": 32.44,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "lastPrice": 0.427,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -0.09239673413993232,
-      "relativeVolume": 0.8735689776670273,
+      "priceMove": -0.6976760703850449,
+      "relativeVolume": 0.7837680289722222,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 2,
+        "ApeWisdom": 3,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -6000,93 +5379,88 @@ window.SIGNALDESK_DATA = {
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
-        "CNBC": 2,
+        "CNBC": 0,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 1,
+        "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$SPY i love the games Furus play.  Adding 700k in purchases to your account value and flexing how the account only lost 300k from its peak account value.  Hilarious that the sheep fall for this. $RH $NKE $AMD $PYPL",
-          "url": "https://stocktwits.com/ROCKetRipper/message/672785758",
-          "published": "2027-01-01T19:22:11Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IQ $IQ volume is fading, what happened to the Hedgies, did they stop manipulating or now in the process of covering their shorts..  \nAn easy $80 after reverse spilt. Don&#39;t miss this opportunity. \nGLTA",
+          "url": "https://stocktwits.com/rlaarlaa/message/672432745",
+          "published": "2026-12-26T00:33:22Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$MRNA $MU $INTU $NKE $NFLX\n\nThe S&amp;P 500 just finished its fourth winning year in a row, a feat that hasn&#39;t happened since 2007.\n\nEven so, it limped to the finish. The index gained 6.1%, but it fell in each of the last four months, a",
-          "url": "https://stocktwits.com/themoneymaniac/message/672777393",
-          "published": "2027-01-01T10:50:45Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IQ never sold I still have all my shares almost from the first day of ipo",
+          "url": "https://stocktwits.com/crane_man/message/672722132",
+          "published": "2026-12-31T15:01:07Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NKE fell 49% in 2026. To get back to where it started the year, it has to go UP 96%. \n \nThat&#39;s the sneaky part about a big drop: the way back is always longer. Lululemon needs 111%. Reddit 119%. Coinbase 139%. And FICO, the credit scor",
-          "url": "https://stocktwits.com/TraderX_Research/message/672776778",
-          "published": "2027-01-01T08:55:28Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "Dune: Part Three is scheduled for release in mainland China tomorrow, Dec. 31st 🍿 \n$IMAX $WBD $IQ",
+          "url": "https://stocktwits.com/theoptionsplug/message/672687448",
+          "published": "2026-12-30T22:39:21Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NKE 50$ stock end of year",
-          "url": "https://stocktwits.com/DoctorAdam/message/672786964",
-          "published": "2027-01-01T20:23:51Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IQ Can this go up like $EDU after RS?",
+          "url": "https://stocktwits.com/AndrewCar/message/672517978",
+          "published": "2026-12-28T19:16:44Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$ONON What is On&#39;s exposure to China like? $NKE is suffering from being over reliant on China sales.(and their woke BS). China sales are dropping for almost every foreign brand.",
-          "url": "https://stocktwits.com/CaoPanShou/message/672778461",
-          "published": "2027-01-01T13:14:59Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IQ I’m just gonna leave this here and come back in a few months.",
+          "url": "https://stocktwits.com/esrouter/message/672470180",
+          "published": "2026-12-28T02:46:16Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$NKE $BA Super Schmuck Hedge Fund Manager. \n \nI feel bad for retail listening to dopes like this, announces at end of 2025 he is a BUYER; these are 2 of 5 top picks, stock then does horribly, and now says at end of 2026: &quot;I&#39;m Out&q",
-          "url": "https://stocktwits.com/WOLFSTREET/message/672776357",
-          "published": "2027-01-01T07:37:23Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IQ Why does IQ need 4,603 Full Time Employees?",
+          "url": "https://stocktwits.com/rlaarlaa/message/672434711",
+          "published": "2026-12-26T03:53:35Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
         "ApeWisdom",
-        "CNBC",
         "StockTwits"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
+        "asOf": "2026-12-31T21:00:00.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -0.09239673413993232,
-      "rawRelativeVolume": 0.8735689776670273,
-      "sentiment": 0.030555555555555544,
+      "rawPriceMove": -0.6976760703850449,
+      "rawRelativeVolume": 0.7837680289722222,
+      "sentiment": 0.10909090909090909,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "CNBC",
-        "title": "Nike: Just buy it — for less, says Mike Khouw",
-        "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-        "published": "Thu, 31 Dec 2026 13:28:05 GMT",
-        "observedAt": "2027-01-01T21:21:54.186Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "company-name",
-          "value": "nike"
-        },
-        "isNewsArticle": true
+        "source": "StockTwits",
+        "title": "$IQ $IQ volume is fading, what happened to the Hedgies, did they stop manipulating or now in the process of covering their shorts..  \nAn easy $80 after reverse spilt. Don&#39;t miss this opportunity. \nGLTA",
+        "url": "https://stocktwits.com/rlaarlaa/message/672432745",
+        "published": "2026-12-26T00:33:22Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
@@ -6097,22 +5471,19 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
-        "CNBC"
+        "ApeWisdom"
       ],
       "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "CNBC"
+        "ApeWisdom"
       ],
       "momentum": null,
-      "description": "Nike, Inc.  is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Nike%2C_Inc.",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 4,
+        "StockTwits": 0,
+        "ApeWisdom": 3,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -6120,7 +5491,59 @@ window.SIGNALDESK_DATA = {
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
-        "CNBC": 2,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 53.92138511614723
+    },
+    {
+      "ticker": "XLE",
+      "name": "XLE",
+      "issuerIdentity": null,
+      "providerNames": [],
+      "mentions": 12,
+      "aliases": [
+        "xle",
+        "energy select sector spdr fund",
+        "state street energy select sector spdr etf",
+        "state"
+      ],
+      "lastPrice": 62.74,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": 0.11169911137698385,
+      "relativeVolume": 0.7620422318718058,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
@@ -6128,19 +5551,101 @@ window.SIGNALDESK_DATA = {
         "FINRA Short Volume": 1,
         "Price/Volume": 1
       },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "BREAKING: US dropped MOAB on Iran during latest strikes. \n \nThis is the GBU-43 and it&#39;s used to target tunnels. Last used 10 years ago in Afghanistan. this was dropped from an MH-130 (Modified C-130).  \n \n$SPY $QQQ $SPCX $LMT $XLE",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672795951",
+          "published": "2027-01-02T01:53:01Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$NIO Run your Premium EV off solar panels on your home - the ultimate modern flex. And allocate ~5% of your portfolio to $XLE while enough of the world still depends on the black sludge and nutjobs get to run countries.",
+          "url": "https://stocktwits.com/LongGrowthAndValue/message/672796771",
+          "published": "2027-01-02T02:24:56Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$XLE $70 if this perpetuates.",
+          "url": "https://stocktwits.com/LongGrowthAndValue/message/672796663",
+          "published": "2027-01-02T02:20:56Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Iran Top Military Commander says \n \n“We will target the infrastructure of the American-Zionist enemy—the UAE, Saudi Arabia, Kuwait, Bahrain, Qatar, Jordan—and its partners in a way that will deprive America and its allies of the region’s oi",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672795224",
+          "published": "2027-01-02T01:29:13Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$APLD Trump has calls on $XLE",
+          "url": "https://stocktwits.com/sky7785/message/672794925",
+          "published": "2027-01-02T01:18:21Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Israel reportedly targeted Iran’s Supreme Leader Ayatollah Mojtaba Khamenei in a strike on Mashhad, per Axios. \n \nSome Israeli reports suggest he was killed, though his status remains unconfirmed. \n \nThe U.S. and Israel have launched fresh ",
+          "url": "https://stocktwits.com/theoptionsplug/message/672792604",
+          "published": "2027-01-02T00:13:58Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
       },
+      "rawPriceMove": 0.11169911137698385,
+      "rawRelativeVolume": 0.7620422318718058,
+      "sentiment": 0.075,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "BREAKING: US dropped MOAB on Iran during latest strikes. \n \nThis is the GBU-43 and it&#39;s used to target tunnels. Last used 10 years ago in Afghanistan. this was dropped from an MH-130 (Modified C-130).  \n \n$SPY $QQQ $SPCX $LMT $XLE",
+        "url": "https://stocktwits.com/GTA_Terminal/message/672795951",
+        "published": "2027-01-02T01:53:01Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 52.75141678755539,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Nike, Inc."
+      "signalScore": 53.783981830310935,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
     },
     {
       "ticker": "DTE",
@@ -6149,7 +5654,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000936340",
         "name": "Dte Energy Co",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -6194,7 +5699,7 @@ window.SIGNALDESK_DATA = {
           "title": "One number from $DTE&#39;s latest report: earnings per share were $2.25 in the quarter ended September 30, 2026, up 11.9% from $2.01 a year earlier. DTE agreed to part with its DTE Vantage business for about $3 billion. \n \nThe card lays out",
           "url": "https://stocktwits.com/Techdamentals/message/672539488",
           "published": "2026-12-29T01:21:44Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -6202,7 +5707,7 @@ window.SIGNALDESK_DATA = {
           "title": "DTB - DTE Energy Co. | News - OTC Markets",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFZVYjBqQi1uS1U3VjBzelY4cklLRW43Q0h0dXFTN0huV092T1FVb0hGMUJNUkk4bDRjNUJITW9GQzFWQXlSSHlFalVwcnhyaFFqT3ZpZWpKal9pdkxocVB4RUhUSTJZYWhWMVdzc2tBczhFaHlGelFad090QS1aVW1URTdUQS1kUDhFaWlpQ0t5cXkyczlaUDd4bw?oc=5",
           "published": "Thu, 31 Dec 2026 08:29:33 GMT",
-          "observedAt": "2027-01-01T21:22:06.839Z",
+          "observedAt": "2027-01-02T02:43:37.784Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -6214,7 +5719,7 @@ window.SIGNALDESK_DATA = {
           "title": "DTE Energy Co. stock underperforms Wednesday when compared to competitors - MarketWatch",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSmN5LVdlVFc5Rm9wdTlmMlo2TXVhM2c0UkVqUUd3ZXhydXVrMnNCUXk3TG1FZGhOU3djcUVGRkZneGRwVWFTcEI0aWFqQS04OS0ybVdrdDVocU9DdlpFUXIyVlp2QlBINzR2ZGpUODFzQ3dSbHlYWFY5bjU0bzl4RUVqTk5Xc3VxcFZoTlVKcEZQYU9Ib1NETkRWZ0Uxb2J5bGdKRzNxbTJoc0FuZktObzJrZi0tWlliejlSWTJTenpQZTFVYm9nZUNndUs?oc=5",
           "published": "Wed, 30 Dec 2026 21:59:00 GMT",
-          "observedAt": "2027-01-01T21:22:06.839Z",
+          "observedAt": "2027-01-02T02:43:37.784Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -6226,7 +5731,7 @@ window.SIGNALDESK_DATA = {
           "title": "$DTE\nShare Price: $137.18\n\nContract Selected: Jul 16, 2027 $135 Calls\n\nBuy Zone: $4.97 – $6.14\nTarget Zone: $8.20 – $10.02\nPotential Upside: 56% ROI\n\nTime to Expiration: 197 Days | Updates via https://fxcapta.com/stockinfo/",
           "url": "https://stocktwits.com/SuperGreenToday/message/672625555",
           "published": "2026-12-30T12:30:46Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -6234,7 +5739,7 @@ window.SIGNALDESK_DATA = {
           "title": "$DTE looking to start buying at 130",
           "url": "https://stocktwits.com/inhomewindows/message/671851386",
           "published": "2026-12-17T04:21:45Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -6242,7 +5747,7 @@ window.SIGNALDESK_DATA = {
           "title": "Wall St is expecting 2.18 EPS for $DTE Q4 [Reporting 02/12 BMO]\nhttp://www.estimize.com/intro/dte?chart=historical&amp;metric_name=eps&amp;utm_cont",
           "url": "https://stocktwits.com/Estimize/message/671544536",
           "published": "2026-12-14T14:03:17Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
@@ -6268,7 +5773,7 @@ window.SIGNALDESK_DATA = {
         "title": "DTB - DTE Energy Co. | News - OTC Markets",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFZVYjBqQi1uS1U3VjBzelY4cklLRW43Q0h0dXFTN0huV092T1FVb0hGMUJNUkk4bDRjNUJITW9GQzFWQXlSSHlFalVwcnhyaFFqT3ZpZWpKal9pdkxocVB4RUhUSTJZYWhWMVdzc2tBczhFaHlGelFad090QS1aVW1URTdUQS1kUDhFaWlpQ0t5cXkyczlaUDd4bw?oc=5",
         "published": "Thu, 31 Dec 2026 08:29:33 GMT",
-        "observedAt": "2027-01-01T21:22:06.839Z",
+        "observedAt": "2027-01-02T02:43:37.784Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
@@ -6300,7 +5805,7 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 5,
+        "ApeWisdom": 4,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -6320,13 +5825,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 52.333338551934304,
+      "signalScore": 53.299459786255056,
       "profileIdentityVersion": 3,
       "profileTitle": "DTE Energy"
     },
@@ -6337,7 +5842,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001666700",
         "name": "DuPont de Nemours, Inc.",
-        "observedAt": "2027-01-01T21:22:46.450Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [],
@@ -6380,7 +5885,7 @@ window.SIGNALDESK_DATA = {
           "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
           "url": "https://boards.4chan.org/biz/thread/63113902",
           "published": "2026-12-31T08:21:33.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -6388,7 +5893,7 @@ window.SIGNALDESK_DATA = {
           "title": "DuPont De Nemours, Inc. Common Stock (DD) Stock Price and Data - Business Insider",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jT3BMTjNjay1SWkFDX3Z2eTZnUHRJcTJteW9yU25EVHdDUFVTYnEtVERsbXpLLVNWQlVJRExTZ0tNd1lMLW55ZmkzUWh0cVJFWE14OEZTNzY5dk5fa2pzWkVtTGNEQQ?oc=5",
           "published": "Fri, 01 Jan 2027 00:45:08 GMT",
-          "observedAt": "2027-01-01T21:21:58.794Z",
+          "observedAt": "2027-01-02T02:43:28.330Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -6400,7 +5905,7 @@ window.SIGNALDESK_DATA = {
           "title": "DuPont de Nemours, Inc. (DD) Stock Forecasts - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3VMMUJicVVyTWpJS3J4bGd4SmFYVUpQVEFPazBMUlNGWHJmYXBqcTZMZmFjZUZMYk1YLW1RQjRJV3RQNGc0YzVwdFVLdEtsWTBGd2YzbEE2UU5UbDczSm5xa1h0ekxKbG1NaS1YQTItYl9CNEhEZnZOb2RKdExVSE1ucUhuai0xRkE?oc=5",
           "published": "Thu, 31 Dec 2026 15:44:32 GMT",
-          "observedAt": "2027-01-01T21:21:58.794Z",
+          "observedAt": "2027-01-02T02:43:28.330Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -6412,7 +5917,7 @@ window.SIGNALDESK_DATA = {
           "title": "DuPont de Nemours, Inc. (DD) stock price, news, quote and history - Yahoo Finance Singapore",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MS1hINlZFQXFXNU0xQkFjMDV3QXpXd0VHYlJsQVNXbE4wc05maVh4U2Y1X3lleDJTb2lGR1NuYi03TW5PWVZ6VlM1OUxSUEk?oc=5",
           "published": "Thu, 31 Dec 2026 12:12:04 GMT",
-          "observedAt": "2027-01-01T21:21:58.794Z",
+          "observedAt": "2027-01-02T02:43:28.330Z",
           "companyMatch": {
             "version": 1,
             "kind": "symbol",
@@ -6424,7 +5929,7 @@ window.SIGNALDESK_DATA = {
           "title": "$DD Sometimes the smartest response is simply to watch without interfering",
           "url": "https://stocktwits.com/2LitRalph/message/672451654",
           "published": "2026-12-27T10:31:16Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -6432,7 +5937,7 @@ window.SIGNALDESK_DATA = {
           "title": "The most recent Shareholder Yield signal on $DD triggered on 2026-12-21. The expected return for the selected horizon is +6.58% with a historical profit probability of +58.02%. Learn more: https://axlfi.com/factors/stock/DD/fund_shareholder",
           "url": "https://stocktwits.com/AXLFI_HQ/message/672186992",
           "published": "2026-12-22T01:34:46Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
@@ -6458,7 +5963,7 @@ window.SIGNALDESK_DATA = {
         "title": "DuPont De Nemours, Inc. Common Stock (DD) Stock Price and Data - Business Insider",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jT3BMTjNjay1SWkFDX3Z2eTZnUHRJcTJteW9yU25EVHdDUFVTYnEtVERsbXpLLVNWQlVJRExTZ0tNd1lMLW55ZmkzUWh0cVJFWE14OEZTNzY5dk5fa2pzWkVtTGNEQQ?oc=5",
         "published": "Fri, 01 Jan 2027 00:45:08 GMT",
-        "observedAt": "2027-01-01T21:21:58.794Z",
+        "observedAt": "2027-01-02T02:43:28.330Z",
         "companyMatch": {
           "version": 1,
           "kind": "symbol",
@@ -6492,9 +5997,9 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 0,
         "Hacker News": 0,
-        "4chan": 4,
+        "4chan": 5,
         "GDELT News": 0,
-        "Google News": 4,
+        "Google News": 6,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -6510,160 +6015,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 51.82456713820953
-    },
-    {
-      "ticker": "OKTA",
-      "name": "Okta, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001660134",
-        "name": "Okta, Inc.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Okta"
-      ],
-      "mentions": 12,
-      "aliases": [],
-      "lastPrice": 248.97,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.9996075539203462,
-      "relativeVolume": 0.8767948259476277,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "The S&amp;P 500 is heading toward its fourth consecutive annual gain in 2026, its longest winning streak since 2007, with a 7.10% return (8.32% including dividends). However, performance slowed amid higher interest rates, Iran-related tensi",
-          "url": "https://stocktwits.com/topstockalerts/message/672770089",
-          "published": "2027-01-01T00:08:43Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$BB almost quadrupled in 2026. Yes, BlackBerry, the phone people. \n \nThey sell software for cars and security now. The stock went from 3.79 to 14.34, up 278%. For scale, the second best stock in the whole S&amp;P 500 did about 188%, and BB ",
-          "url": "https://stocktwits.com/TraderX_Research/message/672776448",
-          "published": "2027-01-01T07:51:02Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$OKTA closed at $248.97. If we lose $245 after Monday’s open I think the first bounce gets sold \n \nSee that red bar on the Spytide chart? Gamma’s −1K at $245 vs just −18 at $247.50. Dealers could pile on unless buyers grab $245 right back",
-          "url": "https://stocktwits.com/WisdomTrading0000/message/672776375",
-          "published": "2027-01-01T07:40:05Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$MRNA had a bigger 2026 than the next four best stocks in the S&amp;P 500 added together. \n \nOkta, Dell, Sandisk and Palo Alto each went up around 180%. Stack all four and you get about 733%. Moderna did 765% alone, from 29.49 to 255.01. \n ",
-          "url": "https://stocktwits.com/TraderX_Research/message/672776087",
-          "published": "2027-01-01T06:50:02Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$CRWD contract book is getting longer as it grows. Remaining performance obligations were 11.7 billion dollars at Oct. 31, but only about 46% is expected to be recognized in the next 12 months, with most of the rest in months 13 to 36. ARR ",
-          "url": "https://stocktwits.com/KryptonResearch14/message/672775517",
-          "published": "2027-01-01T05:36:23Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$PANW made the S&amp;P 500&#39;s honor roll this year, and it brought three friends. Okta, Palo Alto, Fortinet and CrowdStrike were all among the index&#39;s ten best stocks of 2026. Four out of ten, all cybersecurity. \n \nTop of the class w",
-          "url": "https://stocktwits.com/TraderX_Research/message/672775052",
-          "published": "2027-01-01T04:54:01Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "Google News",
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.9996075539203462,
-      "rawRelativeVolume": 0.8767948259476277,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-        "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-        "observedAt": "2027-01-01T21:20:28.738Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "OKTA"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": "Okta, Inc.  is an American identity and access management company based in San Francisco.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Okta%2C_Inc.",
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 50.506069085719965,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Okta, Inc."
+      "signalScore": 52.78129598748826
     },
     {
       "ticker": "RR",
@@ -6672,7 +6030,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001963685",
         "name": "Richtech Robotics Inc.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.172Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -6716,16 +6074,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "RR $0.68, price +4.0%, volume 1.3x",
           "url": "https://finance.yahoo.com/quote/RR",
-          "published": "2027-01-01T21:21:19.566Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:45.265Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
+          "title": "4 social mentions on ApeWisdom (up from 2 a day ago)",
           "url": "https://apewisdom.io/stocks/RR/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
@@ -6733,7 +6091,7 @@ window.SIGNALDESK_DATA = {
           "title": "RR FINRA short volume 49% of reported volume (3,325,424.657 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -6793,13 +6151,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 50.49714889456922
+      "signalScore": 51.429372390520776
     },
     {
       "ticker": "AM",
@@ -6808,7 +6166,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001623925",
         "name": "Antero Midstream Corp",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -6854,7 +6212,7 @@ window.SIGNALDESK_DATA = {
           "title": "4 - Antero Midstream Corp (0001623925) (Issuer)",
           "url": "https://www.sec.gov/Archives/edgar/data/1623925/000110465926142066/0001104659-26-142066-index.htm",
           "published": "2026-12-31T19:19:34-05:00",
-          "observedAt": "2027-01-01T21:20:03.380Z",
+          "observedAt": "2027-01-02T02:41:36.929Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -6866,7 +6224,7 @@ window.SIGNALDESK_DATA = {
           "title": "$AM closed back above its 200-day average last Thursday after 63 sessions under it.",
           "url": "https://stocktwits.com/BigAllergies/message/672519905",
           "published": "2026-12-28T19:40:17Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -6874,7 +6232,7 @@ window.SIGNALDESK_DATA = {
           "title": "📊 Today&#39;s Trade Ideas \n \n1️⃣ $YMM \nWatchlist Setup • 44% \nEntry: $9.14 - $9.24 \nTarget: $9.74 \nStop: $8.82 \nRisk: Low \n \n2️⃣ $XPEV \nWatchlist Setup • 36% \nEntry: $9.85 - $9.96 \nTarget: $10.49 \nStop: $9.50 \nRisk: Low \n \n3️⃣ $AM \nWatchli",
           "url": "https://stocktwits.com/Invescent/message/672297718",
           "published": "2026-12-23T14:35:33Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -6882,7 +6240,7 @@ window.SIGNALDESK_DATA = {
           "title": "$AM\nShare Price: $21.05\n\nContract Selected: Jun 17, 2027 $20 Calls\n\nBuy Zone: $1.44 – $1.78\nTarget Zone: $2.69 – $3.28\nPotential Upside: 76% ROI\n\nTime to Expiration: 177 Days | Updates via https://fxcapta.com/stockinfo/",
           "url": "https://stocktwits.com/SuperGreenToday/message/672155857",
           "published": "2026-12-21T18:19:52Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -6890,7 +6248,7 @@ window.SIGNALDESK_DATA = {
           "title": "📊 Today&#39;s Trade Ideas \n \n1️⃣ $AM \nBullish Setup • 82% \nEntry: $20.84 - $21.02 \nTarget: $22.20 \nStop: $20.10 \nRisk: Medium \n \n2️⃣ $LTH \nBullish Setup • 82% \nEntry: $43.74 - $44.34 \nTarget: $46.60 \nStop: $42.20 \nRisk: High \n \n3️⃣ $TGTX \n",
           "url": "https://stocktwits.com/Invescent/message/672127247",
           "published": "2026-12-21T14:35:29Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -6898,7 +6256,7 @@ window.SIGNALDESK_DATA = {
           "title": "$AM 3/19 $22 calls selling for $0.65",
           "url": "https://stocktwits.com/Ganjaape/message/672010462",
           "published": "2026-12-18T17:19:45Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -6924,7 +6282,7 @@ window.SIGNALDESK_DATA = {
         "title": "4 - Antero Midstream Corp (0001623925) (Issuer)",
         "url": "https://www.sec.gov/Archives/edgar/data/1623925/000110465926142066/0001104659-26-142066-index.htm",
         "published": "2026-12-31T19:19:34-05:00",
-        "observedAt": "2027-01-01T21:20:03.380Z",
+        "observedAt": "2027-01-02T02:41:36.929Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -6956,7 +6314,7 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 4,
+        "ApeWisdom": 2,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -6976,351 +6334,45 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 50.35536735504351
+      "signalScore": 51.284973434263
     },
     {
-      "ticker": "ABT",
-      "name": "Abbott Laboratories",
+      "ticker": "AMGN",
+      "name": "Amgen Inc",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000001800",
-        "name": "Abbott Laboratories",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0000318154",
+        "name": "Amgen Inc",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
-      "providerNames": [],
+      "providerNames": [
+        "AMGEN Inc.",
+        "Amgen Inc."
+      ],
       "mentions": 11,
       "aliases": [
-        "abbott laboratories",
-        "abbott"
+        "amgen"
       ],
-      "lastPrice": 110.01,
-      "quoteAsOf": "2026-12-31T21:02:41.000Z",
+      "lastPrice": 470.33,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -1.2832038855689398,
-      "relativeVolume": 0.9372398809022019,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$ABT $SPY  Look like US companies can&#39;t afford healthcare increasing costs lately... !! https://www.foxbusiness.com/lifestyle/disney-albertsons-drop-medical-coverage-some-working-spouses",
-          "url": "https://stocktwits.com/HydrogenH2/message/672688513",
-          "published": "2026-12-30T23:00:25Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$ABT weekend chart check: 1 year view.",
-          "url": "https://stocktwits.com/SK77777/message/672782198",
-          "published": "2027-01-01T16:38:21Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$ABT Daily Analysis 🟢 Bullish\n\n📍 $109.96 (-1.3% today) | 1M +4.9% | 3M +14.4%\n🏁 vs S&amp;P 500 (3M): 18.4% ahead\n\n📊 What the chart says\n• Uptrend: price above 50DMA ($106.27) and 200DMA ($99.81), with the 50 above the 200\n• RSI 60 is ne",
-          "url": "https://stocktwits.com/CapitalMonk/message/672760701",
-          "published": "2026-12-31T20:51:11Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Wall St is expecting 1.64 EPS for $ABT Q4 [Reporting 01/27 BMO]\nhttp://www.estimize.com/intro/abt?chart=historical&amp;metric_name=eps&amp;utm_cont",
-          "url": "https://stocktwits.com/Estimize/message/672729474",
-          "published": "2026-12-31T15:51:17Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$ABT $EXAS \n\nFor all my fellow ex-Exact Sciences longs that were disappointed when they got bought out by Abbott, here’s more proof that we were right…..dang!",
-          "url": "https://stocktwits.com/Woodman7/message/672710280",
-          "published": "2026-12-31T12:43:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$ABT breaking out",
-          "url": "https://stocktwits.com/zero_vector/message/672708731",
-          "published": "2026-12-31T12:02:33Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "Google News",
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:02:41.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.2832038855689398,
-      "rawRelativeVolume": 0.9372398809022019,
-      "sentiment": 0.02727272727272727,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-        "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-        "observedAt": "2027-01-01T21:22:46.370Z",
-        "companyMatch": null,
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "Google News"
-      ],
-      "previousCoverage": [
-        "StockTwits",
-        "Google News"
-      ],
-      "momentum": null,
-      "description": "Abbott Laboratories, commonly known as Abbott, is an American multinational medical devices and health care company founded in Chicago with headquarters in Abbott Park, Illinois.  The company produces pharmaceuticals for sale outside the United States, diagnostic products, nutri…",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Abbott_Laboratories",
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 50.195522472033716,
-      "profileIdentityVersion": 3,
-      "profileTitle": "Abbott Laboratories"
-    },
-    {
-      "ticker": "IBB",
-      "name": "iShares Biotechnology ETF",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 14,
-      "aliases": [
-        "ibb",
-        "ishares biotechnology etf",
-        "ishares"
-      ],
-      "lastPrice": 217.15,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -0.494888763544421,
-      "relativeVolume": 0.5777353724986017,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 12,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 2,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "StockTwits",
-          "title": "$IBB  \n \nBullish INAB  \n1. Real science &amp; smart-money: INB-619 just dropped complete B-cell depletion lupus data on Dec 17 (on top of peer-reviewed JCO glioblastoma data), and Capuchin Capital just filed a 9.2% 13G stake.     \n    \n2. R",
-          "url": "https://stocktwits.com/DD_First/message/672785701",
-          "published": "2027-01-01T19:19:01Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on a holiday is usually just boredom. $IBB has actual numbers behind it\nclosed 2026 at 217.15, up 28.49% in a year, and $32.6 million flowed in on Dec 31 alone imo. pullback is 4.06% in a month, not a broken trend",
-          "url": "https://stocktwits.com/BiotechSwings/message/672787541",
-          "published": "2027-01-01T20:55:03Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "$IBB you gotta keep up the bull, otherwise i wil kick your ass, do better",
-          "url": "https://stocktwits.com/TrickTrades_/message/672787237",
-          "published": "2027-01-01T20:39:04Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Relative strength is the first filter I use ngl. if a biotech name holds green on a day $IBB slips, that is real demand showing up early, not just sector drift carrying it",
-          "url": "https://stocktwits.com/BiotechSwings/message/672786994",
-          "published": "2027-01-01T20:25:10Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "@BiotechSwings That split is mostly construction, tbh. $IBB top 10 are about 52% of the fund, so a few profitable large caps can hold the 50 day on their own. $XBI top 10 are only about 18%, equal weight across ~165 names, so it needs bread",
-          "url": "https://stocktwits.com/KryptonResearch14/message/672786513",
-          "published": "2027-01-01T20:01:11Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Large caps ended 2026 steadier than the small caps did\n\n$IBB closed at 217.15, down 0.49%, still just over its 50 day at 216.68 and well over the 200 day at 194.16\n$XBI closed at 152.01, under its 50 day at 154.85 but over its 200 day\n\nthat",
-          "url": "https://stocktwits.com/BiotechSwings/message/672786397",
-          "published": "2027-01-01T19:54:56Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits",
-        "Google News"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.494888763544421,
-      "rawRelativeVolume": 0.5777353724986017,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "Google News",
-        "title": "IShares Biotechnology ETF (IBB) ETF Price and Holdings - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQU4zNlZEd0t0a2Q1RXRtU3VTUnNvR3BiWDVFeUMxTUVNSGRPOWI1eXZKcHV1Mlc4eXRiQ2Q1Q21tU002R0JvMzhEZ3lGd2FSdGdzd3VfM0ZxYW9XY2RYMmlGMGlaT2NiVjNheUE0SE9ZWGZTRUhzenplUXlzVGE3R25obGMyS1ZodUQ4?oc=5",
-        "published": "Wed, 30 Dec 2026 21:15:01 GMT",
-        "observedAt": "2027-01-01T21:22:08.614Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "company-name",
-          "value": "ishares biotechnology etf"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "Google News"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 49.79518091725319,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
-    },
-    {
-      "ticker": "CIBR",
-      "name": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 12,
-      "aliases": [
-        "cibr",
-        "first trust exchange-traded fund iii - first trust nasdaq cybersecurity etf",
-        "first trust exchange-traded fund iii - first trust nasdaq cybersecurit",
-        "first trust nasdaq cybersecurity etf"
-      ],
-      "lastPrice": 122.77,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -1.2308954257392313,
-      "relativeVolume": 1.0386052410700626,
+      "priceMove": -0.5413551923570847,
+      "relativeVolume": 0.6628000398782541,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 11,
-        "ApeWisdom": 1,
+        "ApeWisdom": 0,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -7339,57 +6391,56 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$CIBR  thoughts on this etf continuing to gain in 2027. I know AI is isn&#39;t going anywhere, are all the gains all priced in already?",
-          "url": "https://stocktwits.com/Ltds/message/672786123",
-          "published": "2027-01-01T19:42:02Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$AMGN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672796840",
+          "published": "2027-01-02T02:27:38Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$CIBR is trending as a cybersecurity basket, but its biggest holding now is Cisco at 9.08%, ahead of Palo Alto at 8.44% and CrowdStrike at 7.60%. Cloudflare jumped to 8.20% from 4.42% at Sept. 30, while Fortinet fell from 8.11% to 4.91%. \n ",
-          "url": "https://stocktwits.com/KryptonResearch14/message/672779462",
-          "published": "2027-01-01T14:31:46Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "@Techdamentals that jump to 3.86 billion is not a small print imo. $AMGN doing that while people call big biotech sleepy is kinda funny to me",
+          "url": "https://stocktwits.com/BiotechSwings/message/672777137",
+          "published": "2027-01-01T10:02:37Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "@notnoel $CIBR might pull back because of recent surge, but it&#39;s a way to play the cybersecurity theme. i am still underweight hardware, but will always hold a portion for long term. the large funds have rotated to companies that will b",
-          "url": "https://stocktwits.com/wildcatbanker/message/672742943",
-          "published": "2026-12-31T17:37:47Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$AMGN is on both sides of the biosimilar law signed Dec. 29. Already-licensed biosimilars become interchangeable around Feb. 27, and Amgen&#39;s own biosimilars did 977 million dollars in Q3, up 26%, while Prolia fell 45% to 632 million dol",
+          "url": "https://stocktwits.com/KryptonResearch14/message/672687095",
+          "published": "2026-12-30T22:32:25Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$CIBR come on, get ur ass up, i am banking on you, get the bull up immediately",
-          "url": "https://stocktwits.com/TrickTrades_/message/672787353",
-          "published": "2027-01-01T20:44:24Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$ABCL $IAM $MRNA $SLS $AMGN",
+          "url": "https://stocktwits.com/flymetothemoon2/message/672738712",
+          "published": "2026-12-31T17:00:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Cybersecurity was the leading theme at the end of 2026 \n \nIs it getting extended in the short-term, or can it lead in early 2027? \n \nETFs: $CIBR, BUG, HACK \nStocks: $RBRK, TENB, RPD, S, RDWR,$NET, CHKP, NTSK, PANW, FTNT, OKTA, ZS, $PLTR, QL",
-          "url": "https://stocktwits.com/StageAnalysis/message/672784554",
-          "published": "2027-01-01T18:23:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "One number from $AMGN&#39;s latest report: net income was $3.86 billion in the quarter ended September 30, 2026, up 20.1% from $3.22 billion a year earlier. Quarterly revenue came to $10.4 billion. \n \nThe card covers revenue, margins, cash ",
+          "url": "https://stocktwits.com/Techdamentals/message/672726687",
+          "published": "2026-12-31T15:32:32Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Other good contributors for the year were $SONY $MU and $CIBR",
-          "url": "https://stocktwits.com/raleigh_trader/message/672779095",
-          "published": "2027-01-01T14:07:14Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$PLTR $JNJ $PFE $AMGN $BMY \n\nSomebody is going to buy this little quantum company that’s solving all the problems….",
+          "url": "https://stocktwits.com/MrDibs/message/672715796",
+          "published": "2026-12-31T14:11:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "StockTwits",
-        "ApeWisdom"
+        "StockTwits"
       ],
       "marketWindow": {
         "asOf": "2026-12-31T21:00:01.000Z",
@@ -7397,24 +6448,169 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.2308954257392313,
-      "rawRelativeVolume": 1.0386052410700626,
-      "sentiment": -0.024999999999999998,
+      "rawPriceMove": -0.5413551923570847,
+      "rawRelativeVolume": 0.6628000398782541,
+      "sentiment": 0.0818181818181818,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
         "source": "StockTwits",
-        "title": "$CIBR  thoughts on this etf continuing to gain in 2027. I know AI is isn&#39;t going anywhere, are all the gains all priced in already?",
-        "url": "https://stocktwits.com/Ltds/message/672786123",
-        "published": "2027-01-01T19:42:02Z",
-        "observedAt": "2027-01-01T21:22:46.372Z",
+        "title": "$AMGN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672796840",
+        "published": "2027-01-02T02:27:38Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
         "companyMatch": null,
         "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "Amgen Inc.  is an American multinational biopharmaceutical company headquartered in Thousand Oaks, California.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Amgen",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 50.85990584959649,
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "profileIdentityVersion": 3,
+      "profileTitle": "Amgen"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000002488",
+        "name": "Advanced Micro Devices Inc",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Advanced Micro Devices Inc.",
+        "Advanced Micro Devices, Inc."
+      ],
+      "mentions": 11,
+      "aliases": [
+        "advanced micro devices"
+      ],
+      "lastPrice": 466.37,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -1.412110340417605,
+      "relativeVolume": 0.6931860427129022,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$AMD into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672795422",
+          "published": "2027-01-02T01:35:48Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMD Embalmer Luckey",
+          "url": "https://stocktwits.com/Iamwillwexler/message/672796835",
+          "published": "2027-01-02T02:27:32Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Neither side dominated $AMD options yesterday (Thursday, Dec 31), though a single unusual contract stood out: 7,608 calls expiring in January 2027 for roughly $7.9M, within $295.9M on 189,753 contracts (neutral). It was trading at $466 at t",
+          "url": "https://stocktwits.com/GTA_Terminal/message/672796625",
+          "published": "2027-01-02T02:19:34Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMD Kinda like Apple always sucked compared to IBM and Intel",
+          "url": "https://stocktwits.com/0_007/message/672796413",
+          "published": "2027-01-02T02:11:40Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMD Their chips always sucked compared to Intel",
+          "url": "https://stocktwits.com/0_007/message/672796399",
+          "published": "2027-01-02T02:10:58Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMD not a good look for $INTC https://x.com/jeb2jeb22/status/2138781245689807246?R5=x7jM_cJttA0CZuIgaYU&amp;s=46",
+          "url": "https://stocktwits.com/spacechimp/message/672796391",
+          "published": "2027-01-02T02:10:30Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.412110340417605,
+      "rawRelativeVolume": 0.6931860427129022,
+      "sentiment": 0.02727272727272727,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$AMD into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672795422",
+        "published": "2027-01-02T01:35:48Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
       "unverifiedMarketCap": null,
       "quarantinedNews": [],
       "excludedNewsSources": [],
@@ -7422,7 +6618,9 @@ window.SIGNALDESK_DATA = {
         "StockTwits",
         "ApeWisdom"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
       "momentum": null,
       "description": null,
       "descriptionUrl": null,
@@ -7443,51 +6641,200 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 0,
+        "FINRA Short Volume": 1,
         "Price/Volume": 1
       },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 49.6943350844195,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
+      "signalScore": 50.12316532017851
     },
     {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
+      "ticker": "INTC",
+      "name": "Intel Corp",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0000858877",
-        "name": "Cisco Systems, Inc.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0000050863",
+        "name": "Intel Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Cisco"
+        "Intel",
+        "Intel Corporation"
       ],
-      "mentions": 12,
+      "mentions": 11,
       "aliases": [
-        "cisco systems",
-        "cisco"
+        "intel"
       ],
-      "lastPrice": 134.31,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "lastPrice": 55.52,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -2.234681011571704,
-      "relativeVolume": 0.7482140331822077,
+      "priceMove": -1.856106948008851,
+      "relativeVolume": 0.6657063890766195,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$INTC into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672796024",
+          "published": "2027-01-02T01:55:30Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMD not a good look for $INTC https://x.com/jeb2jeb22/status/2138781245689807246?R5=x7jM_cJttA0CZuIgaYU&amp;s=46",
+          "url": "https://stocktwits.com/spacechimp/message/672796391",
+          "published": "2027-01-02T02:10:30Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$INTC \n doing nothing over 2 months now.",
+          "url": "https://stocktwits.com/MikeCaymanTrades/message/672795474",
+          "published": "2027-01-02T01:37:40Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$INTC trump fuckin the markets again...",
+          "url": "https://stocktwits.com/asbpame/message/672792689",
+          "published": "2027-01-02T00:16:08Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$INTC",
+          "url": "https://stocktwits.com/Extravirginoliveoil/message/672792117",
+          "published": "2027-01-01T23:58:49Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "87% of the big $INTC money yesterday was puts\nhttps://optionsflowalerts.com/flow/INTC?ref=st&amp;tr=360971&amp;m=672791741",
+          "url": "https://stocktwits.com/OptionsFlowAlerts/message/672791813",
+          "published": "2027-01-01T23:51:27Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.856106948008851,
+      "rawRelativeVolume": 0.6657063890766195,
+      "sentiment": 0.02727272727272727,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$INTC into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672796024",
+        "published": "2027-01-02T01:55:30Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "Intel Corporation is an American multinational technology company headquartered in Santa Clara, California.  It designs, manufactures, and sells computer components such as central processing units (CPUs) and related products for business and consumer markets.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Intel",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 49.9166665223947,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Intel"
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Co",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001645590",
+        "name": "Hewlett Packard Enterprise Co",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Hewlett Packard Enterprise Company"
+      ],
+      "mentions": 11,
+      "aliases": [
+        "hewlett packard enterprise",
+        "hewlett"
+      ],
+      "lastPrice": 48.69,
+      "quoteAsOf": "2026-12-31T21:03:35.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -1.5169875557072054,
+      "relativeVolume": 0.5321669035560093,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 10,
         "ApeWisdom": 1,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -7502,82 +6849,77 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$AMD $ANET $CSCO $MU $PANW Nobody cares anymore. It’s 2027!",
-          "url": "https://stocktwits.com/TaxiTravisBickle/message/672785629",
-          "published": "2027-01-01T19:15:48Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$HPE into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672797080",
+          "published": "2027-01-02T02:36:44Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Best performers of 2026 \n$MU $AMD $CSCO $PANW $ANET",
-          "url": "https://stocktwits.com/josephe87/message/672785241",
-          "published": "2027-01-01T18:56:56Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$HPE ended fiscal 2026 with 47.4 billion dollars of unconditional purchase obligations, basically a full year of revenue at 46.7 billion, and 13.8 billion of it is due within one year. \n \nNetworking orders rose 56% in Q4 while networking re",
+          "url": "https://stocktwits.com/KryptonResearch14/message/672765047",
+          "published": "2026-12-31T21:53:10Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$CSCO weekend chart check: 1 year view.",
-          "url": "https://stocktwits.com/SK77777/message/672782237",
-          "published": "2027-01-01T16:39:55Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$MU $NVDA $HPE $DELL \nHow low can these go?\n\nThese have ridiculous PE and PEG’s\n\nWall Street will over inflate small caps and let these sink at the hands of shorts to squeeze even the staunchest of retail investors.\n\nBrace yourself.",
+          "url": "https://stocktwits.com/FaceInCrowd/message/672755712",
+          "published": "2026-12-31T19:52:08Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$INFQ Happy New Year, gang! I believe this is the year everything starts coming together. The collaborations with $NVDA , $CSCO, gov agencies here and abroad, $JPM and so on could begin to generate $$$. Rydberg takes the sensing business to",
-          "url": "https://stocktwits.com/jp007/message/672782212",
-          "published": "2027-01-01T16:38:59Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$HPE Market either will fly or sink more right after FOM report",
+          "url": "https://stocktwits.com/Dgup/message/672666361",
+          "published": "2026-12-30T18:41:40Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$CSCO is down 2.3% today and someone still paid $202K for $140 calls at the ask\n\nThose 1,002 contracts expire January 15 and need shares at $142.01 to break even, about 6% above the $134.26 where shares traded at 12:16 PM\n\nCalls took 81% of",
-          "url": "https://stocktwits.com/QuantInsider/message/672771964",
-          "published": "2027-01-01T01:28:49Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$CWGYF Happy new year my friends, this has been a very eventful year for Carnegie Energy and I can&#39;t wait for 2027, it seems it will be breakthrough period for wave energy - cheers to that! 🥂🌊💲\n#energy ##cleanenergy #newtech #tech \n$",
+          "url": "https://stocktwits.com/Jasper2017/message/672764337",
+          "published": "2026-12-31T21:38:47Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$CSCO",
-          "url": "https://stocktwits.com/QuAntSwGenWe/message/672764555",
-          "published": "2026-12-31T21:43:22Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$HPE $QBTS",
+          "url": "https://stocktwits.com/MrDibs/message/672714725",
+          "published": "2026-12-31T13:56:49Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom",
-        "Google News",
-        "StockTwits"
+        "StockTwits",
+        "ApeWisdom"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
+        "asOf": "2026-12-31T21:03:35.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -2.234681011571704,
-      "rawRelativeVolume": 0.7482140331822077,
-      "sentiment": 0,
+      "rawPriceMove": -1.5169875557072054,
+      "rawRelativeVolume": 0.5321669035560093,
+      "sentiment": 0.05454545454545454,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-        "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-        "observedAt": "2027-01-01T21:20:28.737Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "symbol",
-          "value": "CSCO"
-        },
-        "isNewsArticle": true
+        "source": "StockTwits",
+        "title": "$HPE into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672797080",
+        "published": "2027-01-02T02:36:44Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
@@ -7588,48 +6930,21 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
-        "Google News"
+        "ApeWisdom"
       ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Google News"
-      ],
+      "previousCoverage": [],
       "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
+      "description": "The Hewlett Packard Enterprise Company (HPE) is an American multinational information technology company based in Spring, Texas.  It is a business-focused organization which works in servers, storage, networking, AI, containerization software and consulting and support.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Hewlett_Packard_Enterprise",
+      "previousSources": null,
       "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
+      "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 49.55734919515391
+      "signalScore": 49.39570946832697,
+      "sector": "Electronic Technology",
+      "industry": "Computer Processing Hardware",
+      "profileIdentityVersion": 3,
+      "profileTitle": "Hewlett Packard Enterprise"
     },
     {
       "ticker": "FICO",
@@ -7638,7 +6953,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000814547",
         "name": "Fair Isaac Corp",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -7683,7 +6998,7 @@ window.SIGNALDESK_DATA = {
           "title": "$FICO: A bipartisan coalition of 12 state attorneys general has launched an antitrust investigation into FICO over alleged abuse of market power and excessive price hikes that disproportionately harm low-income and minority consumers, per S",
           "url": "https://stocktwits.com/theoptionsplug/message/672670426",
           "published": "2026-12-30T19:20:41Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -7691,7 +7006,7 @@ window.SIGNALDESK_DATA = {
           "title": "Astera Labs overvaluation call: Fair Value predicted a 42% drop",
           "url": "https://www.investing.com/news/investment-ideas/astera-labs-overvaluation-call-fair-value-predicted-a-42-drop-93CH-5108597",
           "published": "2026-12-31 11:02:31",
-          "observedAt": "2027-01-01T21:21:55.637Z",
+          "observedAt": "2027-01-02T02:43:25.200Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -7703,7 +7018,7 @@ window.SIGNALDESK_DATA = {
           "title": "How InvestingPro’s Fair Value spotted Sirius XM’s 63% rally",
           "url": "https://www.investing.com/news/investment-ideas/how-investingpros-fair-value-spotted-sirius-xms-63-rally-93CH-5107211",
           "published": "2026-12-30 11:11:15",
-          "observedAt": "2027-01-01T21:21:55.641Z",
+          "observedAt": "2027-01-02T02:43:25.206Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -7715,7 +7030,7 @@ window.SIGNALDESK_DATA = {
           "title": "$FICO rose 1.59% on Thursday, December 24, 2026, closing at $635.17. FICO makes the FICO credit score that many US lenders check before they approve a loan. \n \nThe card puts today&#39;s price next to a fair value range based on the company&",
           "url": "https://stocktwits.com/Techdamentals/message/672447665",
           "published": "2026-12-27T01:01:27Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
@@ -7723,7 +7038,7 @@ window.SIGNALDESK_DATA = {
           "title": "Tecnoglass soared 62% after InvestingPro’s fair value signal",
           "url": "https://www.investing.com/news/investment-ideas/tecnoglass-soared-62-after-investingpros-fair-value-signal-93CH-5109674",
           "published": "2027-01-01 11:10:25",
-          "observedAt": "2027-01-01T21:21:55.626Z",
+          "observedAt": "2027-01-02T02:43:25.146Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
@@ -7735,7 +7050,7 @@ window.SIGNALDESK_DATA = {
           "title": "$FICO the worst performer in the S&amp;P this year, suggesting potential credit issues, but also played out. Another stock to add to the list of hasn&#39;t done ish since Covid, 6 years of nothing.",
           "url": "https://stocktwits.com/gpaisa/message/672767890",
           "published": "2026-12-31T22:58:50Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
@@ -7761,7 +7076,7 @@ window.SIGNALDESK_DATA = {
         "title": "Astera Labs overvaluation call: Fair Value predicted a 42% drop",
         "url": "https://www.investing.com/news/investment-ideas/astera-labs-overvaluation-call-fair-value-predicted-a-42-drop-93CH-5108597",
         "published": "2026-12-31 11:02:31",
-        "observedAt": "2027-01-01T21:21:55.637Z",
+        "observedAt": "2027-01-02T02:43:25.200Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
@@ -7794,7 +7109,7 @@ window.SIGNALDESK_DATA = {
         "Reddit Finance": 0,
         "StockTwits": 8,
         "ApeWisdom": 0,
-        "Hacker News": 2,
+        "Hacker News": 1,
         "4chan": 0,
         "GDELT News": 0,
         "Google News": 0,
@@ -7804,7 +7119,7 @@ window.SIGNALDESK_DATA = {
         "CNBC": 0,
         "MarketWatch": 0,
         "Press Releases": 0,
-        "Financial Media": 8,
+        "Financial Media": 6,
         "Nasdaq": 0,
         "FINRA Short Volume": 0,
         "Price/Volume": 1
@@ -7813,55 +7128,532 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 48.1477137459926
+      "signalScore": 49.03656452297559
     },
     {
-      "ticker": "WNW",
-      "name": "Meiwu Technology Co Ltd",
+      "ticker": "JD",
+      "name": "JD.com, Inc.",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001787803",
-        "name": "Meiwu Technology Co Ltd",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0001549802",
+        "name": "JD.com, Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Meiwu Technology Company Limited"
+        "Jingdong Mall"
       ],
-      "mentions": 3,
+      "mentions": 11,
       "aliases": [
-        "meiwu technology",
-        "meiwu"
+        "jd com"
       ],
-      "lastPrice": 5.25,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "lastPrice": 26.67,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": null,
-      "relativeVolume": 10.82652249586121,
+      "priceMove": 0.48982321020418773,
+      "relativeVolume": 0.5311705476587029,
       "marketMetricsVersion": 2,
-      "marketQuality": [
-        "Corporate action or extreme move requires same-basis verification"
-      ],
+      "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 3,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 3,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
         "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$BABA $JD $NIO $BTC.X",
+          "url": "https://stocktwits.com/Bull_sheet/message/672786261",
+          "published": "2027-01-01T19:48:48Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$JD\nShare Price: $26.67\n\nContract Selected: Jan 22, 2027 $25 Calls\n\nBuy Zone: $0.09 – $0.11\nTarget Zone: $0.15 – $0.18\nPotential Upside: 65% ROI\n\nTime to Expiration: 20 Days | Updates via https://fxcapta.com/stockinfo/",
+          "url": "https://stocktwits.com/SuperGreenToday/message/672764724",
+          "published": "2026-12-31T21:46:31Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$JD traded jan 28 calls for dec 2028 calls",
+          "url": "https://stocktwits.com/Madafaka1/message/672726629",
+          "published": "2026-12-31T15:32:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$JD 21 incoming",
+          "url": "https://stocktwits.com/Milanfinest/message/672703909",
+          "published": "2026-12-31T06:37:08Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$BIDU closed at 58.55, its lowest close since March 2010. All of Baidu is now worth about 20 billion dollars. \n \nIt has about 28 billion in cash and investments. \n \nSounds like a typo, but there is a catch: it also owes about 17 billion, an",
+          "url": "https://stocktwits.com/TraderX_Research/message/672701725",
+          "published": "2026-12-31T04:28:19Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$KWEB $BABA $BIDU $PDD $JD \nHoe can Apple alone be worth more twice as much than every single Chinese tech stock. It just doesn’t make sense. Either us stocks are overvalued or Chinese tech in undervalued",
+          "url": "https://stocktwits.com/jack1342/message/672699625",
+          "published": "2026-12-31T03:15:40Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.48982321020418773,
+      "rawRelativeVolume": 0.5311705476587029,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "JD. com, Inc.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/JD.com",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 48.59364464165335,
+      "profileIdentityVersion": 3,
+      "profileTitle": "JD.com"
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop Corp.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001326380",
+        "name": "GameStop Corp.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [],
+      "mentions": 15,
+      "aliases": [
+        "gamestop"
+      ],
+      "lastPrice": 20.88,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.14347129426605099,
+      "relativeVolume": 0.3505284825321791,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 0,
+        "Hacker News": 2,
+        "4chan": 5,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$GME  the Moab has been dropped. Moass soon?",
+          "url": "https://stocktwits.com/Recessionproof/message/672797126",
+          "published": "2027-01-02T02:38:45Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$GME Happy new year folks we just resumed operations against Iran Bitcoin already dropped some on low volume, shaky week ahead for markets",
+          "url": "https://stocktwits.com/Anomalies/message/672790307",
+          "published": "2027-01-01T23:00:22Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "4chan",
+          "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
+          "url": "https://boards.4chan.org/biz/thread/63113902",
+          "published": "2026-12-31T08:21:33.000Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "1st trade of the year \n$WEN $11 calls  1/8/27 @ .10\n\n$SPY $QQQ $GME $AMC",
+          "url": "https://stocktwits.com/Wwnate23/message/672796442",
+          "published": "2027-01-02T02:12:52Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$GME $SPY Renowned short-seller and founder of Citron Research, Andrew Left, who was recently convicted on 13 counts of securities fraud, now has his sentencing hearing re-scheduled from December 1, 2026 to January 6, 2027.  \n \nAround the t",
+          "url": "https://stocktwits.com/SamsonCapital/message/672795676",
+          "published": "2027-01-02T01:43:44Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$IREN $AMCI $GME",
+          "url": "https://stocktwits.com/d12345678982/message/672795579",
+          "published": "2027-01-02T01:40:49Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "4chan",
+        "StockTwits",
+        "Hacker News"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:02.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -0.14347129426605099,
+      "rawRelativeVolume": 0.3505284825321791,
+      "sentiment": -0.05111111111111109,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$GME  the Moab has been dropped. Moass soon?",
+        "url": "https://stocktwits.com/Recessionproof/message/672797126",
+        "published": "2027-01-02T02:38:45Z",
+        "observedAt": "2027-01-02T02:44:22.080Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits",
+        "Hacker News",
+        "4chan"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "4chan"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 2,
+        "Hacker News": 2,
+        "4chan": 11,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 48.48876006456043
+    },
+    {
+      "ticker": "DKNG",
+      "name": "DraftKings Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001883685",
+        "name": "DraftKings Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "DraftKings Inc"
+      ],
+      "mentions": 11,
+      "aliases": [
+        "draftkings"
+      ],
+      "lastPrice": 17.42,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 0.4034560057130321,
+      "relativeVolume": 0.8408413973997623,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 11,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$DKNG If I hadn’t taken an early exit 4 profit, I would have lost by $5 +11.5 bet, but I would have won my live in game $3 +14.5 bet\n\nDon’t forget rose bowl tx wake forest game pod until 1/2/27",
+          "url": "https://stocktwits.com/jewell69/message/672787297",
+          "published": "2027-01-01T20:41:28Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "@BillyBarue $DKNG  early cash out details on ND &gt; Iowa by 13 on 1/1/27.  Got it !  u got 2 watch it every stinking minute. I did a live in game bet, a bet before the game, and a early cash out brt",
+          "url": "https://stocktwits.com/jewell69/message/672796457",
+          "published": "2027-01-02T02:13:20Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$DKNG what do you dudes say? Don’t trust Manning at all but Wake is coachless",
+          "url": "https://stocktwits.com/BillyBarue/message/672793265",
+          "published": "2027-01-02T00:30:36Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Biggest Sports Betting Stocks: \n \n1. $FLUT: 12.51B market cap \n2. $DKNG: 8.68B market cap \n3. $MGM: 8.04B market cap \n4. $CHDN: 6.44B market cap \n5. $CZR: 6.07B market cap \n \nSee the entire list: https://stockanalysis.com/list/sports-bettin",
+          "url": "https://stocktwits.com/kylevallans/message/672788536",
+          "published": "2027-01-01T21:42:55Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$DKNG I see this is trending. I&#39;m honestly not trolling when I say this DraftKings stock has been holding on better than I expected.",
+          "url": "https://stocktwits.com/Padi0612/message/672787618",
+          "published": "2027-01-01T20:59:15Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "@lk90046 Lenny, stop copying other people comments and pertaining they are yours. You are a very dishonest loser and a $DKNG bagholder. \nhttps://x.com/CorruptionFeed/status/2139026864052297806?Dk=phfLw1XngfXKHnHiMT8&amp;s=20",
+          "url": "https://stocktwits.com/dWhitaker/message/672787394",
+          "published": "2027-01-01T20:47:01Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.4034560057130321,
+      "rawRelativeVolume": 0.8408413973997623,
+      "sentiment": -0.02727272727272727,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$DKNG If I hadn’t taken an early exit 4 profit, I would have lost by $5 +11.5 bet, but I would have won my live in game $3 +14.5 bet\n\nDon’t forget rose bowl tx wake forest game pod until 1/2/27",
+        "url": "https://stocktwits.com/jewell69/message/672787297",
+        "published": "2027-01-01T20:41:28Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "Hacker News",
+        "Google News"
+      ],
+      "momentum": null,
+      "description": "DraftKings Inc.  is an American digital sports entertainment gambling company based in Boston, Massachusetts.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/DraftKings",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 0,
+        "Hacker News": 4,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 8,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 48.44373921113957,
+      "sector": "Consumer Services",
+      "industry": "Movies Or Entertainment",
+      "profileIdentityVersion": 3,
+      "profileTitle": "DraftKings"
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000320187",
+        "name": "NIKE, Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Nike"
+      ],
+      "mentions": 3,
+      "aliases": [
+        "nike"
+      ],
+      "lastPrice": 32.44,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.09239673413993232,
+      "relativeVolume": 0.8735689776670273,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 2,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
@@ -7871,59 +7663,68 @@ window.SIGNALDESK_DATA = {
       },
       "latest": [
         {
-          "source": "Price/Volume",
-          "title": "WNW $5.25, price unverified, volume 10.8x",
-          "url": "https://finance.yahoo.com/quote/WNW",
-          "published": "2027-01-01T21:21:07.074Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "Google News",
-          "title": "Trending Stocks Today | Meiwu Technology Shoots up 728.81% - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnUxV2M4bW9SSE1IclBQSzM1bTNHWTdMZ1gzMXctNlhtX3V3NWZRdzY4QUExdzZ6aWxxUTc3ajEteVRVeGFrRnN1YWlBXzF4N0g5NmstYzNmSnhqQVZiUElPZU9sc01pWUpCelBkNGxEa3Q0NEdSQkN2eGM1VHd6Y2hxTVBlTVlBdWxEb08zU0N1clJjXzdxa2VYN0hsM1Rs?oc=5",
-          "published": "Thu, 31 Dec 2026 17:35:00 GMT",
-          "observedAt": "2027-01-01T21:20:28.724Z",
+          "source": "CNBC",
+          "title": "Nike: Just buy it — for less, says Mike Khouw",
+          "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+          "published": "Thu, 31 Dec 2026 13:28:05 GMT",
+          "observedAt": "2027-01-02T02:43:23.965Z",
           "companyMatch": {
             "version": 1,
             "kind": "company-name",
-            "value": "meiwu technology"
+            "value": "nike"
           }
         },
         {
+          "source": "Price/Volume",
+          "title": "NKE $32.44, price -0.1%, volume 0.9x",
+          "url": "https://finance.yahoo.com/quote/NKE",
+          "published": "2027-01-02T02:43:14.080Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "2 social mentions on ApeWisdom (down from 15 a day ago)",
+          "url": "https://apewisdom.io/stocks/NKE/",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        },
+        {
           "source": "FINRA Short Volume",
-          "title": "WNW FINRA short volume 54% of reported volume (13,892,747.303 shares)",
+          "title": "NKE FINRA short volume 49% of reported volume (5,595,473.124 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "Google News"
+        "ApeWisdom",
+        "CNBC"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 763.486869870802,
-      "rawRelativeVolume": 10.82652249586121,
-      "sentiment": 0,
+      "rawPriceMove": -0.09239673413993232,
+      "rawRelativeVolume": 0.8735689776670273,
+      "sentiment": 0.2222222222222222,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "Google News",
-        "title": "Trending Stocks Today | Meiwu Technology Shoots up 728.81% - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnUxV2M4bW9SSE1IclBQSzM1bTNHWTdMZ1gzMXctNlhtX3V3NWZRdzY4QUExdzZ6aWxxUTc3ajEteVRVeGFrRnN1YWlBXzF4N0g5NmstYzNmSnhqQVZiUElPZU9sc01pWUpCelBkNGxEa3Q0NEdSQkN2eGM1VHd6Y2hxTVBlTVlBdWxEb08zU0N1clJjXzdxa2VYN0hsM1Rs?oc=5",
-        "published": "Thu, 31 Dec 2026 17:35:00 GMT",
-        "observedAt": "2027-01-01T21:20:28.724Z",
+        "source": "CNBC",
+        "title": "Nike: Just buy it — for less, says Mike Khouw",
+        "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+        "published": "Thu, 31 Dec 2026 13:28:05 GMT",
+        "observedAt": "2027-01-02T02:43:23.965Z",
         "companyMatch": {
           "version": 1,
           "kind": "company-name",
-          "value": "meiwu technology"
+          "value": "nike"
         },
         "isNewsArticle": true
       },
@@ -7935,17 +7736,50 @@ window.SIGNALDESK_DATA = {
       "quarantinedNews": [],
       "excludedNewsSources": [],
       "currentCoverage": [
-        "Google News"
+        "ApeWisdom",
+        "CNBC"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "CNBC"
+      ],
       "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
+      "description": "Nike, Inc.  is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Nike%2C_Inc.",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 2,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 47.213242121109296
+      "signalScore": 47.43296094265974,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Nike, Inc."
     },
     {
       "ticker": "TP",
@@ -7954,7 +7788,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0002104296",
         "name": "Ticketplus Ltd.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -7997,16 +7831,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "TP $9.03, price -5.0%, volume 17.3x",
           "url": "https://finance.yahoo.com/quote/TP",
-          "published": "2027-01-01T21:21:05.067Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:32.650Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "7 social mentions on ApeWisdom (down from 7 a day ago)",
+          "title": "7 social mentions on ApeWisdom (up from 6 a day ago)",
           "url": "https://apewisdom.io/stocks/TP/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -8066,45 +7900,45 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 46.393420443960984
+      "signalScore": 47.24988536410365
     },
     {
-      "ticker": "XOM",
-      "name": "ExxonMobil Holdings Corp",
+      "ticker": "WTI",
+      "name": "W&T Offshore Inc",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0002115436",
-        "name": "ExxonMobil Holdings Corp",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0001288403",
+        "name": "W&T Offshore Inc",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Exxon Mobil Corp",
-        "ExxonMobil Holdings Corporation"
+        "W&amp;T Offshore",
+        "W&T Offshore, Inc."
       ],
       "mentions": 3,
       "aliases": [
-        "exxonmobil"
+        "w t offshore"
       ],
-      "lastPrice": 163.73,
-      "quoteAsOf": "2026-12-31T21:01:18.000Z",
+      "lastPrice": 2.85,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": 1.186578376104963,
-      "relativeVolume": 1.6774264838330277,
+      "priceMove": 2.8880873510594096,
+      "relativeVolume": 1.028334329464469,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 2,
-        "ApeWisdom": 1,
+        "StockTwits": 0,
+        "ApeWisdom": 3,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -8123,46 +7957,179 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "XOM $163.73, price +1.2%, volume 1.7x",
-          "url": "https://finance.yahoo.com/quote/XOM",
-          "published": "2027-01-01T21:21:07.534Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "WTI $2.85, price +2.9%, volume 1.0x",
+          "url": "https://finance.yahoo.com/quote/WTI",
+          "published": "2027-01-02T02:42:34.686Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "1 social mentions on ApeWisdom",
-          "url": "https://apewisdom.io/stocks/XOM/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on StockTwits (#19)",
-          "url": "https://stocktwits.com/symbol/XOM",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "title": "7 social mentions on ApeWisdom (up from 2 a day ago)",
+          "url": "https://apewisdom.io/stocks/WTI/",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "StockTwits",
         "ApeWisdom"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:01:18.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 1.186578376104963,
-      "rawRelativeVolume": 1.6774264838330277,
+      "rawPriceMove": 2.8880873510594096,
+      "rawRelativeVolume": 1.028334329464469,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 47.042316926866796
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon Com Inc",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001018724",
+        "name": "Amazon Com Inc",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Amazon",
+        "Amazon.com, Inc."
+      ],
+      "mentions": 11,
+      "aliases": [
+        "amazon com",
+        "amazon"
+      ],
+      "lastPrice": 270.02,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.669510139202778,
+      "relativeVolume": 0.6709918643757318,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "StockTwits",
+          "title": "$AMZN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+          "url": "https://stocktwits.com/SK77777/message/672795522",
+          "published": "2027-01-02T01:39:11Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMZN Amazon 2030 stock forecast: If AWS generates 57 cents of annual hosting sales per dollar of average net property, rather than the modeled 60.6 cents at planned productivity, total cloud revenue would be about $664B instead of nearly $",
+          "url": "https://stocktwits.com/BrokeStudentProblems/message/672796776",
+          "published": "2027-01-02T02:25:03Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMZN $GOOG Happy New Year to all of you here that follow or wish you did. 2027 will be amazing with our new tools on the new site \nEnjoy your night everyone!\nhttps://optionsplayers.com/community",
+          "url": "https://stocktwits.com/OptionsPlayers/message/672796764",
+          "published": "2027-01-02T02:24:37Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$AMZN $250 on Monday",
+          "url": "https://stocktwits.com/MountCapital/message/672794562",
+          "published": "2027-01-02T01:06:51Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$QQQ $djT knows the  valuations on $amzN $aapL meta $msfT are insane and need to contract.",
+          "url": "https://stocktwits.com/skiddy5/message/672791719",
+          "published": "2027-01-01T23:49:02Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "$DJT $TSLA $AMZN $NVDA trump is a wannabe dictator. It’s all on you MAGA.",
+          "url": "https://stocktwits.com/NunzioKnows/message/672790828",
+          "published": "2027-01-01T23:19:59Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -0.669510139202778,
+      "rawRelativeVolume": 0.6709918643757318,
+      "sentiment": -0.02727272727272727,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": {
+        "source": "StockTwits",
+        "title": "$AMZN into Monday: oil spike risk after US and Israel strikes on Iran. 1 year view.",
+        "url": "https://stocktwits.com/SK77777/message/672795522",
+        "published": "2027-01-02T01:39:11Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
+      },
       "marketCap": null,
       "capTier": null,
       "marketCapState": "unavailable",
@@ -8176,51 +8143,45 @@ window.SIGNALDESK_DATA = {
       ],
       "previousCoverage": [],
       "momentum": null,
-      "description": "ExxonMobil Holdings Corporation is an American multinational oil and gas corporation headquartered in Spring, Texas, a suburb of Houston.  Founded as the largest direct successor of John D.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/ExxonMobil",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": null,
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 45.52149175934148,
-      "sector": "Energy Minerals",
-      "industry": "Integrated Oil",
-      "profileIdentityVersion": 3,
-      "profileTitle": "ExxonMobil"
+      "signalScore": 46.486436390302096
     },
     {
-      "ticker": "OTLK",
-      "name": "Outlook Therapeutics, Inc.",
+      "ticker": "IT",
+      "name": "Gartner Inc",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001649989",
-        "name": "Outlook Therapeutics, Inc.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0000749251",
+        "name": "Gartner Inc",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Outlook Therapeutics"
+        "Gartner",
+        "Gartner, Inc."
       ],
-      "mentions": 13,
+      "mentions": 11,
       "aliases": [
-        "outlook therapeutics",
-        "outlook"
+        "gartner"
       ],
-      "lastPrice": 0.3805,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "lastPrice": 175.83,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": null,
-      "relativeVolume": null,
+      "priceMove": -1.0746064105627062,
+      "relativeVolume": 0.4241997934133065,
       "marketMetricsVersion": 2,
-      "marketQuality": [
-        "No current market observation"
-      ],
+      "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 1,
+        "ApeWisdom": 3,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -8228,85 +8189,88 @@ window.SIGNALDESK_DATA = {
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
-        "CNBC": 4,
+        "CNBC": 0,
         "MarketWatch": 0,
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
         "FINRA Short Volume": 0,
-        "Price/Volume": 0
+        "Price/Volume": 1
       },
       "latest": [
         {
           "source": "StockTwits",
-          "title": "$OTLK  I think a partnership deserves serious attention in OTLK&#39;s investment thesis because management itself has identified partnerships and licensing as potential funding sources. A buyout is possible, but there is currently no verifi",
-          "url": "https://stocktwits.com/Stockholderq/message/672783630",
-          "published": "2027-01-01T17:42:24Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IT rose 2.33% on Thursday, December 24, 2026, closing at $175.25. Gartner sells research to corporate tech buyers, and CDW rose 1.73% in the same session. \n \nThe card shows whether the price sits above, inside or below a fair value range b",
+          "url": "https://stocktwits.com/Techdamentals/message/672447593",
+          "published": "2026-12-27T00:59:20Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$OTLK 找到一個與你昨天擔心的德國 Avastin 分裝問題直接相關的判例。 \n \n柏林法院在 2024 年 4 月 23 日（91 O 45/22）已裁定，涉案藥局不能在沒有具名病人處方的情況下預先分裝眼用 Avastin，供診所作為備用庫存。但依個別處方分裝的方式仍原則上可行。 \n \n這顯示 LYTENAVA 的潛在優勢不只是保險給付，也包括診所備藥的便利性及合規性。今天生效的新法值得繼續追蹤，但尚不能說德國已全面禁止 Avastin。 \n \n我會把此判例納入第 71",
-          "url": "https://stocktwits.com/AnalystLLM/message/672787493",
-          "published": "2027-01-01T20:51:58Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "Dark pool check on $IT: what traded off the exchanges this session. That came on a day the stock dropped hard, so the question is whether big holders were buying the dip or heading for the exit. \n \nLook up any stock&#39;s options flow and d",
+          "url": "https://stocktwits.com/GTA_Terminal/message/668485362",
+          "published": "2026-11-07T11:52:55Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$OTLK",
-          "url": "https://stocktwits.com/IniG/message/672785876",
-          "published": "2027-01-01T19:28:27Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IT $NTSK",
+          "url": "https://stocktwits.com/Properlot/message/672693398",
+          "published": "2026-12-31T00:43:33Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$OTLK",
-          "url": "https://stocktwits.com/IniG/message/672785778",
-          "published": "2027-01-01T19:23:38Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$IT is back near the neckline of a head and shoulders that has been building since mid-September. \n \nThe head topped out at 237.54 on Nov 2. The right shoulder only made it to 196 on Dec 7. The neckline sits at 170.41, and there hasn&#39;t ",
+          "url": "https://stocktwits.com/TRADEandTICKER/message/671670473",
+          "published": "2026-12-15T16:19:42Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$OTLK caresource Nevada allows Lytenava without steptherapy(check out link). Needs prior authorization but as I understand it, it will be allowed when prescribed. For comparison\n\nFor comparison (see picture), vabysmo requires prior attempt ",
-          "url": "https://stocktwits.com/HarveySpecter20/message/672785640",
-          "published": "2027-01-01T19:16:23Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "$Copper and industrial metals show strong potential, why $IT Sector is worth watching closely.\n\nWatch Now:\nhttps://www.instagram.com/reel/DghvE0jtyUJ/?cnvx=ajJzcHhvMnF3ZDBt",
+          "url": "https://stocktwits.com/kyalashish/message/670794520",
+          "published": "2026-12-04T13:45:53Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "$OTLK \n\n2027❗️\nSame idiots, same recycled FUD, same A-celebrated lack of brain cells 🚫 Blocked",
-          "url": "https://stocktwits.com/Tom2772/message/672783512",
-          "published": "2027-01-01T17:37:35Z",
-          "observedAt": "2027-01-01T21:22:46.372Z",
+          "title": "The most recent Buybacks + Momentum signal on $IT triggered on 2026-12-02. The expected return for the selected horizon is +5.78% with a historical profit probability of +57.99%. Learn more: https://axlfi.com/factors/stock/IT/fund_buyback_m",
+          "url": "https://stocktwits.com/AXLFI_HQ/message/670638010",
+          "published": "2026-12-03T01:18:10Z",
+          "observedAt": "2027-01-02T02:44:22.081Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
         "ApeWisdom",
-        "CNBC",
         "StockTwits"
       ],
-      "sentiment": 0.023076923076923075,
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:02.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.0746064105627062,
+      "rawRelativeVolume": 0.4241997934133065,
+      "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": {
-        "source": "CNBC",
-        "title": "Energy investing outlook for 2027: Four themes to watch",
-        "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-        "published": "Thu, 31 Dec 2026 17:02:05 GMT",
-        "observedAt": "2027-01-01T21:21:54.149Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "company-name",
-          "value": "outlook"
-        },
-        "isNewsArticle": true
+        "source": "StockTwits",
+        "title": "$IT rose 2.33% on Thursday, December 24, 2026, closing at $175.25. Gartner sells research to corporate tech buyers, and CDW rose 1.73% in the same session. \n \nThe card shows whether the price sits above, inside or below a fair value range b",
+        "url": "https://stocktwits.com/Techdamentals/message/672447593",
+        "published": "2026-12-27T00:59:20Z",
+        "observedAt": "2027-01-02T02:44:22.081Z",
+        "companyMatch": null,
+        "isNewsArticle": false
       },
       "marketCap": null,
       "capTier": null,
@@ -8317,49 +8281,19 @@ window.SIGNALDESK_DATA = {
       "excludedNewsSources": [],
       "currentCoverage": [
         "StockTwits",
-        "ApeWisdom",
-        "CNBC"
+        "ApeWisdom"
       ],
-      "previousCoverage": [
-        "StockTwits",
-        "ApeWisdom",
-        "Google News",
-        "CNBC"
-      ],
+      "previousCoverage": [],
       "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 3,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 4,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
+      "description": "Gartner, Inc.  is an American research and advisory firm focusing on business and technology topics.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Gartner",
+      "previousSources": null,
       "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
+      "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 45.49155130744316
+      "signalScore": 45.949386998222096,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Gartner"
     },
     {
       "ticker": "MSTR",
@@ -8368,7 +8302,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0001050446",
         "name": "Strategy Inc",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -8409,16 +8343,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "MSTR $64.10, price +2.7%, volume 1.1x",
           "url": "https://finance.yahoo.com/quote/MSTR",
-          "published": "2027-01-01T21:21:16.789Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:43.640Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "4 social mentions on ApeWisdom (down from 11 a day ago)",
+          "title": "4 social mentions on ApeWisdom (down from 7 a day ago)",
           "url": "https://apewisdom.io/stocks/MSTR/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
@@ -8426,7 +8360,7 @@ window.SIGNALDESK_DATA = {
           "title": "MSTR FINRA short volume 30% of reported volume (4,813,592.515 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -8466,7 +8400,7 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 0,
-        "ApeWisdom": 3,
+        "ApeWisdom": 2,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -8486,13 +8420,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 44.212534893389005,
+      "signalScore": 45.02873867410637,
       "profileIdentityVersion": 3,
       "profileTitle": "Strategy&"
     },
@@ -8542,15 +8476,15 @@ window.SIGNALDESK_DATA = {
           "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
           "url": "https://boards.4chan.org/biz/thread/63113902",
           "published": "2026-12-31T08:21:33.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "Price/Volume",
           "title": "HF $21.51, price unverified, volume 0.6x",
           "url": "https://finance.yahoo.com/quote/HF",
-          "published": "2027-01-01T21:20:45.460Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:16.188Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
@@ -8558,7 +8492,7 @@ window.SIGNALDESK_DATA = {
           "title": "$HF\nCurrent Stock Price: $21.42",
           "url": "https://stocktwits.com/BillionerOfKing/message/644520089",
           "published": "2026-02-10T00:58:03Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -8566,7 +8500,7 @@ window.SIGNALDESK_DATA = {
           "title": "$HF Capital flows appear selective and reward repeatability; organic growth must prove sustainable without incentives — clear evidence of repeatability would change the narrative. Only demonstrated reliability will sustain upside potential.",
           "url": "https://stocktwits.com/PlanimeterPulse/message/640225003",
           "published": "2025-12-27T12:30:57Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -8574,7 +8508,7 @@ window.SIGNALDESK_DATA = {
           "title": "$KRE $WAL $ZION $HF $FLG Regional banks are screwed. Rates are not coming down ANYTIME soon.",
           "url": "https://stocktwits.com/9owls/message/561910901",
           "published": "2024-02-16T13:42:07Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         },
         {
@@ -8582,7 +8516,7 @@ window.SIGNALDESK_DATA = {
           "title": "$HF: The long and short term trends are both positive. This is looking good!\n\nhttps://www.chartmill.com/stock/quote/HF/technical-analysis?key=ef4c6956-d930-4f60-9ed5-d8cc2fa43a61&amp;utm_source=TA&amp;utm_medium=stocktwits&amp;utm_campaign=",
           "url": "https://stocktwits.com/ChartMill/message/545866281",
           "published": "2023-09-27T01:20:00Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "observedAt": "2027-01-02T02:44:22.080Z",
           "companyMatch": null
         }
       ],
@@ -8607,7 +8541,7 @@ window.SIGNALDESK_DATA = {
         "title": "/GME/ - Freezeezy Peak Tree Edition >Basic Information >gme.cac site redacted due to aids https://finra-markets.morningstar.c om/MarketData/EquityOptions/detail. jsp?query=14%3A0P000002CH https://gmetimeline.com (up to 2021) >Daily reminder",
         "url": "https://boards.4chan.org/biz/thread/63113902",
         "published": "2026-12-31T08:21:33.000Z",
-        "observedAt": "2027-01-01T21:22:46.370Z",
+        "observedAt": "2027-01-02T02:44:22.079Z",
         "companyMatch": null,
         "isNewsArticle": false
       },
@@ -8635,7 +8569,7 @@ window.SIGNALDESK_DATA = {
         "StockTwits": 8,
         "ApeWisdom": 0,
         "Hacker News": 0,
-        "4chan": 4,
+        "4chan": 5,
         "GDELT News": 0,
         "Google News": 0,
         "Bing News": 0,
@@ -8653,141 +8587,44 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 43.91634658341984
+      "signalScore": 44.727082457377634
     },
     {
-      "ticker": "FBTC",
-      "name": "Fidelity Wise Origin Bitcoin Fund",
+      "ticker": "EXK",
+      "name": "Endeavour Silver Corp",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001852317",
-        "name": "Fidelity Wise Origin Bitcoin Fund",
-        "observedAt": "2027-01-01T21:22:46.451Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [],
-      "mentions": 3,
-      "aliases": [
-        "fidelity wise origin bitcoin fund",
-        "fidelity"
-      ],
-      "lastPrice": 42.78,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": 1.978544033290719,
-      "relativeVolume": 0.6463901199137286,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 3,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "FBTC $42.78, price +2.0%, volume 0.6x",
-          "url": "https://finance.yahoo.com/quote/FBTC",
-          "published": "2027-01-01T21:21:01.082Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on StockTwits (#15)",
-          "url": "https://stocktwits.com/symbol/FBTC",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": 1.978544033290719,
-      "rawRelativeVolume": 0.6463901199137286,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 40.015994192500735,
-      "sector": "Miscellaneous",
-      "industry": "Investment Trusts Or Mutual Funds"
-    },
-    {
-      "ticker": "ROOT",
-      "name": "Root, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001788882",
-        "name": "Root, Inc.",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0001277866",
+        "name": "Endeavour Silver Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Root Inc"
+        "Endeavour Silver Corp."
       ],
-      "mentions": 4,
-      "aliases": [],
-      "lastPrice": 36.81,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "mentions": 2,
+      "aliases": [
+        "endeavour silver",
+        "endeavour"
+      ],
+      "lastPrice": 8.08,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": 0.8769479496133936,
-      "relativeVolume": 0.8415992210795351,
+      "priceMove": 2.1491802258821746,
+      "relativeVolume": 1.0628038633074912,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 4,
+        "StockTwits": 2,
         "ApeWisdom": 0,
         "Hacker News": 0,
         "4chan": 0,
@@ -8801,24 +8638,32 @@ window.SIGNALDESK_DATA = {
         "Press Releases": 0,
         "Financial Media": 0,
         "Nasdaq": 0,
-        "FINRA Short Volume": 0,
+        "FINRA Short Volume": 1,
         "Price/Volume": 1
       },
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "ROOT $36.81, price +0.9%, volume 0.8x",
-          "url": "https://finance.yahoo.com/quote/ROOT",
-          "published": "2027-01-01T21:20:58.265Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "EXK $8.08, price +2.1%, volume 1.1x",
+          "url": "https://finance.yahoo.com/quote/EXK",
+          "published": "2027-01-02T02:42:39.616Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Trending on StockTwits (#10)",
-          "url": "https://stocktwits.com/symbol/ROOT",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "title": "Trending on StockTwits (#20)",
+          "url": "https://stocktwits.com/symbol/EXK",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        },
+        {
+          "source": "FINRA Short Volume",
+          "title": "EXK FINRA short volume 52% of reported volume (2,826,096.274 shares)",
+          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+          "published": "2026-12-31T22:00:00.000Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -8827,13 +8672,13 @@ window.SIGNALDESK_DATA = {
         "StockTwits"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 0.8769479496133936,
-      "rawRelativeVolume": 0.8415992210795351,
+      "rawPriceMove": 2.1491802258821746,
+      "rawRelativeVolume": 1.0628038633074912,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
@@ -8850,36 +8695,139 @@ window.SIGNALDESK_DATA = {
       ],
       "previousCoverage": [],
       "momentum": null,
-      "description": "Root Insurance Company is an online car insurance company operating in the United States.",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Root%2C_Inc.",
+      "description": null,
+      "descriptionUrl": null,
       "previousSources": null,
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 39.62768780914263,
-      "sector": "Finance",
-      "industry": "Insurance Brokers Or Services",
-      "profileIdentityVersion": 3,
-      "profileTitle": "Root, Inc."
+      "signalScore": 42.659488710035106,
+      "sector": "Non Energy Minerals",
+      "industry": "Precious Metals"
     },
     {
-      "ticker": "TLT",
-      "name": "TLT",
-      "issuerIdentity": null,
-      "providerNames": [],
+      "ticker": "FOX",
+      "name": "Fox Corp",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001754301",
+        "name": "Fox Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Fox Corporation"
+      ],
+      "mentions": 1,
+      "aliases": [],
+      "lastPrice": 65.56,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -1.071369668072386,
+      "relativeVolume": 2.566360917833671,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "FOX $65.56, price -1.1%, volume 2.6x",
+          "url": "https://finance.yahoo.com/quote/FOX",
+          "published": "2027-01-02T02:43:09.261Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "1 social mentions on ApeWisdom",
+          "url": "https://apewisdom.io/stocks/FOX/",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.071369668072386,
+      "rawRelativeVolume": 2.566360917833671,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "Fox Corporation, commonly known as Fox Corp or Fox, is an American multinational mass media company headquartered at 1211 Avenue of the Americas in Midtown Manhattan with offices also in Burbank, California.  Named after William Fox and incorporated in Delaware, it was formed as…",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Fox_Corporation",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 41.02999939991764,
+      "profileIdentityVersion": 3,
+      "profileTitle": "Fox Corporation"
+    },
+    {
+      "ticker": "BB",
+      "name": "BLACKBERRY Ltd",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001070235",
+        "name": "BLACKBERRY Ltd",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "BlackBerry",
+        "BlackBerry Limited"
+      ],
       "mentions": 2,
       "aliases": [
-        "tlt",
-        "blackrock institutional trust company n.a. - btc ishares 20+ year trea",
-        "ishares 20 year treasury bond etf",
-        "ishares"
+        "blackberry"
       ],
-      "lastPrice": 77.79,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "lastPrice": 14.34,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -1.743082229205628,
-      "relativeVolume": 1.7814214743476464,
+      "instrumentType": "EQUITY",
+      "priceMove": -0.8298757802932211,
+      "relativeVolume": 1.8584975199700566,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
@@ -8905,26 +8853,26 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "TLT $77.79, price -1.7%, volume 1.8x",
-          "url": "https://finance.yahoo.com/quote/TLT",
-          "published": "2027-01-01T21:21:20.783Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "BB $14.34, price -0.8%, volume 1.9x",
+          "url": "https://finance.yahoo.com/quote/BB",
+          "published": "2027-01-02T02:42:36.811Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "3 social mentions on ApeWisdom (down from 20 a day ago)",
-          "url": "https://apewisdom.io/stocks/TLT/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "title": "3 social mentions on ApeWisdom (down from 7 a day ago)",
+          "url": "https://apewisdom.io/stocks/BB/",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
           "source": "FINRA Short Volume",
-          "title": "TLT FINRA short volume 38% of reported volume (7,496,577.5 shares)",
+          "title": "BB FINRA short volume 62% of reported volume (10,153,927.963 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
@@ -8933,21 +8881,21 @@ window.SIGNALDESK_DATA = {
         "ApeWisdom"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.743082229205628,
-      "rawRelativeVolume": 1.7814214743476464,
+      "rawPriceMove": -0.8298757802932211,
+      "rawRelativeVolume": 1.8584975199700566,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
       "topHeadline": null,
       "marketCap": null,
       "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
       "unverifiedMarketCap": null,
       "quarantinedNews": [],
       "excludedNewsSources": [],
@@ -8955,20 +8903,23 @@ window.SIGNALDESK_DATA = {
         "ApeWisdom"
       ],
       "previousCoverage": [
-        "ApeWisdom"
+        "StockTwits",
+        "ApeWisdom",
+        "Hacker News",
+        "Google News"
       ],
       "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
+      "description": "BlackBerry Limited, formerly Research In Motion (RIM), is a Canadian software company specializing in secure communications and the Internet of Things (IoT).  Founded in 1984, it was known for developing the BlackBerry brand of wireless mobile devices from 1999 to 2016.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/BlackBerry_Limited",
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 4,
-        "Hacker News": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 2,
+        "Hacker News": 11,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 0,
+        "Google News": 3,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -8984,13 +8935,15 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 39.259724869254136
+      "signalScore": 40.5636914452677,
+      "profileIdentityVersion": 3,
+      "profileTitle": "BlackBerry Limited"
     },
     {
       "ticker": "CVX",
@@ -8999,7 +8952,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000093410",
         "name": "Chevron Corp",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -9043,16 +8996,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "CVX $215.87, price +1.3%, volume 1.7x",
           "url": "https://finance.yahoo.com/quote/CVX",
-          "published": "2027-01-01T21:21:34.978Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:43:01.271Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
           "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
           "url": "https://apewisdom.io/stocks/CVX/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -9082,41 +9035,201 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
       "momentum": null,
       "description": "Chevron Corporation is an American multinational energy corporation predominantly specializing in oil and gas.  As the second-largest direct descendant of Standard Oil, and originally known as the Standard Oil Company of California, it is active in more than 180 countries.",
       "descriptionUrl": "https://en.wikipedia.org/wiki/Chevron_Corporation",
-      "previousSources": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 39.05841367722005,
+      "signalScore": 39.77946767217968,
       "profileIdentityVersion": 3,
       "profileTitle": "Chevron Corporation"
     },
     {
-      "ticker": "OMER",
-      "name": "Omeros Corp",
+      "ticker": "XOM",
+      "name": "ExxonMobil Holdings Corp",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001285819",
-        "name": "Omeros Corp",
-        "observedAt": "2027-01-01T21:22:46.451Z",
+        "cik": "0002115436",
+        "name": "ExxonMobil Holdings Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Omeros Corporation"
+        "Exxon Mobil",
+        "ExxonMobil Holdings Corporation"
+      ],
+      "mentions": 1,
+      "aliases": [
+        "exxonmobil"
+      ],
+      "lastPrice": 163.73,
+      "quoteAsOf": "2026-12-31T21:01:18.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 1.186578376104963,
+      "relativeVolume": 1.6774264838330277,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "XOM $163.73, price +1.2%, volume 1.7x",
+          "url": "https://finance.yahoo.com/quote/XOM",
+          "published": "2027-01-02T02:43:13.700Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "1 social mentions on ApeWisdom",
+          "url": "https://apewisdom.io/stocks/XOM/",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:01:18.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 1.186578376104963,
+      "rawRelativeVolume": 1.6774264838330277,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom"
+      ],
+      "momentum": null,
+      "description": "ExxonMobil Holdings Corporation is an American multinational oil and gas corporation headquartered in Spring, Texas, a suburb of Houston.  Founded as the largest direct successor of John D.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/ExxonMobil",
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 2,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 39.30701778111754,
+      "profileIdentityVersion": 3,
+      "profileTitle": "ExxonMobil"
+    },
+    {
+      "ticker": "GBTC",
+      "name": "Grayscale Bitcoin Trust ETF",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001588489",
+        "name": "Grayscale Bitcoin Trust ETF",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Grayscale Bitcoin Trust"
       ],
       "mentions": 2,
       "aliases": [
-        "omeros"
+        "grayscale bitcoin trust etf",
+        "grayscale"
       ],
-      "lastPrice": 15.72,
+      "lastPrice": 37.88,
       "quoteAsOf": "2026-12-31T21:00:00.000Z",
       "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": 1.2886568062971948,
-      "relativeVolume": 1.1972123166446964,
+      "instrumentType": "ETF",
+      "priceMove": 2.047416729482787,
+      "relativeVolume": 0.7398599514094456,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
@@ -9142,18 +9255,18 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "OMER $15.72, price +1.3%, volume 1.2x",
-          "url": "https://finance.yahoo.com/quote/OMER",
-          "published": "2027-01-01T21:21:18.359Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "GBTC $37.88, price +2.0%, volume 0.7x",
+          "url": "https://finance.yahoo.com/quote/GBTC",
+          "published": "2027-01-02T02:42:40.016Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "StockTwits",
-          "title": "Trending on StockTwits (#22)",
-          "url": "https://stocktwits.com/symbol/OMER",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "title": "Trending on StockTwits (#19)",
+          "url": "https://stocktwits.com/symbol/GBTC",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -9167,8 +9280,474 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": 1.2886568062971948,
-      "rawRelativeVolume": 1.1972123166446964,
+      "rawPriceMove": 2.047416729482787,
+      "rawRelativeVolume": 0.7398599514094456,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [
+        "StockTwits"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 12,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 39.01537945082788,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
+    },
+    {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings Ltd.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001513761",
+        "name": "Norwegian Cruise Line Holdings Ltd.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Norwegian Cruise Line Holdings Ltd"
+      ],
+      "mentions": 3,
+      "aliases": [
+        "norwegian cruise line",
+        "norwegian"
+      ],
+      "lastPrice": 17.06,
+      "quoteAsOf": "2026-12-31T21:00:03.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -5.063991920568545,
+      "relativeVolume": 1.187070431029042,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 3,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "NCLH $17.06, price -5.1%, volume 1.2x",
+          "url": "https://finance.yahoo.com/quote/NCLH",
+          "published": "2027-01-02T02:42:30.648Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#12)",
+          "url": "https://stocktwits.com/symbol/NCLH",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        },
+        {
+          "source": "FINRA Short Volume",
+          "title": "NCLH FINRA short volume 76% of reported volume (6,108,169.928 shares)",
+          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+          "published": "2026-12-31T22:00:00.000Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:03.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -5.063991920568545,
+      "rawRelativeVolume": 1.187070431029042,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": "Norwegian Cruise Line Holdings Ltd.  (NCLH) is a holding company that is based in the United States and domiciled in Bermuda.",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Norwegian_Cruise_Line_Holdings",
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 38.21869195871215,
+      "sector": "Consumer Services",
+      "industry": "Hotels Or Resorts Or Cruiselines",
+      "profileIdentityVersion": 3,
+      "profileTitle": "Norwegian Cruise Line Holdings"
+    },
+    {
+      "ticker": "TLH",
+      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr",
+      "issuerIdentity": null,
+      "providerNames": [],
+      "mentions": 2,
+      "aliases": [
+        "tlh",
+        "blackrock institutional trust company n.a. - btc ishares 10-20 year tr",
+        "ishares 10 20 year treasury bond etf",
+        "ishares"
+      ],
+      "lastPrice": 92.5,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": -1.417459027070489,
+      "relativeVolume": 1.6410314226352494,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "TLH $92.50, price -1.4%, volume 1.6x",
+          "url": "https://finance.yahoo.com/quote/TLH",
+          "published": "2027-01-02T02:42:47.633Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "3 social mentions on ApeWisdom (up from 1 a day ago)",
+          "url": "https://apewisdom.io/stocks/TLH/",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -1.417459027070489,
+      "rawRelativeVolume": 1.6410314226352494,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 38.094562852116425
+    },
+    {
+      "ticker": "ETH",
+      "name": "Grayscale Ethereum Staking Mini ETF",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0002020455",
+        "name": "Grayscale Ethereum Staking Mini ETF",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Grayscale Ethereum Mini Trust",
+        "Grayscale Ethereum Mini Trust ETF"
+      ],
+      "mentions": 1,
+      "aliases": [
+        "grayscale ethereum staking mini etf",
+        "grayscale"
+      ],
+      "lastPrice": 15.14,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": 1.815737165560627,
+      "relativeVolume": 1.1917626058725577,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 1,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "ETH $15.14, price +1.8%, volume 1.2x",
+          "url": "https://finance.yahoo.com/quote/ETH",
+          "published": "2027-01-02T02:43:07.528Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#30)",
+          "url": "https://stocktwits.com/symbol/ETH",
+          "published": "2027-01-02T02:41:34.281Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 1.815737165560627,
+      "rawRelativeVolume": 1.1917626058725577,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 38.02138512451243,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
+    },
+    {
+      "ticker": "ALOY",
+      "name": "Realloys Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001567900",
+        "name": "Realloys Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "REalloys Inc."
+      ],
+      "mentions": 1,
+      "aliases": [
+        "realloys"
+      ],
+      "lastPrice": 5.22,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 2.152639209618634,
+      "relativeVolume": 0.9591015649749731,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 1,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "ALOY $5.22, price +2.2%, volume 1.0x",
+          "url": "https://finance.yahoo.com/quote/ALOY",
+          "published": "2027-01-02T02:42:51.627Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#29)",
+          "url": "https://stocktwits.com/symbol/ALOY",
+          "published": "2027-01-02T02:41:34.281Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 2.152639209618634,
+      "rawRelativeVolume": 0.9591015649749731,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
@@ -9191,16 +9770,355 @@ window.SIGNALDESK_DATA = {
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 38.883486737777105,
+      "signalScore": 37.538872066759396,
+      "sector": "Non Energy Minerals",
+      "industry": "Other Metals Or Minerals"
+    },
+    {
+      "ticker": "TGTX",
+      "name": "Tg Therapeutics, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001001316",
+        "name": "Tg Therapeutics, Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "TG Therapeutics Inc",
+        "TG Therapeutics, Inc."
+      ],
+      "mentions": 2,
+      "aliases": [
+        "tg therapeutics"
+      ],
+      "lastPrice": 65.01,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 1.8486575827908247,
+      "relativeVolume": 0.5587649151131404,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 2,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "TGTX $65.01, price +1.8%, volume 0.6x",
+          "url": "https://finance.yahoo.com/quote/TGTX",
+          "published": "2027-01-02T02:42:47.221Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#17)",
+          "url": "https://stocktwits.com/symbol/TGTX",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "StockTwits"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:01.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 1.8486575827908247,
+      "rawRelativeVolume": 0.5587649151131404,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 36.90772298373395,
       "sector": "Health Technology",
       "industry": "Pharmaceuticals Major"
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001181412",
+        "name": "Space Exploration Technologies Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "SpaceX",
+        "Space Exploration Technologies Corp."
+      ],
+      "mentions": 3,
+      "aliases": [
+        "space exploration technologies"
+      ],
+      "lastPrice": 152.34,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 0.8874172185430407,
+      "relativeVolume": 0.5016132617185555,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "SPCX $152.34, price +0.9%, volume 0.5x",
+          "url": "https://finance.yahoo.com/quote/SPCX",
+          "published": "2027-01-02T02:42:32.257Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "11 social mentions on ApeWisdom (down from 19 a day ago)",
+          "url": "https://apewisdom.io/stocks/SPCX/",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        },
+        {
+          "source": "FINRA Short Volume",
+          "title": "SPCX FINRA short volume 60% of reported volume (15,885,956.107 shares)",
+          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+          "published": "2026-12-31T22:00:00.000Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.8874172185430407,
+      "rawRelativeVolume": 0.5016132617185555,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [
+        "StockTwits",
+        "ApeWisdom",
+        "Google News"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 8,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 3,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 36.40204653534704
+    },
+    {
+      "ticker": "CIA",
+      "name": "Citizens, Inc.",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000024090",
+        "name": "Citizens, Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Citizens Inc"
+      ],
+      "mentions": 2,
+      "aliases": [
+        "citizens"
+      ],
+      "lastPrice": 2.88,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -2.040818233084818,
+      "relativeVolume": 1.4059841474042412,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "CIA $2.88, price -2.0%, volume 1.4x",
+          "url": "https://finance.yahoo.com/quote/CIA",
+          "published": "2027-01-02T02:42:38.413Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "4 social mentions on ApeWisdom",
+          "url": "https://apewisdom.io/stocks/CIA/",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:02.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -2.040818233084818,
+      "rawRelativeVolume": 1.4059841474042412,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 36.32827495052965
     },
     {
       "ticker": "VTI",
       "name": "Vanguard Total Stock Market ETF",
       "issuerIdentity": null,
       "providerNames": [],
-      "mentions": 3,
+      "mentions": 2,
       "aliases": [
         "vti",
         "vanguard total stock market etf",
@@ -9219,7 +10137,7 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 0,
-        "ApeWisdom": 3,
+        "ApeWisdom": 2,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -9240,16 +10158,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "VTI $356.39, price -0.9%, volume 1.4x",
           "url": "https://finance.yahoo.com/quote/VTI",
-          "published": "2027-01-01T21:21:06.283Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:48.433Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "7 social mentions on ApeWisdom (up from 2 a day ago)",
+          "title": "5 social mentions on ApeWisdom (down from 6 a day ago)",
           "url": "https://apewisdom.io/stocks/VTI/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -9309,802 +10227,38 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 38.03631933677813
+      "signalScore": 36.03799331542014
     },
     {
-      "ticker": "TLH",
-      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 2,
-      "aliases": [
-        "tlh",
-        "blackrock institutional trust company n.a. - btc ishares 10-20 year tr",
-        "ishares 10 20 year treasury bond etf",
-        "ishares"
-      ],
-      "lastPrice": 92.5,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -1.417459027070489,
-      "relativeVolume": 1.6410314226352494,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "TLH $92.50, price -1.4%, volume 1.6x",
-          "url": "https://finance.yahoo.com/quote/TLH",
-          "published": "2027-01-01T21:21:20.378Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "3 social mentions on ApeWisdom (up from 1 a day ago)",
-          "url": "https://apewisdom.io/stocks/TLH/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.417459027070489,
-      "rawRelativeVolume": 1.6410314226352494,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 37.404049923257666
-    },
-    {
-      "ticker": "AGNC",
-      "name": "AGNC Investment Corp.",
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0001423689",
-        "name": "AGNC Investment Corp.",
-        "observedAt": "2027-01-01T21:22:46.452Z",
+        "cik": "0001321655",
+        "name": "Palantir Technologies Inc.",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "AGNC Investment Corp"
+        "Palantir"
       ],
       "mentions": 3,
       "aliases": [
-        "agnc investment",
-        "agnc"
+        "palantir technologies",
+        "palantir"
       ],
-      "lastPrice": 7.89,
+      "lastPrice": 210.54,
       "quoteAsOf": "2026-12-31T21:00:01.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -1.375000000000004,
-      "relativeVolume": 1.1438819410589014,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 3,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "AGNC $7.89, price -1.4%, volume 1.1x",
-          "url": "https://finance.yahoo.com/quote/AGNC",
-          "published": "2027-01-01T21:20:59.485Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on StockTwits (#11)",
-          "url": "https://stocktwits.com/symbol/AGNC",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "FINRA Short Volume",
-          "title": "AGNC FINRA short volume 34% of reported volume (4,888,650.205 shares)",
-          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
-          "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.375000000000004,
-      "rawRelativeVolume": 1.1438819410589014,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 37.20726728767945,
-      "sector": "Finance",
-      "industry": "Real Estate Investment Trusts"
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001046179",
-        "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "TSMC",
-        "Taiwan Semiconductor Manufacturing Company Limited"
-      ],
-      "mentions": 4,
-      "aliases": [
-        "taiwan semiconductor manufacturing",
-        "taiwan"
-      ],
-      "lastPrice": 339.09,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.6708081463642324,
-      "relativeVolume": 0.6188155022792307,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 2,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "CNBC",
-          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "published": "Thu, 31 Dec 2026 17:03:21 GMT",
-          "observedAt": "2027-01-01T21:21:54.136Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "taiwan"
-          }
-        },
-        {
-          "source": "Price/Volume",
-          "title": "TSM $339.09, price -0.7%, volume 0.6x",
-          "url": "https://finance.yahoo.com/quote/TSM",
-          "published": "2027-01-01T21:21:21.591Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "5 social mentions on ApeWisdom (up from 4 a day ago)",
-          "url": "https://apewisdom.io/stocks/TSM/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "CNBC"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:02.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.6708081463642324,
-      "rawRelativeVolume": 0.6188155022792307,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": {
-        "source": "CNBC",
-        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "published": "Thu, 31 Dec 2026 17:03:21 GMT",
-        "observedAt": "2027-01-01T21:21:54.136Z",
-        "companyMatch": {
-          "version": 1,
-          "kind": "company-name",
-          "value": "taiwan"
-        },
-        "isNewsArticle": true
-      },
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom",
-        "CNBC"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 35.568488963689894
-    },
-    {
-      "ticker": "UAL",
-      "name": "United Airlines Holdings, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0000100517",
-        "name": "United Airlines Holdings, Inc.",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "United Airlines Holdings Inc"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "united airlines"
-      ],
-      "lastPrice": 105.31,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -4.211390156984818,
-      "relativeVolume": 0.9964176991150443,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 3,
-        "ApeWisdom": 0,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "UAL $105.31, price -4.2%, volume 1.0x",
-          "url": "https://finance.yahoo.com/quote/UAL",
-          "published": "2027-01-01T21:21:05.490Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on StockTwits (#13)",
-          "url": "https://stocktwits.com/symbol/UAL",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -4.211390156984818,
-      "rawRelativeVolume": 0.9964176991150443,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 35.299396171182785,
-      "sector": "Transportation",
-      "industry": "Airlines"
-    },
-    {
-      "ticker": "QMCO",
-      "name": "Quantum Corp /De/",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0000709283",
-        "name": "Quantum Corp /De/",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Quantum",
-        "Quantum Corporation"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "quantum de",
-        "quantum"
-      ],
-      "lastPrice": 22.85,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.47909010827027476,
-      "relativeVolume": 0.870585642946637,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
-        "4chan": 2,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "4chan",
-          "title": "everyone laugh at these larpers no one believes NSA or government bitcoin literally went up after their quantum fud",
-          "url": "https://boards.4chan.org/biz/thread/63113683",
-          "published": "2026-12-31T04:36:09.000Z",
-          "observedAt": "2027-01-01T21:19:55.665Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "quantum"
-          }
-        },
-        {
-          "source": "4chan",
-          "title": "NSA releases follow up statement https://www.nsa.gov/Press-Room/Pres s-Releases-Statements/Press-Release -View/Article/4687735/usg-follow-up -joint-statement-on-post-quantum-cr yptography/ My own interpretation of what they mean. Weaker ECC",
-          "url": "https://boards.4chan.org/biz/thread/63112999",
-          "published": "2026-12-30T23:04:36.000Z",
-          "observedAt": "2027-01-01T21:19:55.077Z",
-          "companyMatch": {
-            "version": 1,
-            "kind": "company-name",
-            "value": "quantum"
-          }
-        },
-        {
-          "source": "Price/Volume",
-          "title": "QMCO $22.85, price -0.5%, volume 0.9x",
-          "url": "https://finance.yahoo.com/quote/QMCO",
-          "published": "2027-01-01T21:21:03.869Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-          "url": "https://apewisdom.io/stocks/QMCO/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom",
-        "4chan"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.47909010827027476,
-      "rawRelativeVolume": 0.870585642946637,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom",
-        "4chan"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 35.19077922238806
-    },
-    {
-      "ticker": "VT",
-      "name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 2,
-      "aliases": [
-        "vt",
-        "vanguard group, inc. - vanguard total world stock etf",
-        "vanguard total world stock index fund etf shares",
-        "vanguard"
-      ],
-      "lastPrice": 148.18,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -0.5369819777697682,
-      "relativeVolume": 1.2791054817761658,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 2,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "VT $148.18, price -0.5%, volume 1.3x",
-          "url": "https://finance.yahoo.com/quote/VT",
-          "published": "2027-01-01T21:21:22.388Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "3 social mentions on ApeWisdom (up from 2 a day ago)",
-          "url": "https://apewisdom.io/stocks/VT/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.5369819777697682,
-      "rawRelativeVolume": 1.2791054817761658,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 34.7336173367105
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001713683",
-        "name": "Zscaler, Inc.",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Zscaler Inc"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "zscaler"
-      ],
-      "lastPrice": 301.12,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.0742844676473018,
-      "relativeVolume": 0.7744628885449356,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 2,
-        "ApeWisdom": 1,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "ZS $301.12, price -1.1%, volume 0.8x",
-          "url": "https://finance.yahoo.com/quote/ZS",
-          "published": "2027-01-01T21:21:07.872Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-          "url": "https://apewisdom.io/stocks/ZS/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "StockTwits",
-          "title": "Trending on StockTwits (#17)",
-          "url": "https://stocktwits.com/symbol/ZS",
-          "published": "2027-01-01T21:19:54.203Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "StockTwits",
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -1.0742844676473018,
-      "rawRelativeVolume": 0.7744628885449356,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "StockTwits",
-        "ApeWisdom"
-      ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 34.4815475628566,
-      "sector": "Technology Services",
-      "industry": "Packaged Software"
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0000002488",
-        "name": "Advanced Micro Devices Inc",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Advanced Micro Devices Inc.",
-        "Advanced Micro Devices, Inc."
-      ],
-      "mentions": 3,
-      "aliases": [
-        "advanced micro devices"
-      ],
-      "lastPrice": 466.37,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.412110340417605,
-      "relativeVolume": 0.6931860427129022,
+      "priceMove": -1.1177898691586807,
+      "relativeVolume": 0.8499623795907733,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
@@ -10130,26 +10284,26 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "AMD $466.37, price -1.4%, volume 0.7x",
-          "url": "https://finance.yahoo.com/quote/AMD",
-          "published": "2027-01-01T21:20:59.866Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "PLTR $210.54, price -1.1%, volume 0.8x",
+          "url": "https://finance.yahoo.com/quote/PLTR",
+          "published": "2027-01-02T02:42:31.445Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "12 social mentions on ApeWisdom (up from 9 a day ago)",
-          "url": "https://apewisdom.io/stocks/AMD/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "title": "6 social mentions on ApeWisdom (down from 14 a day ago)",
+          "url": "https://apewisdom.io/stocks/PLTR/",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
           "source": "FINRA Short Volume",
-          "title": "AMD FINRA short volume 53% of reported volume (3,785,292.798 shares)",
+          "title": "PLTR FINRA short volume 57% of reported volume (3,953,897.26 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
@@ -10163,8 +10317,8 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.412110340417605,
-      "rawRelativeVolume": 0.6931860427129022,
+      "rawPriceMove": -1.1177898691586807,
+      "rawRelativeVolume": 0.8499623795907733,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
@@ -10192,11 +10346,11 @@ window.SIGNALDESK_DATA = {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 8,
-        "ApeWisdom": 4,
-        "Hacker News": 1,
+        "ApeWisdom": 2,
+        "Hacker News": 4,
         "4chan": 0,
         "GDELT News": 0,
-        "Google News": 10,
+        "Google News": 3,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -10212,310 +10366,43 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.88185488228651
+      "signalScore": 35.68545743302915
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corp",
+      "ticker": "RTX",
+      "name": "RTX Corp",
       "issuerIdentity": {
         "version": 1,
-        "cik": "0002023554",
-        "name": "Sandisk Corp",
-        "observedAt": "2027-01-01T21:22:46.452Z",
+        "cik": "0000101829",
+        "name": "RTX Corp",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
-        "Sandisk",
-        "Sandisk Corporation"
+        "Raytheon Technologies Corporation",
+        "RTX Corporation"
       ],
       "mentions": 3,
-      "aliases": [
-        "sandisk"
-      ],
-      "lastPrice": 83.77,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "aliases": [],
+      "lastPrice": 207.66,
+      "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "quoteSource": "Yahoo public chart",
       "instrumentType": "EQUITY",
-      "priceMove": -2.080658080959874,
-      "relativeVolume": 0.6838053041485129,
+      "priceMove": -0.7835657084783954,
+      "relativeVolume": 0.7949977898829476,
       "marketMetricsVersion": 2,
       "marketQuality": [],
       "sources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 3,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "SNDK $83.77, price -2.1%, volume 0.7x",
-          "url": "https://finance.yahoo.com/quote/SNDK",
-          "published": "2027-01-01T21:21:04.269Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "8 social mentions on ApeWisdom (down from 21 a day ago)",
-          "url": "https://apewisdom.io/stocks/SNDK/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "FINRA Short Volume",
-          "title": "SNDK FINRA short volume 38% of reported volume (12,295,337.281 shares)",
-          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
-          "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -2.080658080959874,
-      "rawRelativeVolume": 0.6838053041485129,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
-      "previousCoverage": [
-        "ApeWisdom"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 4,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.812640086881785
-    },
-    {
-      "ticker": "SOXL",
-      "name": "SOXL",
-      "issuerIdentity": null,
-      "providerNames": [],
-      "mentions": 3,
-      "aliases": [
-        "soxl",
-        "direxion shares etf trust - direxion daily semiconductor bull 3x share",
-        "direxion daily semiconductor bull 3x shares",
-        "direxion"
-      ],
-      "lastPrice": 33.7,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "ETF",
-      "priceMove": -4.8560086331493,
-      "relativeVolume": 0.6816318951682427,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 3,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "SOXL $33.70, price -4.9%, volume 0.7x",
-          "url": "https://finance.yahoo.com/quote/SOXL",
-          "published": "2027-01-01T21:21:04.677Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "7 social mentions on ApeWisdom (down from 20 a day ago)",
-          "url": "https://apewisdom.io/stocks/SOXL/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        },
-        {
-          "source": "FINRA Short Volume",
-          "title": "SOXL FINRA short volume 56% of reported volume (41,752,875.049 shares)",
-          "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
-          "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -4.8560086331493,
-      "rawRelativeVolume": 0.6816318951682427,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "not-applicable",
-      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
-      "previousCoverage": [
-        "ApeWisdom"
-      ],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 4,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 1,
-        "Price/Volume": 1
-      },
-      "previousExcludedNewsSources": [],
-      "attentionComparison": {
-        "version": 1,
-        "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
-      },
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.79660381672378
-    },
-    {
-      "ticker": "IQ",
-      "name": "iQIYI, Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001722608",
-        "name": "iQIYI, Inc.",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "iQIYI"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "iqiyi"
-      ],
-      "lastPrice": 0.427,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.6976760703850449,
-      "relativeVolume": 0.7837680289722222,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 3,
+        "StockTwits": 3,
+        "ApeWisdom": 0,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -10534,33 +10421,33 @@ window.SIGNALDESK_DATA = {
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "IQ $0.43, price -0.7%, volume 0.8x",
-          "url": "https://finance.yahoo.com/quote/IQ",
-          "published": "2027-01-01T21:21:02.675Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "RTX $207.66, price -0.8%, volume 0.8x",
+          "url": "https://finance.yahoo.com/quote/RTX",
+          "published": "2027-01-02T02:42:31.894Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
-          "source": "ApeWisdom",
-          "title": "6 social mentions on ApeWisdom (up from 3 a day ago)",
-          "url": "https://apewisdom.io/stocks/IQ/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#13)",
+          "url": "https://stocktwits.com/symbol/RTX",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom"
+        "StockTwits"
       ],
       "marketWindow": {
-        "asOf": "2026-12-31T21:00:00.000Z",
+        "asOf": "2026-12-31T21:00:02.000Z",
         "previousAsOf": "2026-12-30T14:30:00.000Z",
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -0.6976760703850449,
-      "rawRelativeVolume": 0.7837680289722222,
+      "rawPriceMove": -0.7835657084783954,
+      "rawRelativeVolume": 0.7949977898829476,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
@@ -10573,7 +10460,7 @@ window.SIGNALDESK_DATA = {
       "quarantinedNews": [],
       "excludedNewsSources": [],
       "currentCoverage": [
-        "ApeWisdom"
+        "StockTwits"
       ],
       "previousCoverage": [],
       "momentum": null,
@@ -10583,7 +10470,9 @@ window.SIGNALDESK_DATA = {
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.73038288818907
+      "signalScore": 34.43746380784998,
+      "sector": "Electronic Technology",
+      "industry": "Aerospace And Defense"
     },
     {
       "ticker": "ADM",
@@ -10592,7 +10481,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000007084",
         "name": "Archer-Daniels-Midland Co",
-        "observedAt": "2027-01-01T21:22:46.452Z",
+        "observedAt": "2027-01-02T02:44:22.173Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -10637,16 +10526,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "ADM $62.85, price +1.3%, volume 0.9x",
           "url": "https://finance.yahoo.com/quote/ADM",
-          "published": "2027-01-01T21:21:24.403Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:50.845Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
           "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
           "url": "https://apewisdom.io/stocks/ADM/",
-          "published": "2027-01-01T21:19:54.772Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -10676,107 +10565,7 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
-      "previousCoverage": [],
-      "momentum": null,
-      "description": null,
-      "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.55017925767768
-    },
-    {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc.",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001652044",
-        "name": "Alphabet Inc.",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "Alphabet (Google)"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "alphabet"
-      ],
-      "lastPrice": 277.68,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -0.25504314489660507,
-      "relativeVolume": 0.741970144766582,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
-        "Wallstreetbets": 0,
-        "Reddit Finance": 0,
-        "StockTwits": 0,
-        "ApeWisdom": 3,
-        "Hacker News": 0,
-        "4chan": 0,
-        "GDELT News": 0,
-        "Google News": 0,
-        "Bing News": 0,
-        "SEC Filings": 0,
-        "Yahoo Public News": 0,
-        "CNBC": 0,
-        "MarketWatch": 0,
-        "Press Releases": 0,
-        "Financial Media": 0,
-        "Nasdaq": 0,
-        "FINRA Short Volume": 0,
-        "Price/Volume": 1
-      },
-      "latest": [
-        {
-          "source": "Price/Volume",
-          "title": "GOOG $277.68, price -0.3%, volume 0.7x",
-          "url": "https://finance.yahoo.com/quote/GOOG",
-          "published": "2027-01-01T21:21:01.471Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
-          "companyMatch": null
-        },
-        {
-          "source": "ApeWisdom",
-          "title": "6 social mentions on ApeWisdom (down from 31 a day ago)",
-          "url": "https://apewisdom.io/stocks/GOOG/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
-          "companyMatch": null
-        }
-      ],
-      "attentionMetricsVersion": 1,
-      "attentionObservedSources": [
-        "ApeWisdom"
-      ],
-      "marketWindow": {
-        "asOf": "2026-12-31T21:00:01.000Z",
-        "previousAsOf": "2026-12-30T14:30:00.000Z",
-        "basis": "unadjusted",
-        "volumeSessions": 20
-      },
-      "rawPriceMove": -0.25504314489660507,
-      "rawRelativeVolume": 0.741970144766582,
-      "sentiment": 0,
-      "optionsActivity": 0,
-      "activityUnit": "weighted attention (not post counts)",
-      "topHeadline": null,
-      "marketCap": null,
-      "capTier": null,
-      "marketCapState": "unavailable",
-      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
-      "unverifiedMarketCap": null,
-      "quarantinedNews": [],
-      "excludedNewsSources": [],
-      "currentCoverage": [
-        "ApeWisdom"
-      ],
       "previousCoverage": [
-        "StockTwits",
         "ApeWisdom"
       ],
       "momentum": null,
@@ -10785,8 +10574,8 @@ window.SIGNALDESK_DATA = {
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 4,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
         "Hacker News": 0,
         "4chan": 0,
         "GDELT News": 0,
@@ -10806,13 +10595,13 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.421981584412606
+      "signalScore": 34.1695462136754
     },
     {
       "ticker": "AIR",
@@ -10821,7 +10610,7 @@ window.SIGNALDESK_DATA = {
         "version": 1,
         "cik": "0000001750",
         "name": "Aar Corp",
-        "observedAt": "2027-01-01T21:22:46.452Z",
+        "observedAt": "2027-01-02T02:44:22.174Z",
         "source": "https://www.sec.gov/files/company_tickers.json"
       },
       "providerNames": [
@@ -10863,16 +10652,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "AIR $103.98, price -3.8%, volume 1.6x",
           "url": "https://finance.yahoo.com/quote/AIR",
-          "published": "2027-01-01T21:21:24.786Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:51.244Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
           "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
           "url": "https://apewisdom.io/stocks/AIR/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -10902,6 +10691,134 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 34.00513553191073
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0001065280",
+        "name": "Netflix Inc",
+        "observedAt": "2027-01-02T02:44:22.174Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Netflix",
+        "Netflix, Inc."
+      ],
+      "mentions": 3,
+      "aliases": [
+        "netflix"
+      ],
+      "lastPrice": 62.34,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": 0.09634107559275407,
+      "relativeVolume": 0.6864066761135684,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 3,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "Price/Volume",
+          "title": "NFLX $62.34, price +0.1%, volume 0.7x",
+          "url": "https://finance.yahoo.com/quote/NFLX",
+          "published": "2027-01-02T02:42:31.053Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "6 social mentions on ApeWisdom (up from 1 a day ago)",
+          "url": "https://apewisdom.io/stocks/NFLX/",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": 0.09634107559275407,
+      "rawRelativeVolume": 0.6864066761135684,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "unavailable",
+      "marketCapQuality": "No attributable capitalization observation. SEC shares × price estimates are excluded; share class, ADR basis and dates may differ.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "ApeWisdom"
+      ],
       "previousCoverage": [],
       "momentum": null,
       "description": null,
@@ -10910,7 +10827,7 @@ window.SIGNALDESK_DATA = {
       "previousExcludedNewsSources": [],
       "attentionComparison": null,
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.38874873089842
+      "signalScore": 33.98342692423526
     },
     {
       "ticker": "VXUS",
@@ -10957,16 +10874,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "VXUS $77.28, price -0.4%, volume 1.1x",
           "url": "https://finance.yahoo.com/quote/VXUS",
-          "published": "2027-01-01T21:21:22.776Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:48.829Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "3 social mentions on ApeWisdom (down from 3 a day ago)",
+          "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
           "url": "https://apewisdom.io/stocks/VXUS/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -10996,15 +10913,43 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
       "momentum": null,
       "description": null,
       "descriptionUrl": null,
-      "previousSources": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.26372209778601
+      "signalScore": 33.87780079294367
     },
     {
       "ticker": "SCHD",
@@ -11051,16 +10996,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "SCHD $34.52, price -0.5%, volume 1.0x",
           "url": "https://finance.yahoo.com/quote/SCHD",
-          "published": "2027-01-01T21:21:19.969Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:46.033Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
           "title": "4 social mentions on ApeWisdom (up from 2 a day ago)",
           "url": "https://apewisdom.io/stocks/SCHD/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.513Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         },
         {
@@ -11068,7 +11013,7 @@ window.SIGNALDESK_DATA = {
           "title": "SCHD FINRA short volume 65% of reported volume (10,446,476.353 shares)",
           "url": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
           "published": "2026-12-31T22:00:00.000Z",
-          "observedAt": "2027-01-01T21:22:46.369Z",
+          "observedAt": "2027-01-02T02:44:22.077Z",
           "companyMatch": null
         }
       ],
@@ -11098,15 +11043,43 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
       "momentum": null,
       "description": null,
       "descriptionUrl": null,
-      "previousSources": null,
+      "previousSources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 2,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 1,
+        "Price/Volume": 1
+      },
       "previousExcludedNewsSources": [],
-      "attentionComparison": null,
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.188431147932825
+      "signalScore": 33.80111990338058
     },
     {
       "ticker": "VOO",
@@ -11152,16 +11125,16 @@ window.SIGNALDESK_DATA = {
           "source": "Price/Volume",
           "title": "VOO $665.01, price -0.9%, volume 0.7x",
           "url": "https://finance.yahoo.com/quote/VOO",
-          "published": "2027-01-01T21:21:05.873Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "published": "2027-01-02T02:42:33.469Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
           "source": "ApeWisdom",
-          "title": "6 social mentions on ApeWisdom (down from 28 a day ago)",
+          "title": "12 social mentions on ApeWisdom (down from 24 a day ago)",
           "url": "https://apewisdom.io/stocks/VOO/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "published": "2027-01-02T02:41:34.512Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
@@ -11191,43 +11164,13 @@ window.SIGNALDESK_DATA = {
       "currentCoverage": [
         "ApeWisdom"
       ],
-      "previousCoverage": [],
+      "previousCoverage": [
+        "ApeWisdom"
+      ],
       "momentum": null,
       "description": null,
       "descriptionUrl": null,
-      "previousSources": null,
-      "previousExcludedNewsSources": [],
-      "attentionComparison": null,
-      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 33.146504836746296
-    },
-    {
-      "ticker": "ON",
-      "name": "On Semiconductor Corp",
-      "issuerIdentity": {
-        "version": 1,
-        "cik": "0001097864",
-        "name": "On Semiconductor Corp",
-        "observedAt": "2027-01-01T21:22:46.452Z",
-        "source": "https://www.sec.gov/files/company_tickers.json"
-      },
-      "providerNames": [
-        "ON Semiconductor",
-        "ON Semiconductor Corporation"
-      ],
-      "mentions": 3,
-      "aliases": [
-        "on semiconductor"
-      ],
-      "lastPrice": 65.46,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "quoteSource": "Yahoo public chart",
-      "instrumentType": "EQUITY",
-      "priceMove": -1.5935007464810247,
-      "relativeVolume": 0.6837132371634778,
-      "marketMetricsVersion": 2,
-      "marketQuality": [],
-      "sources": {
+      "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
         "StockTwits": 0,
@@ -11247,27 +11190,78 @@ window.SIGNALDESK_DATA = {
         "FINRA Short Volume": 0,
         "Price/Volume": 1
       },
+      "previousExcludedNewsSources": [],
+      "attentionComparison": {
+        "version": 1,
+        "samples": 1,
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
+      },
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 33.75841959419134
+    },
+    {
+      "ticker": "MAGS",
+      "name": "Roundhill Magnificent Seven ETF",
+      "issuerIdentity": null,
+      "providerNames": [],
+      "mentions": 3,
+      "aliases": [
+        "mags",
+        "roundhill magnificent seven etf",
+        "roundhill"
+      ],
+      "lastPrice": 65.35,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "ETF",
+      "priceMove": -0.5175862821888755,
+      "relativeVolume": 0.6562755443781132,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 3,
+        "ApeWisdom": 0,
+        "Hacker News": 0,
+        "4chan": 0,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
       "latest": [
         {
           "source": "Price/Volume",
-          "title": "ON $65.46, price -1.6%, volume 0.7x",
-          "url": "https://finance.yahoo.com/quote/ON",
-          "published": "2027-01-01T21:21:03.467Z",
-          "observedAt": "2027-01-01T21:22:46.371Z",
+          "title": "MAGS $65.35, price -0.5%, volume 0.7x",
+          "url": "https://finance.yahoo.com/quote/MAGS",
+          "published": "2027-01-02T02:42:30.251Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
           "companyMatch": null
         },
         {
-          "source": "ApeWisdom",
-          "title": "6 social mentions on ApeWisdom (down from 42 a day ago)",
-          "url": "https://apewisdom.io/stocks/ON/",
-          "published": "2027-01-01T21:19:54.595Z",
-          "observedAt": "2027-01-01T21:22:46.370Z",
+          "source": "StockTwits",
+          "title": "Trending on StockTwits (#16)",
+          "url": "https://stocktwits.com/symbol/MAGS",
+          "published": "2027-01-02T02:41:34.280Z",
+          "observedAt": "2027-01-02T02:44:22.078Z",
           "companyMatch": null
         }
       ],
       "attentionMetricsVersion": 1,
       "attentionObservedSources": [
-        "ApeWisdom"
+        "StockTwits"
       ],
       "marketWindow": {
         "asOf": "2026-12-31T21:00:00.000Z",
@@ -11275,8 +11269,124 @@ window.SIGNALDESK_DATA = {
         "basis": "unadjusted",
         "volumeSessions": 20
       },
-      "rawPriceMove": -1.5935007464810247,
-      "rawRelativeVolume": 0.6837132371634778,
+      "rawPriceMove": -0.5175862821888755,
+      "rawRelativeVolume": 0.6562755443781132,
+      "sentiment": 0,
+      "optionsActivity": 0,
+      "activityUnit": "weighted attention (not post counts)",
+      "topHeadline": null,
+      "marketCap": null,
+      "capTier": null,
+      "marketCapState": "not-applicable",
+      "marketCapQuality": "Company market capitalization is not used for this instrument type; fund assets are a different measure.",
+      "unverifiedMarketCap": null,
+      "quarantinedNews": [],
+      "excludedNewsSources": [],
+      "currentCoverage": [
+        "StockTwits"
+      ],
+      "previousCoverage": [],
+      "momentum": null,
+      "description": null,
+      "descriptionUrl": null,
+      "previousSources": null,
+      "previousExcludedNewsSources": [],
+      "attentionComparison": null,
+      "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
+      "signalScore": 33.39502064965839,
+      "sector": "Miscellaneous",
+      "industry": "Investment Trusts Or Mutual Funds"
+    },
+    {
+      "ticker": "QMCO",
+      "name": "Quantum Corp /De/",
+      "issuerIdentity": {
+        "version": 1,
+        "cik": "0000709283",
+        "name": "Quantum Corp /De/",
+        "observedAt": "2027-01-02T02:44:22.174Z",
+        "source": "https://www.sec.gov/files/company_tickers.json"
+      },
+      "providerNames": [
+        "Quantum",
+        "Quantum Corporation"
+      ],
+      "mentions": 2,
+      "aliases": [
+        "quantum de",
+        "quantum"
+      ],
+      "lastPrice": 22.85,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
+      "quoteSource": "Yahoo public chart",
+      "instrumentType": "EQUITY",
+      "priceMove": -0.47909010827027476,
+      "relativeVolume": 0.870585642946637,
+      "marketMetricsVersion": 2,
+      "marketQuality": [],
+      "sources": {
+        "Wallstreetbets": 0,
+        "Reddit Finance": 0,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
+        "Hacker News": 0,
+        "4chan": 1,
+        "GDELT News": 0,
+        "Google News": 0,
+        "Bing News": 0,
+        "SEC Filings": 0,
+        "Yahoo Public News": 0,
+        "CNBC": 0,
+        "MarketWatch": 0,
+        "Press Releases": 0,
+        "Financial Media": 0,
+        "Nasdaq": 0,
+        "FINRA Short Volume": 0,
+        "Price/Volume": 1
+      },
+      "latest": [
+        {
+          "source": "4chan",
+          "title": "NSA releases follow up statement https://www.nsa.gov/Press-Room/Pres s-Releases-Statements/Press-Release -View/Article/4687735/usg-follow-up -joint-statement-on-post-quantum-cr yptography/ My own interpretation of what they mean. Weaker ECC",
+          "url": "https://boards.4chan.org/biz/thread/63112999",
+          "published": "2026-12-30T23:04:36.000Z",
+          "observedAt": "2027-01-02T02:41:35.481Z",
+          "companyMatch": {
+            "version": 1,
+            "kind": "company-name",
+            "value": "quantum"
+          }
+        },
+        {
+          "source": "Price/Volume",
+          "title": "QMCO $22.85, price -0.5%, volume 0.9x",
+          "url": "https://finance.yahoo.com/quote/QMCO",
+          "published": "2027-01-02T02:42:44.920Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        },
+        {
+          "source": "ApeWisdom",
+          "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
+          "url": "https://apewisdom.io/stocks/QMCO/",
+          "published": "2027-01-02T02:41:34.878Z",
+          "observedAt": "2027-01-02T02:44:22.079Z",
+          "companyMatch": null
+        }
+      ],
+      "attentionMetricsVersion": 1,
+      "attentionObservedSources": [
+        "ApeWisdom",
+        "4chan"
+      ],
+      "marketWindow": {
+        "asOf": "2026-12-31T21:00:00.000Z",
+        "previousAsOf": "2026-12-30T14:30:00.000Z",
+        "basis": "unadjusted",
+        "volumeSessions": 20
+      },
+      "rawPriceMove": -0.47909010827027476,
+      "rawRelativeVolume": 0.870585642946637,
       "sentiment": 0,
       "optionsActivity": 0,
       "activityUnit": "weighted attention (not post counts)",
@@ -11289,12 +11399,12 @@ window.SIGNALDESK_DATA = {
       "quarantinedNews": [],
       "excludedNewsSources": [],
       "currentCoverage": [
-        "ApeWisdom"
+        "ApeWisdom",
+        "4chan"
       ],
       "previousCoverage": [
-        "StockTwits",
         "ApeWisdom",
-        "Google News"
+        "4chan"
       ],
       "momentum": null,
       "description": null,
@@ -11302,12 +11412,12 @@ window.SIGNALDESK_DATA = {
       "previousSources": {
         "Wallstreetbets": 0,
         "Reddit Finance": 0,
-        "StockTwits": 8,
-        "ApeWisdom": 5,
+        "StockTwits": 0,
+        "ApeWisdom": 1,
         "Hacker News": 0,
-        "4chan": 0,
+        "4chan": 2,
         "GDELT News": 0,
-        "Google News": 6,
+        "Google News": 0,
         "Bing News": 0,
         "SEC Filings": 0,
         "Yahoo Public News": 0,
@@ -11323,34 +11433,53 @@ window.SIGNALDESK_DATA = {
       "attentionComparison": {
         "version": 1,
         "samples": 1,
-        "currentStart": "2027-01-01T21:22:46.372Z",
-        "currentEnd": "2027-01-01T21:22:46.372Z",
-        "previousStart": "2027-01-01T02:47:03.892Z",
-        "previousEnd": "2027-01-01T02:47:03.892Z"
+        "currentStart": "2027-01-02T02:44:22.082Z",
+        "currentEnd": "2027-01-02T02:44:22.082Z",
+        "previousStart": "2027-01-01T21:22:46.372Z",
+        "previousEnd": "2027-01-01T21:22:46.372Z"
       },
       "attentionComparisonNote": "No like-for-like source observations in both saved windows; missing or excluded coverage is not zero.",
-      "signalScore": 32.99213910314275
+      "signalScore": 33.13992193121826
     }
   ],
   "marketNews": [
     {
-      "ticker": "DAL",
-      "name": "Delta Air Lines, Inc.",
+      "ticker": "TTD",
+      "name": "Trade Desk, Inc.",
       "marketMetricsVersion": 2,
-      "priceMove": -3.267433622371807,
-      "lastPrice": 81.71,
-      "relativeVolume": 1.229306777631299,
-      "quoteAsOf": "2026-12-31T21:00:02.000Z",
+      "priceMove": 2.1082253507685333,
+      "lastPrice": 14.53,
+      "relativeVolume": 0.8112131183354536,
+      "quoteAsOf": "2026-12-31T21:00:00.000Z",
       "source": "Google News",
       "companyMatch": {
         "version": 1,
         "kind": "symbol",
-        "value": "DAL"
+        "value": "TTD"
       },
-      "title": "Delta Air Lines (DAL) Falls 3.3%, GF Score 82/100 - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWp6ZXoxSVJCU21ZUEdaUDc0UDZ1aUZjc1ZiY2tQanQ0MG5YZEpvWGMxc2lLcXZsMEttaHVCejRuVThlUHMzWTk0OEpEcl91RHBvb1VNdFB5d0ozSDVSYkFmb2JnRGFGMzg4UnRrUFZGWWlRb0NSMGN1VXdXZDN4azdtZ2JReldNYUE?oc=5",
-      "published": "Thu, 31 Dec 2026 22:21:22 GMT",
-      "coverage": 6
+      "title": "TTD Stock Faces ‘New Reality’ As Analyst Warns Of 50% Downside Risk - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWEdBQkhCckdfelJEdWFOX0Vvb1I5X0ExUWZtSkE0RzFNS0FZS0hGNEVtODFRSXlLNkVFTU9vLVR5SFBjeVpkay1DNkVjWGZYblRzRU1Vd1ZJUFpGT3kyV3J3MVpnUE9ZaDkxaEduSFBETUgtbXI4OGtjMjZvMEFFZWpYd01Dd1ZtVTZBSmZ6YVN0SEoyaExLOXpGWjEwZkFXRVZJeXd6MDNhS0V1d05nUmszT0h2Ql8yLVduU2lqOHBWR2Rfbi1Z?oc=5",
+      "published": "Fri, 01 Jan 2027 10:36:19 GMT",
+      "coverage": 7
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc",
+      "marketMetricsVersion": 2,
+      "priceMove": -2.605191983381294,
+      "lastPrice": 680.03,
+      "relativeVolume": 0.7318804380643922,
+      "quoteAsOf": "2026-12-31T21:00:01.000Z",
+      "source": "Google News",
+      "companyMatch": {
+        "version": 1,
+        "kind": "company-name",
+        "value": "micron"
+      },
+      "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron? - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTdOMXdXTFhzZTI5VlBmYm1jdDJJU0NVUlNVeTFUOExXbHVwT2ZLd2JfcmVCb3E5TnBvc0M0N3F4ZUJudGU4WEpibndYenhJQ1pjZDhqMDlMbDR3d2hCNnlsVkNIQXA5LUFyT2ZWUlVWZ0gwTEpRcmQ4SEEyRlRCR1pGa3BURElpUElrUThXMHVoSWFoVmVPRC1YRXJ2a0NzMngyZFRrMGZqMjhOYWxhZHMxREhxZmp1dHZ0MWVBUDhMLUZEOWRRODdjN25sZw?oc=5",
+      "published": "Fri, 01 Jan 2027 13:02:17 GMT",
+      "coverage": 5
     },
     {
       "ticker": "RDDT",
@@ -11366,28 +11495,9 @@ window.SIGNALDESK_DATA = {
         "kind": "symbol",
         "value": "RDDT"
       },
-      "title": "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUdkWk5zSldwaXlWamtHNlFQTFlMbTBPVVROSWFpV1JYT0dqMjNveC1sS1QtVXItUGwwRFdWQklHRV9YMG91RnZRLVdEYjV0c3NyZ0hZNDN3TTdqMV9KdVdTakJYVDJIV01EdWxzY01ZZVNCMnFJdW9aVTN0eUlWbE9LcC1fbmJ0TGxkSm1uSHQycE50SDRxajVSTWFfYy1pSnc?oc=5",
-      "published": "Fri, 01 Jan 2027 13:00:05 GMT",
-      "coverage": 5
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Cruises Ltd",
-      "marketMetricsVersion": 2,
-      "priceMove": -3.203106708994241,
-      "lastPrice": 297.06,
-      "relativeVolume": 0.6251135170137326,
-      "quoteAsOf": "2026-12-31T21:03:01.000Z",
-      "source": "Google News",
-      "companyMatch": {
-        "version": 1,
-        "kind": "symbol",
-        "value": "RCL"
-      },
-      "title": "Royal Caribbean (RCL) Sees a More Significant Dip Than Broader Market: Some Facts to Know - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjhqakRweDVxLU11QlgxRFZ4M0NBblduYTJXY3k1VWpJR0F4aTdMMVdkZ2hjZ0pHR3lSYzhiZmM1d3F6S29wSVd4YURGeXNnNV9wbDRhQWZDMFdEUjZMRlFBVTBCb0JHYjhhUWdRWkJiUlV0VDJRcTJXZHVvUlpHOGZuZGJxUnltbEFHa0lJUHBMMjdZSWtOQjN3?oc=5",
-      "published": "Thu, 31 Dec 2026 21:45:03 GMT",
+      "title": "Reddit Inc (RDDT) Stock News Today - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tM1dzR055Qk1oZ0xRX0JOMXpqbEJFV0FUcnlEWm11TmZSUUQyRmd1WU54R3ZLYTJRRlFMSktHR2lBa05PYURWb0NIaExGbkZBQl9TdGE1eHRzbmNtQTV3ZjFNa0NhblZnNTlyQ2pDdS1JUy1KeFlGdQ?oc=5",
+      "published": "Fri, 01 Jan 2027 22:00:50 GMT",
       "coverage": 4
     },
     {
@@ -11410,80 +11520,23 @@ window.SIGNALDESK_DATA = {
       "coverage": 1
     },
     {
-      "ticker": "RBRK",
-      "name": "Rubrik, Inc.",
+      "ticker": "MAX",
+      "name": "MediaAlpha, Inc.",
       "marketMetricsVersion": 2,
-      "priceMove": 2.0349926996582335,
-      "lastPrice": 167.97,
-      "relativeVolume": 1.7913775987020892,
+      "priceMove": -1.7937228130655014,
+      "lastPrice": 13.14,
+      "relativeVolume": 0.594070348981791,
       "quoteAsOf": "2026-12-31T21:00:02.000Z",
       "source": "Google News",
       "companyMatch": {
         "version": 1,
         "kind": "symbol",
-        "value": "RBRK"
+        "value": "MAX"
       },
-      "title": "BB, RBRK, CRWD, PLTR, ABT: 5 Trending Stocks Today - BlackBerry (NYSE:BB) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSExXN0g4SjN6WTNZbFR0RmpReXRVY2ZBM3dGbzRBWEFJUjFUaXU5U09BZG5CS2hmeVJqLUR2dGN1SU9JeEZyWUZiV2dfdWhUTjdxRjJpYjNxTjNsdENHbjM4dTRFalFhellDYWV6U2h2YnRPcW91bkZFZ0xZaV9MTzB6ZEo0bnZDMmg1TDM0X2tWaUFpcDNENkg2OEtMS0JnREd0Um5VZEtQZGFsSFI5ODFlTkFkTVY5Qzh0MXZUTFViUW12anhpdFlud0kzZjkzVXppbVZGSlJxVnM3d0FSd1g4TVRmal9DNmJyckhZZzhPV3lPSVc1UWhJbw?oc=5",
-      "published": "Thu, 31 Dec 2026 01:19:07 GMT",
-      "coverage": 1
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc",
-      "marketMetricsVersion": 2,
-      "priceMove": -2.605191983381294,
-      "lastPrice": 680.03,
-      "relativeVolume": 0.7318804380643922,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "source": "Google News",
-      "companyMatch": {
-        "version": 1,
-        "kind": "exchange-symbol",
-        "value": "MU"
-      },
-      "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-      "coverage": 1
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "marketMetricsVersion": 2,
-      "priceMove": -2.234681011571704,
-      "lastPrice": 134.31,
-      "relativeVolume": 0.7482140331822077,
-      "quoteAsOf": "2026-12-31T21:00:01.000Z",
-      "source": "Google News",
-      "companyMatch": {
-        "version": 1,
-        "kind": "symbol",
-        "value": "CSCO"
-      },
-      "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-      "coverage": 1
-    },
-    {
-      "ticker": "OKTA",
-      "name": "Okta, Inc.",
-      "marketMetricsVersion": 2,
-      "priceMove": -1.9996075539203462,
-      "lastPrice": 248.97,
-      "relativeVolume": 0.8767948259476277,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "source": "Google News",
-      "companyMatch": {
-        "version": 1,
-        "kind": "symbol",
-        "value": "OKTA"
-      },
-      "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:40:45 GMT",
-      "coverage": 1
+      "title": "Is MediaAlpha (MAX) Stock Undervalued Right Now? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjV3clphQVE1cVljZ1QxRlRaWWVYbVdkUExPUEdaRlViWUxDRTItdmNfOHRmTFZ2QzZxQjhsR2hmd2o2SzlhQ1lBSE42RzZRM3dHVnVjeUFUSWlYTV9sbUN5SDlyVXkxN29fVkhsaTg2NGtxU1NxREhhR0FhLUk4VExR?oc=5",
+      "published": "Fri, 01 Jan 2027 13:40:00 GMT",
+      "coverage": 2
     },
     {
       "ticker": "CLSK",
@@ -11502,25 +11555,6 @@ window.SIGNALDESK_DATA = {
       "title": "4 - CLEANSPARK, INC. (0000827876) (Issuer)",
       "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526516576/0001193125-26-516576-index.htm",
       "published": "2026-12-31T20:06:04-05:00",
-      "coverage": 1
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc",
-      "marketMetricsVersion": 2,
-      "priceMove": -1.6732928930083824,
-      "lastPrice": 514.17,
-      "relativeVolume": 0.7318338435526636,
-      "quoteAsOf": "2026-12-31T21:00:00.000Z",
-      "source": "Google News",
-      "companyMatch": {
-        "version": 1,
-        "kind": "symbol",
-        "value": "PANW"
-      },
-      "title": "PANW, CSCO, MU, OKTA, NGK: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOHRGNEVnenNCRksxOGdsc083dDNiUlRQc1N3M1paWTJDVkc1bWVzcHQ5QWZJY3R4VmdLc00xM3BvMDh2YzJndVN6dDE2V1ZpZEh6SGZOU3VBNHQ4SG9kUHVhLXdtd2YtRHZDcXhHQ2lMOEJnZ3hvblRncWRUTl84bks3ZGhwUHdhOWhGWG9xRXNxWlBFTXl5TlpkMTZHdzJabFNPcjVHQ0Jxa0JMUjVLejdYSTRtZk5LSG1rd3Z0RXNEczYzRmxobFRKelh3LU95Zl9pRjd0VVVRUEtEUmpKcm9oSGhCYld2YzQyZG1PbkM0T2R4SVpBQlFLNHlSYXdyemRaX2RQQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:40:45 GMT",
       "coverage": 1
     },
     {
@@ -11560,7 +11594,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d5e3647f48630beb3750e430",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11578,7 +11612,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "26a41295aab6fc3b32bc549f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11596,7 +11630,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b2703b61802975f0e1607e60",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11614,7 +11648,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "60670ccc992217b8173d1a87",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11632,7 +11666,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "69fb05dc95419c4899ff79c8",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11650,7 +11684,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "83e7acbd7493040c2a9b2142",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11668,7 +11702,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "6d6b2c3c3a83a17dfc1f2dba",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11686,7 +11720,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "15ef60213cb4bb338f319d65",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11704,7 +11738,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "0c7813f9194cb249a362497d",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11722,7 +11756,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "fc1cb0e5ac2181232b05309d",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11740,7 +11774,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "bd8c1e9c97959cdf119a3c89",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11758,7 +11792,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c868789bea8c5db274762659",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11776,7 +11810,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "bd6081f33a16b0584080b0f0",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11794,7 +11828,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "db384f49223fdbe2eab6fc9f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11812,7 +11846,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "7af8e071b35737364a49d48b",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11830,7 +11864,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c6934956d6fe1599d90e7157",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11848,7 +11882,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "bb2d3ba7ba2e91d182b464f7",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11866,7 +11900,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "086781678ca43bd2ac94efb1",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11884,7 +11918,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e20dff1932420df13968f99f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11902,7 +11936,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "7ca8388a58a39c2ab1ff0da6",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11920,7 +11954,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "bad00793ff974f008f9eb1f3",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11938,7 +11972,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e502db2a381bdd2a543befd7",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11956,7 +11990,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4b47af58b28c0c2bd84fe6c8",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11974,7 +12008,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "943f6f76cf077c257bdcf1de",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -11992,7 +12026,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a7fa97cce5b8f68d43c6ceda",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12010,7 +12044,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a05cdb89ef22f99c351db25e",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12028,7 +12062,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "be7e4033809f6678b1d44571",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12046,7 +12080,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "eecf0ba8ce75446d5502e82d",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12064,7 +12098,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c222665ea514e2294c4538ef",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12082,7 +12116,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "69e0639e525f1d0db8c0c8f2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12100,7 +12134,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "7af37c724812d0b4e681b3e8",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12118,7 +12152,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "152f70fdcb89528709fca3dd",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12136,7 +12170,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "6f722e16117bc6c219b30213",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12154,7 +12188,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "82950c1e386fee72472aa239",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12172,7 +12206,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5f1d4f772f8c5fc608c2d904",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12190,7 +12224,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "fad94ff3efb6f72a854b625f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12208,7 +12242,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "58226b7562948ef90ce66c4f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12226,7 +12260,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "22dd2d116592213f4d1634a2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12244,7 +12278,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "cdefdbfc98b9130666f16a82",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12262,7 +12296,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "51051c7ebb794a281dc79172",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12280,7 +12314,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "0e5c56343394ab82782f548f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12298,7 +12332,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e4da283d3325827ee6404105",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12316,7 +12350,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "93343ea07a9be41058a70b96",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12334,7 +12368,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a74ec73db6ae5b118a2b6a77",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12352,7 +12386,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "0bc7ff55d729b41dae255e41",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12370,7 +12404,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "1a42501478e48f4a0ad68710",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12388,7 +12422,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d0bf0b0175fff2e9a239b6a0",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12406,7 +12440,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "cd999f663af01114adb71116",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12424,7 +12458,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "8d403454e24628fb895e0e3a",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12442,7 +12476,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d7dbe0be8c47d82ad64b7a9f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12460,7 +12494,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b5fd8bae5cebc8d45a2bc7b5",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12478,7 +12512,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5c310bccb0e7294a27ae6465",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12496,7 +12530,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "39cc5d84cfb19e5bc15bfbe8",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12514,7 +12548,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "6735a41c1276e7d599c5e2b3",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12532,7 +12566,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c2239cfcfb8a176502aba54b",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12550,7 +12584,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "956caa758058c637639ab95a",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12568,7 +12602,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "8f62b10317c74c3bda78d6a1",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12586,7 +12620,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "229d5574e1cd7216adff0378",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12604,7 +12638,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "0ea13a6786b9c28cbaab6638",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12622,7 +12656,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5114370be3a8bc3ad15ebb8e",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12640,7 +12674,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2245986b8131c8a13c202970",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12658,7 +12692,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f223150f1d04711947daf451",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12676,7 +12710,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d09f75c7fc5e683f1b27cf03",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12694,7 +12728,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d04bb821f63911e8232ba2ac",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12712,7 +12746,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "260da3b301938469d540025f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12730,7 +12764,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b5b567e1543c85262b63bc1e",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12748,7 +12782,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "1f70e47018a3dd10594d7006",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12766,7 +12800,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b585ab3346f596ba1f4a39b2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12784,7 +12818,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "285fc71c6eb9ff86a532b516",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12802,7 +12836,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e0416fc324d8a33667d628c7",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12820,7 +12854,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c48a41055d7452c1323eb27a",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12838,7 +12872,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "135541abfc9c615e40c936e2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12856,7 +12890,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c6dbdacf2349da3c061766a0",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12874,7 +12908,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c69c6dfb66ac7eba3b6bfab2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12892,7 +12926,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "725e4b7a9b6699b83c9a0c17",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12910,7 +12944,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4b661ba7086cf9c32e4d78db",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12928,7 +12962,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5d571ba4ed05c73912612f48",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12946,7 +12980,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "da563bcbba76bd5969aba166",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12964,7 +12998,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "063babdc7372a203c78f696c",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -12982,7 +13016,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "83967996e084b9445b5f7779",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13000,7 +13034,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "742e70a79c5b96469a3aa64a",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13018,7 +13052,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "eb2070fc8fd977caf428f949",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13036,7 +13070,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "979af869a56e1e0d6bfcc30f",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13054,7 +13088,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b9cff1916abf6ca2f3bb0813",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13072,7 +13106,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f6074ebe145708c53267d5c2",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13090,7 +13124,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "28b6cf2c9b3c069fbbc99d51",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13108,7 +13142,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2b5d22507577e1ff4d62a183",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13126,7 +13160,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "49f95d841d88222d95ddf8fe",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13144,7 +13178,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a6bc74c1c332dd9420c73388",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13162,7 +13196,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c0fcdb6df3a29d884b786442",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13180,7 +13214,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "91b160667fff989a8e5eb2ca",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13198,7 +13232,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "94a26880f6b532985c245111",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13216,7 +13250,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "678892cf1576d085f44cd891",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13234,7 +13268,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "532f8c0ebd0b23e83b0186a8",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13252,7 +13286,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "9997bff25b2c5b1c7a381ef9",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13270,7 +13304,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "92a00df6bf7d4bdf75924a98",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13288,7 +13322,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "87d8540c627794b627c4fa79",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13306,7 +13340,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f3f03ccd76bbd632963f506b",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13324,7 +13358,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "406091391c4b3d80317a59d3",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13342,7 +13376,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "dd58887bb3d3fb384322c3b5",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13360,7 +13394,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "aebe92ef94c821faab56e104",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13378,7 +13412,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "884abfda56eb8a1756481ac7",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13396,7 +13430,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f7329a2b7787f6a9573d8a3a",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13414,7 +13448,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "381b64bf8eacaa9ee09b6f00",
-      "observedAt": "2027-01-01T21:22:46.369Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13432,7 +13466,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "77f6c1a4365403f7bccd5fcb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13450,7 +13484,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "613d7900f4733c6cd52d2be6",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13468,7 +13502,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b7184def50d68924e5ba64d0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13486,7 +13520,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "9001e02f03db4942de2e3961",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13504,7 +13538,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "fa0534ddcbd274d3d34602ed",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13522,7 +13556,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a2690945bb0ecf6637bdf0fd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13540,7 +13574,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f11c3d58b2ba6406656d4e20",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13558,7 +13592,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "917547952b192c9e81550533",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13576,7 +13610,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "1188afb5bdfefedbe0b23eea",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13594,7 +13628,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "608e05008efc286071644a5f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13612,7 +13646,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2832ef66880f7d4093530482",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13630,7 +13664,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "889be60b0cb1d3044ad2141a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13648,7 +13682,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "6405e9e17ba68316a3f03985",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13666,7 +13700,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "87646d37181ea2d03a10e785",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13684,7 +13718,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "337ae8421940bf1bca34e79c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13702,7 +13736,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f4ccfddceef1dfe6b22e8fce",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13720,7 +13754,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "ee6803f0029950f6ad3014ee",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13738,7 +13772,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "8e5037d1d6177efe3cf0bc58",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13756,7 +13790,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a913a211a02a18606a1957dd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13774,7 +13808,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c334d0e1e9110a8ce4b1764d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13792,7 +13826,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4095789d4efd581dbbcc76a9",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13810,7 +13844,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2976c501c6f5330262e2e330",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13828,7 +13862,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "70c5e8f508ecaf9cb5d7d3fe",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13846,7 +13880,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "dd0315a93ec658f1e178279c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13864,7 +13898,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "7556db1004884211033047d0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13882,7 +13916,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "64146cdd5553e8302f900c64",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13900,7 +13934,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a31f4a46b6b8bc9d9af7f694",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.077Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13918,7 +13952,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "054b5e12e6e07ef39139f0bb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13936,7 +13970,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c0974cfb25c2e82b1f1f937a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13954,7 +13988,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "90dfe06e1bbafacd56d5db66",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13972,7 +14006,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c717ff24ac80b940c0ba30e4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -13990,7 +14024,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f0b83ba7fce9fb1c861154fa",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14008,7 +14042,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b097e6d499319dc19f54d2c0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14026,7 +14060,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c7349987bf71a93c85a207ab",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14044,7 +14078,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e61c8645bc89d6c569c5a28e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14062,7 +14096,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "366351353b80b4a6e5124eeb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14080,7 +14114,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e879f40251d18b1e7eb94d4a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14098,7 +14132,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "6b118bdae9c64e88458cdd3f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14116,7 +14150,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e8fe010238f57f1ff27efc98",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14134,7 +14168,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b9278f2bd0a7abfaebca7233",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14152,7 +14186,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d6a0d647165aa7f4e735e434",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14170,7 +14204,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "089c2fa800bdce1643785d98",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14188,7 +14222,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "78c681f6ef05d628ccbc5f80",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14206,7 +14240,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5fd0bb966334d279a636df82",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14224,7 +14258,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "ed227933f3614c950a251a84",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14242,7 +14276,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f15dd90e1e2d233fb1c16946",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14260,7 +14294,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f7ef23ddedd64735e88c0188",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14278,7 +14312,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e1ff88837740630166b8bc4f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14296,7 +14330,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4a4f6ab859d1beaab648e25c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14314,7 +14348,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2b8c1b3a52fef45f9454fed2",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14332,7 +14366,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f438e456ec248ceece6e67e7",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14350,7 +14384,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "94048733491f3e79dab4b249",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14368,7 +14402,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "baed99455d5d434319c7be16",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14386,7 +14420,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4e2e654173cb9402e66837f4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14404,7 +14438,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b9c33b0e657054a1c3ea5216",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14422,7 +14456,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "8afe7249184a3b8a97d6f071",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14440,7 +14474,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "3c817c399568045ff66b1a8f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14458,7 +14492,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "c05d6339a8352c2f502dd1de",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14476,7 +14510,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "37f0d0be52ffe542762730d7",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14494,7 +14528,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "40321946e7c1c11d365cf4a1",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14512,7 +14546,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "64ba1fa939a63169ea6465d6",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14530,7 +14564,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "ced6f6f045664b737e2c03ef",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14548,7 +14582,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "975e9b02af6c2c4b6a4a800a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14566,7 +14600,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "3c619cf2b44683f474627530",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14584,7 +14618,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "eb21e8294a5e081afe764a75",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14602,7 +14636,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a75f68e12bafeb3b6498fdbf",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14620,7 +14654,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4d155029596ef73f0349d361",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14638,7 +14672,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a977b339f86bd5d34e37bfb5",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14656,7 +14690,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "746c1c70212fc5af8b91af29",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14674,7 +14708,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d16d41e9a8541a5cc5525e3f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14692,7 +14726,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "26cba3f2f22a8a12fcb0b722",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14710,7 +14744,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "05d07c89ad632f090705bde4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14728,7 +14762,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "58a5b55828ed0d789b4fff5e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14746,7 +14780,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "82d66c7d7c6aee7e50f4e1da",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14764,7 +14798,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "46038762a9e8908e60f3fc0b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14782,7 +14816,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "ab34ee7aca3150bdcc8c1e01",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14800,7 +14834,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5e97ce7695334821db1dd22e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14818,7 +14852,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "3758b13510b5545862c9d936",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14836,7 +14870,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "2800f898dea4fba62dfbfd12",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14854,7 +14888,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "21fb73bde5e304f0bb1a802d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14872,7 +14906,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "8b7ef629ccb38bda79d7dd33",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14890,7 +14924,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f6431db6a0813aa1e5ba6485",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14908,7 +14942,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5ddc03c1b57054205867a3e8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14926,7 +14960,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "3471b62c4c664ade3e723049",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14944,7 +14978,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "01242b5076769b1157a4a7c4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14962,7 +14996,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "e09509515065d9e866aa878e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14980,7 +15014,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "5f1c9785b14ff5ad447893ef",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -14998,7 +15032,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "f79f08573c4986428383b76a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15016,7 +15050,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "4d1e6cff00a595e9ac8ed82b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15034,7 +15068,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "31508e8b29e47608de0cb476",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15052,7 +15086,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "b351d7828a751dbdfd458de4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15070,7 +15104,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "05e8780ff9b87ff3bb3c73e9",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15088,7 +15122,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "eee46238f3940df981201dae",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15106,7 +15140,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "3c854a373d372959e5ed45fd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15124,7 +15158,7 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "d142682790158fb4abccc6f3",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "FINRA Short Volume",
@@ -15142,14 +15176,14 @@ window.SIGNALDESK_DATA = {
       "quoteSource": null,
       "published": "2026-12-31T22:00:00.000Z",
       "eventId": "a85c96c01c7de7698823e60f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "LABD",
-      "name": "Direxion Daily S&P Biotech Bear 3X Shares",
-      "title": "Trending on StockTwits (#2)",
-      "url": "https://stocktwits.com/symbol/LABD",
+      "ticker": "USO",
+      "name": "United States Oil Fund",
+      "title": "Trending on StockTwits (#1)",
+      "url": "https://stocktwits.com/symbol/USO",
       "mentions": 5,
       "sentiment": 0,
       "priceMove": 0,
@@ -15157,16 +15191,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "7ea6c40db75034193985837b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "e60998ba06aee6a25546ef77",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corp.",
       "title": "Trending on StockTwits (#3)",
-      "url": "https://stocktwits.com/symbol/RCL",
+      "url": "https://stocktwits.com/symbol/LMT",
       "mentions": 5,
       "sentiment": 0,
       "priceMove": 0,
@@ -15174,33 +15208,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "47d9158672b2dc45aa9ac441",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "f792599d8ff17516f04da0a6",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "DAL",
-      "name": "Delta Air Lines, Inc.",
-      "title": "Trending on StockTwits (#4)",
-      "url": "https://stocktwits.com/symbol/DAL",
-      "mentions": 5,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "cf42c82c62d8cd1c948dc4f8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "IBB",
-      "name": "iShares Biotechnology ETF",
+      "ticker": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
       "title": "Trending on StockTwits (#5)",
-      "url": "https://stocktwits.com/symbol/IBB",
+      "url": "https://stocktwits.com/symbol/TLT",
       "mentions": 4,
       "sentiment": 0,
       "priceMove": 0,
@@ -15208,203 +15225,220 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "bc907b8eb1d691edeb798d6c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "8534cd2103a38db1f2192135",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "XLE",
+      "name": "Energy Select Sector SPDR Fund",
+      "title": "Trending on StockTwits (#6)",
+      "url": "https://stocktwits.com/symbol/XLE",
+      "mentions": 4,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "185738d14adba7b1ee875e18",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "TTD",
+      "name": "Trade Desk Inc",
+      "title": "Trending on StockTwits (#7)",
+      "url": "https://stocktwits.com/symbol/TTD",
+      "mentions": 4,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "47a591593050d5b3695a3c23",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "VG",
+      "name": "Venture Global Inc",
+      "title": "Trending on StockTwits (#8)",
+      "url": "https://stocktwits.com/symbol/VG",
+      "mentions": 4,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "c180a35889d069d5db6ed711",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc.",
+      "title": "Trending on StockTwits (#9)",
+      "url": "https://stocktwits.com/symbol/TXN",
+      "mentions": 4,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "84b444df72168eeb966dfe7c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF Trust",
+      "title": "Trending on StockTwits (#11)",
+      "url": "https://stocktwits.com/symbol/SPY",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "afbde2556c7f3eab20370450",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings Ltd",
+      "title": "Trending on StockTwits (#12)",
+      "url": "https://stocktwits.com/symbol/NCLH",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "0b1aacffad0538f0c7c9c09f",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "RTX",
+      "name": "Raytheon Technologies Corporation",
+      "title": "Trending on StockTwits (#13)",
+      "url": "https://stocktwits.com/symbol/RTX",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "7e53ac766f67a4dc0d904e80",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "AMGN",
+      "name": "AMGEN Inc.",
+      "title": "Trending on StockTwits (#14)",
+      "url": "https://stocktwits.com/symbol/AMGN",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "cc3323c97dddaea31a00ec84",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
       "ticker": "DKNG",
       "name": "DraftKings Inc",
-      "title": "Trending on StockTwits (#7)",
+      "title": "Trending on StockTwits (#15)",
       "url": "https://stocktwits.com/symbol/DKNG",
-      "mentions": 4,
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
+      "published": "2027-01-02T02:41:34.280Z",
       "eventId": "994b4d91f3022602ee1ab359",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "UUP",
-      "name": "Invesco DB US Dollar Index Bullish Fund",
-      "title": "Trending on StockTwits (#8)",
-      "url": "https://stocktwits.com/symbol/UUP",
-      "mentions": 4,
+      "ticker": "MAGS",
+      "name": "Roundhill Magnificent Seven ETF",
+      "title": "Trending on StockTwits (#16)",
+      "url": "https://stocktwits.com/symbol/MAGS",
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "dd35604adc82797458d647c4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "4cbe2664dafb30ee6a6e5ba1",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "TGTX",
+      "name": "TG Therapeutics Inc",
+      "title": "Trending on StockTwits (#17)",
+      "url": "https://stocktwits.com/symbol/TGTX",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "bd7b0f9b55107715f95179f0",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "HOOD",
+      "name": "Robinhood Markets Inc",
+      "title": "Trending on StockTwits (#18)",
+      "url": "https://stocktwits.com/symbol/HOOD",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "eff24c880ea18427a88064a9",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
       "ticker": "GBTC",
       "name": "Grayscale Bitcoin Trust",
-      "title": "Trending on StockTwits (#9)",
-      "url": "https://stocktwits.com/symbol/GBTC",
-      "mentions": 4,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "fb1796316c89db78a8c15f0f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "ROOT",
-      "name": "Root Inc",
-      "title": "Trending on StockTwits (#10)",
-      "url": "https://stocktwits.com/symbol/ROOT",
-      "mentions": 4,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "cb40087849610131f52dc432",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "AGNC",
-      "name": "AGNC Investment Corp",
-      "title": "Trending on StockTwits (#11)",
-      "url": "https://stocktwits.com/symbol/AGNC",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "cfa8c195ab6f9406159a4353",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "CMCSA",
-      "name": "Comcast Corp",
-      "title": "Trending on StockTwits (#12)",
-      "url": "https://stocktwits.com/symbol/CMCSA",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "ec498ca80cbcecfc8df98172",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "UAL",
-      "name": "United Airlines Holdings Inc",
-      "title": "Trending on StockTwits (#13)",
-      "url": "https://stocktwits.com/symbol/UAL",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "a4b325a3b7fe9d2971185405",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "CIBR",
-      "name": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
-      "title": "Trending on StockTwits (#14)",
-      "url": "https://stocktwits.com/symbol/CIBR",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "31a350941bab07250cd575d4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "FBTC",
-      "name": "Fidelity Wise Origin Bitcoin Fund",
-      "title": "Trending on StockTwits (#15)",
-      "url": "https://stocktwits.com/symbol/FBTC",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "0c361bfaa632ffb1c43f9e19",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "ZS",
-      "name": "Zscaler Inc",
-      "title": "Trending on StockTwits (#17)",
-      "url": "https://stocktwits.com/symbol/ZS",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "c51d04cec8b1779a5d33bd77",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "MRK",
-      "name": "Merck & Co Inc",
-      "title": "Trending on StockTwits (#18)",
-      "url": "https://stocktwits.com/symbol/MRK",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "dbe1039daeb047a3070ed42a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "XOM",
-      "name": "Exxon Mobil Corp",
       "title": "Trending on StockTwits (#19)",
-      "url": "https://stocktwits.com/symbol/XOM",
+      "url": "https://stocktwits.com/symbol/GBTC",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -15412,16 +15446,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "77760031340429e54c423647",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "fb1796316c89db78a8c15f0f",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "JACK",
-      "name": "Jack In The Box, Inc.",
+      "ticker": "EXK",
+      "name": "Endeavour Silver Corp.",
       "title": "Trending on StockTwits (#20)",
-      "url": "https://stocktwits.com/symbol/JACK",
+      "url": "https://stocktwits.com/symbol/EXK",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -15429,33 +15463,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "cd9ca4704f8b0ace15a88874",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "3ac910cd059b9fd0edda84b5",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "TQQQ",
-      "name": "ProShares UltraPro QQQ",
-      "title": "Trending on StockTwits (#21)",
-      "url": "https://stocktwits.com/symbol/TQQQ",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "c666c64115925df83021db80",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "StockTwits",
-      "ticker": "OMER",
-      "name": "Omeros Corp",
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Co",
       "title": "Trending on StockTwits (#22)",
-      "url": "https://stocktwits.com/symbol/OMER",
+      "url": "https://stocktwits.com/symbol/HPE",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -15463,16 +15480,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "5062802dac55cdea990279d5",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.280Z",
+      "eventId": "6797aa808a05cca33db9f4c6",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "GDX",
-      "name": "VanEck Gold Miners ETF",
+      "ticker": "KWEB",
+      "name": "KraneShares CSI China Internet ETF",
       "title": "Trending on StockTwits (#23)",
-      "url": "https://stocktwits.com/symbol/GDX",
+      "url": "https://stocktwits.com/symbol/KWEB",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -15480,16 +15497,33 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "bed8168e7f4db3a0604a07fd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "460073ba36e1d9552b35297c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "HD",
-      "name": "Home Depot, Inc.",
+      "ticker": "KLAC",
+      "name": "KLA Corp.",
+      "title": "Trending on StockTwits (#24)",
+      "url": "https://stocktwits.com/symbol/KLAC",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "ac0e0272071ba6ccd123865d",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "INTU",
+      "name": "Intuit Inc",
       "title": "Trending on StockTwits (#25)",
-      "url": "https://stocktwits.com/symbol/HD",
+      "url": "https://stocktwits.com/symbol/INTU",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -15497,16 +15531,33 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "8869eac434504c374ca32c6c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "daf020f411c4496780ff6aeb",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "JEPQ",
-      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
+      "ticker": "COIN",
+      "name": "Coinbase Global Inc",
+      "title": "Trending on StockTwits (#26)",
+      "url": "https://stocktwits.com/symbol/COIN",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "81fc387e4916d409f1ff143c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "RKT",
+      "name": "Rocket Companies Inc",
       "title": "Trending on StockTwits (#27)",
-      "url": "https://stocktwits.com/symbol/JEPQ",
+      "url": "https://stocktwits.com/symbol/RKT",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -15514,16 +15565,33 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "6ac46c52326ae7b6b938617f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "e457886f262e1138ca4397c1",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "UNG",
-      "name": "United States Natural Gas Fund, LP",
+      "ticker": "ANET",
+      "name": "Arista Networks Inc",
+      "title": "Trending on StockTwits (#28)",
+      "url": "https://stocktwits.com/symbol/ANET",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "d505ba32b97c3010de81aad0",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "StockTwits",
+      "ticker": "ALOY",
+      "name": "REalloys Inc.",
       "title": "Trending on StockTwits (#29)",
-      "url": "https://stocktwits.com/symbol/UNG",
+      "url": "https://stocktwits.com/symbol/ALOY",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -15531,16 +15599,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "47a7d3e0d2a557ab2886f92d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "b8d2be2d915232127397a439",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "StockTwits",
-      "ticker": "QNT",
-      "name": "Quantinuum Inc.",
+      "ticker": "ETH",
+      "name": "Grayscale Ethereum Mini Trust",
       "title": "Trending on StockTwits (#30)",
-      "url": "https://stocktwits.com/symbol/QNT",
+      "url": "https://stocktwits.com/symbol/ETH",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -15548,15 +15616,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.203Z",
-      "eventId": "583fb609a7d557755ae48d6c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.281Z",
+      "eventId": "f15226913969e7760d538c76",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "SPY",
       "name": "SPDR S&amp;P 500 ETF Trust",
-      "title": "76 social mentions on ApeWisdom (down from 300 a day ago)",
+      "title": "109 social mentions on ApeWisdom (down from 287 a day ago)",
       "url": "https://apewisdom.io/stocks/SPY/",
       "mentions": 6,
       "sentiment": 0,
@@ -15565,15 +15633,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "d679af7117d2c792646575f0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "title": "41 social mentions on ApeWisdom (down from 108 a day ago)",
+      "title": "36 social mentions on ApeWisdom (down from 104 a day ago)",
       "url": "https://apewisdom.io/stocks/NVDA/",
       "mentions": 5,
       "sentiment": 0,
@@ -15582,32 +15650,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "dcc398fe3006511bab3489db",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "MU",
-      "name": "Micron Technology",
-      "title": "21 social mentions on ApeWisdom (down from 130 a day ago)",
-      "url": "https://apewisdom.io/stocks/MU/",
-      "mentions": 4,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "df7e7ef90d731e66df67155e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "QQQ",
       "name": "Invesco QQQ ETF",
-      "title": "21 social mentions on ApeWisdom (down from 108 a day ago)",
+      "title": "29 social mentions on ApeWisdom (down from 96 a day ago)",
       "url": "https://apewisdom.io/stocks/QQQ/",
       "mentions": 4,
       "sentiment": 0,
@@ -15616,15 +15667,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "0f0e72ed83850029eddfee10",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "DTE",
       "name": "DTE Energy",
-      "title": "16 social mentions on ApeWisdom (down from 47 a day ago)",
+      "title": "19 social mentions on ApeWisdom (down from 39 a day ago)",
       "url": "https://apewisdom.io/stocks/DTE/",
       "mentions": 4,
       "sentiment": 0,
@@ -15633,15 +15684,32 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "9b40043d7320dcdea8c62e9e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "title": "15 social mentions on ApeWisdom (down from 126 a day ago)",
+      "url": "https://apewisdom.io/stocks/MU/",
+      "mentions": 4,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "df7e7ef90d731e66df67155e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "EU",
       "name": "enCore Energy",
-      "title": "14 social mentions on ApeWisdom (up from 7 a day ago)",
+      "title": "15 social mentions on ApeWisdom (up from 9 a day ago)",
       "url": "https://apewisdom.io/stocks/EU/",
       "mentions": 4,
       "sentiment": 0,
@@ -15650,16 +15718,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "3095b2b7428f473c17c427c8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "AMD",
-      "name": "AMD",
-      "title": "12 social mentions on ApeWisdom (up from 9 a day ago)",
-      "url": "https://apewisdom.io/stocks/AMD/",
+      "ticker": "JD",
+      "name": "Jingdong Mall",
+      "title": "12 social mentions on ApeWisdom (up from 1 a day ago)",
+      "url": "https://apewisdom.io/stocks/JD/",
       "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
@@ -15667,253 +15735,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "fbbfde4001e904acab60a8b9",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "SPCX",
-      "name": "SpaceX",
-      "title": "11 social mentions on ApeWisdom (down from 22 a day ago)",
-      "url": "https://apewisdom.io/stocks/SPCX/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "b613e1419dac40e4f533c0fa",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "title": "9 social mentions on ApeWisdom (down from 42 a day ago)",
-      "url": "https://apewisdom.io/stocks/TSLA/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "a5736031728384dd8ffac115",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "title": "8 social mentions on ApeWisdom (up from 4 a day ago)",
-      "url": "https://apewisdom.io/stocks/ICE/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "56c950bb13e73b05656e7377",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "GOOGL",
-      "name": "Alphabet (Google)",
-      "title": "8 social mentions on ApeWisdom (down from 20 a day ago)",
-      "url": "https://apewisdom.io/stocks/GOOGL/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "bc992349f44faeafff06c061",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "SNDK",
-      "name": "Sandisk",
-      "title": "8 social mentions on ApeWisdom (down from 21 a day ago)",
-      "url": "https://apewisdom.io/stocks/SNDK/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "5a753f9c9c51971205dede2e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "SOXL",
-      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-      "title": "7 social mentions on ApeWisdom (down from 20 a day ago)",
-      "url": "https://apewisdom.io/stocks/SOXL/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "a92e8e0a43bb0937c1bfd14c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "VTI",
-      "name": "Vanguard Total Stock Market ETF",
-      "title": "7 social mentions on ApeWisdom (up from 2 a day ago)",
-      "url": "https://apewisdom.io/stocks/VTI/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "755a676b6888d0641fafb490",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "RDDT",
-      "name": "Reddit",
-      "title": "7 social mentions on ApeWisdom (down from 8 a day ago)",
-      "url": "https://apewisdom.io/stocks/RDDT/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "8732447daa8e49a015ae202e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "TP",
-      "name": "Ticketplus",
-      "title": "7 social mentions on ApeWisdom (down from 7 a day ago)",
-      "url": "https://apewisdom.io/stocks/TP/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "1e71d9fbe6558f93794bea53",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "GOOG",
-      "name": "Alphabet (Google)",
-      "title": "6 social mentions on ApeWisdom (down from 31 a day ago)",
-      "url": "https://apewisdom.io/stocks/GOOG/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "e52dff08e2fabbeacd717d75",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "IT",
-      "name": "Gartner",
-      "title": "6 social mentions on ApeWisdom (down from 13 a day ago)",
-      "url": "https://apewisdom.io/stocks/IT/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "9ee38f6763581c18d272a61f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "ON",
-      "name": "ON Semiconductor",
-      "title": "6 social mentions on ApeWisdom (down from 42 a day ago)",
-      "url": "https://apewisdom.io/stocks/ON/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "b35c9c34983698e135930069",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "IQ",
-      "name": "iQIYI",
-      "title": "6 social mentions on ApeWisdom (up from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/IQ/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "1b2fbed3e0f5fe0fc96760db",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "BYD",
-      "name": "Boyd Gaming",
-      "title": "6 social mentions on ApeWisdom (down from 6 a day ago)",
-      "url": "https://apewisdom.io/stocks/BYD/",
-      "mentions": 3,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "dd6b25cb463a11fc23466c0a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "9aa49fd31fec2815d0df5377",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "VOO",
       "name": "Vanguard S&amp;P 500 ETF",
-      "title": "6 social mentions on ApeWisdom (down from 28 a day ago)",
+      "title": "12 social mentions on ApeWisdom (down from 24 a day ago)",
       "url": "https://apewisdom.io/stocks/VOO/",
       "mentions": 3,
       "sentiment": 0,
@@ -15922,152 +15752,237 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "45e54ed0b5f6f91597f65248",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "TSM",
-      "name": "TSMC",
-      "title": "5 social mentions on ApeWisdom (up from 4 a day ago)",
-      "url": "https://apewisdom.io/stocks/TSM/",
-      "mentions": 2,
+      "ticker": "SPCX",
+      "name": "SpaceX",
+      "title": "11 social mentions on ApeWisdom (down from 19 a day ago)",
+      "url": "https://apewisdom.io/stocks/SPCX/",
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "5fbf8346a1bd265a37c5a30e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "b613e1419dac40e4f533c0fa",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "INTC",
-      "name": "Intel",
-      "title": "5 social mentions on ApeWisdom (up from 2 a day ago)",
-      "url": "https://apewisdom.io/stocks/INTC/",
-      "mentions": 2,
+      "ticker": "IT",
+      "name": "Gartner",
+      "title": "9 social mentions on ApeWisdom (down from 10 a day ago)",
+      "url": "https://apewisdom.io/stocks/IT/",
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "de3112016a3fc352b1d2f1f1",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "ES",
-      "name": "Eversource Energy",
-      "title": "5 social mentions on ApeWisdom (down from 8 a day ago)",
-      "url": "https://apewisdom.io/stocks/ES/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "084d153463590681568b7afd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "NKE",
-      "name": "Nike",
-      "title": "5 social mentions on ApeWisdom (down from 13 a day ago)",
-      "url": "https://apewisdom.io/stocks/NKE/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "bcbc909757f8ba8e60d9422c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "title": "5 social mentions on ApeWisdom (down from 24 a day ago)",
-      "url": "https://apewisdom.io/stocks/PLTR/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "9d11c22bec43a748e06856e9",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "9ee38f6763581c18d272a61f",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "USO",
       "name": "United States Commodity Funds LLC - United States Oil Fund",
-      "title": "5 social mentions on ApeWisdom (up from 3 a day ago)",
+      "title": "9 social mentions on ApeWisdom (up from 7 a day ago)",
       "url": "https://apewisdom.io/stocks/USO/",
-      "mentions": 2,
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "3bf9e37031b36d4ab5c72237",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "APLD",
-      "name": "Applied Blockchain",
-      "title": "5 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/APLD/",
-      "mentions": 2,
+      "ticker": "TSM",
+      "name": "TSMC",
+      "title": "8 social mentions on ApeWisdom (up from 1 a day ago)",
+      "url": "https://apewisdom.io/stocks/TSM/",
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "5ac181dda7716ce1bddd17ce",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "5fbf8346a1bd265a37c5a30e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "AAPL",
-      "name": "Apple",
-      "title": "4 social mentions on ApeWisdom (down from 11 a day ago)",
-      "url": "https://apewisdom.io/stocks/AAPL/",
-      "mentions": 2,
+      "ticker": "AMD",
+      "name": "AMD",
+      "title": "8 social mentions on ApeWisdom (down from 15 a day ago)",
+      "url": "https://apewisdom.io/stocks/AMD/",
+      "mentions": 3,
       "sentiment": 0,
       "priceMove": 0,
       "relativeVolume": 1,
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "9696f4b3fafd6ee19e186580",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "fbbfde4001e904acab60a8b9",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "IQ",
+      "name": "iQIYI",
+      "title": "7 social mentions on ApeWisdom (up from 5 a day ago)",
+      "url": "https://apewisdom.io/stocks/IQ/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "1b2fbed3e0f5fe0fc96760db",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "WTI",
+      "name": "W&amp;T Offshore",
+      "title": "7 social mentions on ApeWisdom (up from 2 a day ago)",
+      "url": "https://apewisdom.io/stocks/WTI/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "3780e4a5339000684500d304",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "TP",
+      "name": "Ticketplus",
+      "title": "7 social mentions on ApeWisdom (up from 6 a day ago)",
+      "url": "https://apewisdom.io/stocks/TP/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "1e71d9fbe6558f93794bea53",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "AMZN",
       "name": "Amazon",
-      "title": "4 social mentions on ApeWisdom (down from 4 a day ago)",
+      "title": "6 social mentions on ApeWisdom (down from 6 a day ago)",
       "url": "https://apewisdom.io/stocks/AMZN/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "ca1c0733c0db36f4980ccd8a",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "INTC",
+      "name": "Intel",
+      "title": "6 social mentions on ApeWisdom (up from 5 a day ago)",
+      "url": "https://apewisdom.io/stocks/INTC/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "de3112016a3fc352b1d2f1f1",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "title": "6 social mentions on ApeWisdom (up from 1 a day ago)",
+      "url": "https://apewisdom.io/stocks/NFLX/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "5e068e75d37a7c6a6122fd51",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "title": "6 social mentions on ApeWisdom (down from 14 a day ago)",
+      "url": "https://apewisdom.io/stocks/PLTR/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "9d11c22bec43a748e06856e9",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "JUST",
+      "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF",
+      "title": "6 social mentions on ApeWisdom (down from 8 a day ago)",
+      "url": "https://apewisdom.io/stocks/JUST/",
+      "mentions": 3,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "1a27fd3e8e903175f26d76ee",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "GOOG",
+      "name": "Alphabet (Google)",
+      "title": "5 social mentions on ApeWisdom (down from 28 a day ago)",
+      "url": "https://apewisdom.io/stocks/GOOG/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16075,15 +15990,100 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "ca1c0733c0db36f4980ccd8a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "e52dff08e2fabbeacd717d75",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "COF",
+      "name": "Capital One",
+      "title": "5 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/COF/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "8a18c4747983af7c8cebbf97",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "BYD",
+      "name": "Boyd Gaming",
+      "title": "5 social mentions on ApeWisdom (down from 7 a day ago)",
+      "url": "https://apewisdom.io/stocks/BYD/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "dd6b25cb463a11fc23466c0a",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "title": "5 social mentions on ApeWisdom (down from 7 a day ago)",
+      "url": "https://apewisdom.io/stocks/BE/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "6643ba3c05b7e1d85f429187",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "UAE",
+      "name": "BlackRock Institutional Trust Company N.A. - iShares MSCI UAE ETF",
+      "title": "5 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/UAE/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "04314f328a95b60dc8a86967",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "title": "5 social mentions on ApeWisdom (down from 6 a day ago)",
+      "url": "https://apewisdom.io/stocks/VTI/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "755a676b6888d0641fafb490",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "AVGO",
       "name": "Broadcom",
-      "title": "4 social mentions on ApeWisdom (up from 2 a day ago)",
+      "title": "4 social mentions on ApeWisdom (down from 4 a day ago)",
       "url": "https://apewisdom.io/stocks/AVGO/",
       "mentions": 2,
       "sentiment": 0,
@@ -16092,16 +16092,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.512Z",
       "eventId": "181f4495c94fabfd7a626cea",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "DEI",
-      "name": "Douglas Emmett",
-      "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/DEI/",
+      "ticker": "ALL",
+      "name": "Allstate",
+      "title": "4 social mentions on ApeWisdom (down from 9 a day ago)",
+      "url": "https://apewisdom.io/stocks/ALL/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16109,16 +16109,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "7713beb1099f89c2156ca449",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "c9b9df188557b3475ac68766",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "BB",
-      "name": "BlackBerry",
-      "title": "4 social mentions on ApeWisdom (down from 11 a day ago)",
-      "url": "https://apewisdom.io/stocks/BB/",
+      "ticker": "NYT",
+      "name": "New York Times",
+      "title": "4 social mentions on ApeWisdom (down from 4 a day ago)",
+      "url": "https://apewisdom.io/stocks/NYT/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16126,9 +16126,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "98c6d893f15dd58632f54519",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.512Z",
+      "eventId": "d64e835ff9c5c3923d0e9f81",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "AM",
+      "name": "Antero Midstream",
+      "title": "4 social mentions on ApeWisdom (down from 15 a day ago)",
+      "url": "https://apewisdom.io/stocks/AM/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "2d30f3ad7725768825bc435b",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16143,202 +16160,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "8e4c60074043d320a7afba85",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "title": "4 social mentions on ApeWisdom (down from 11 a day ago)",
-      "url": "https://apewisdom.io/stocks/MSTR/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "60e1425d00a37611c1b48948",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "AMC",
-      "name": "AMC Entertainment",
-      "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/AMC/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "70dcb7c5dbde1bc3fd1d9153",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "META",
-      "name": "Meta Platforms (Facebook)",
-      "title": "4 social mentions on ApeWisdom (down from 9 a day ago)",
-      "url": "https://apewisdom.io/stocks/META/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "d3cacc0993e3858739128043",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "RR",
-      "name": "Richtech Robotics",
-      "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/RR/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "31a58ade27b5abe19f85693d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "title": "3 social mentions on ApeWisdom (down from 12 a day ago)",
-      "url": "https://apewisdom.io/stocks/MSFT/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "dc61deb65ba11b88b50f8e54",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "CME",
-      "name": "CME Group",
-      "title": "3 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/CME/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "6dbc0c53d87675a7f90513e7",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "DOW",
-      "name": "Dow",
-      "title": "3 social mentions on ApeWisdom (down from 6 a day ago)",
-      "url": "https://apewisdom.io/stocks/DOW/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "7286e4b5a2e1aca758467fc4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "REAL",
-      "name": "The RealReal",
-      "title": "3 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/REAL/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "3462a107762d21e4413c2948",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "OC",
-      "name": "Owens Corning",
-      "title": "3 social mentions on ApeWisdom (up from 2 a day ago)",
-      "url": "https://apewisdom.io/stocks/OC/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "d4e7d1733fb09f6c82b9726d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "AM",
-      "name": "Antero Midstream",
-      "title": "3 social mentions on ApeWisdom (down from 15 a day ago)",
-      "url": "https://apewisdom.io/stocks/AM/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "2d30f3ad7725768825bc435b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "JUST",
-      "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF",
-      "title": "3 social mentions on ApeWisdom (down from 7 a day ago)",
-      "url": "https://apewisdom.io/stocks/JUST/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "1a27fd3e8e903175f26d76ee",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "VXUS",
       "name": "Vanguard Group, Inc. - Vanguard Total International Stock ETF",
-      "title": "3 social mentions on ApeWisdom (down from 3 a day ago)",
+      "title": "4 social mentions on ApeWisdom (up from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/VXUS/",
       "mentions": 2,
       "sentiment": 0,
@@ -16347,32 +16177,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "f3092d621112aa981c661f29",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "VT",
-      "name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF",
-      "title": "3 social mentions on ApeWisdom (up from 2 a day ago)",
-      "url": "https://apewisdom.io/stocks/VT/",
-      "mentions": 2,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "4f1b4e7e2b9d5562cc2d7a48",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "TLT",
       "name": "BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea",
-      "title": "3 social mentions on ApeWisdom (down from 20 a day ago)",
+      "title": "4 social mentions on ApeWisdom (down from 18 a day ago)",
       "url": "https://apewisdom.io/stocks/TLT/",
       "mentions": 2,
       "sentiment": 0,
@@ -16381,9 +16194,213 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "e09ae43ba055f8919618c568",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "title": "4 social mentions on ApeWisdom (down from 7 a day ago)",
+      "url": "https://apewisdom.io/stocks/MSTR/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "60e1425d00a37611c1b48948",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "BOOM",
+      "name": "Dynamic Materials Corporation",
+      "title": "4 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/BOOM/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "40422a059ab7b8e2822d54ac",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "CIA",
+      "name": "Citizens Inc",
+      "title": "4 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/CIA/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "bdd7c50b25ce95626a3509a0",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "title": "4 social mentions on ApeWisdom (down from 19 a day ago)",
+      "url": "https://apewisdom.io/stocks/GOOGL/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "bc992349f44faeafff06c061",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "RR",
+      "name": "Richtech Robotics",
+      "title": "4 social mentions on ApeWisdom (up from 2 a day ago)",
+      "url": "https://apewisdom.io/stocks/RR/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "31a58ade27b5abe19f85693d",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "title": "3 social mentions on ApeWisdom (down from 6 a day ago)",
+      "url": "https://apewisdom.io/stocks/ICE/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "56c950bb13e73b05656e7377",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "IP",
+      "name": "International Paper",
+      "title": "3 social mentions on ApeWisdom (down from 10 a day ago)",
+      "url": "https://apewisdom.io/stocks/IP/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "42bd40a0307ea4ba19297a7e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "ON",
+      "name": "ON Semiconductor",
+      "title": "3 social mentions on ApeWisdom (down from 44 a day ago)",
+      "url": "https://apewisdom.io/stocks/ON/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "b35c9c34983698e135930069",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "SA",
+      "name": "Seabridge Gold",
+      "title": "3 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/SA/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "79b77d4ea41a82bbab80d6f8",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "BB",
+      "name": "BlackBerry",
+      "title": "3 social mentions on ApeWisdom (down from 7 a day ago)",
+      "url": "https://apewisdom.io/stocks/BB/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "98c6d893f15dd58632f54519",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "SOXL",
+      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+      "title": "3 social mentions on ApeWisdom (down from 26 a day ago)",
+      "url": "https://apewisdom.io/stocks/SOXL/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "a92e8e0a43bb0937c1bfd14c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "MAGA",
+      "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+      "title": "3 social mentions on ApeWisdom (down from 3 a day ago)",
+      "url": "https://apewisdom.io/stocks/MAGA/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "89b13ebcdee7b3686394915c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16398,16 +16415,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "4f9d9e2fa948774cd4b4ee98",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "GME",
-      "name": "GameStop",
-      "title": "3 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/GME/",
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
+      "title": "3 social mentions on ApeWisdom (up from 2 a day ago)",
+      "url": "https://apewisdom.io/stocks/AMC/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16415,16 +16432,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "6d78a829d2d795d785bc1dfd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "70dcb7c5dbde1bc3fd1d9153",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "DTC",
-      "name": "Solo Brands",
-      "title": "3 social mentions on ApeWisdom (down from 13 a day ago)",
-      "url": "https://apewisdom.io/stocks/DTC/",
+      "ticker": "APLD",
+      "name": "Applied Blockchain",
+      "title": "3 social mentions on ApeWisdom (up from 1 a day ago)",
+      "url": "https://apewisdom.io/stocks/APLD/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16432,16 +16449,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "c78b437957c1e5baf443ac9c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "5ac181dda7716ce1bddd17ce",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "NBIS",
-      "name": "Nebius Group",
-      "title": "3 social mentions on ApeWisdom (down from 8 a day ago)",
-      "url": "https://apewisdom.io/stocks/NBIS/",
+      "ticker": "META",
+      "name": "Meta Platforms (Facebook)",
+      "title": "3 social mentions on ApeWisdom (down from 10 a day ago)",
+      "url": "https://apewisdom.io/stocks/META/",
       "mentions": 2,
       "sentiment": 0,
       "priceMove": 0,
@@ -16449,9 +16466,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "8555180e5d813e404735c0e1",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "d3cacc0993e3858739128043",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "title": "3 social mentions on ApeWisdom (down from 11 a day ago)",
+      "url": "https://apewisdom.io/stocks/RDDT/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "8732447daa8e49a015ae202e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16466,16 +16500,33 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "533b652d316d3583b80d6294",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/ORCL/",
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "title": "3 social mentions on ApeWisdom (down from 21 a day ago)",
+      "url": "https://apewisdom.io/stocks/SNDK/",
+      "mentions": 2,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "5a753f9c9c51971205dede2e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "title": "2 social mentions on ApeWisdom (down from 10 a day ago)",
+      "url": "https://apewisdom.io/stocks/MSFT/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16483,16 +16534,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "1abf639665727d3de1c858cb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "dc61deb65ba11b88b50f8e54",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "CHTR",
-      "name": "Charter Communications",
+      "ticker": "CME",
+      "name": "CME Group",
       "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/CHTR/",
+      "url": "https://apewisdom.io/stocks/CME/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16500,16 +16551,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "d85735561ce1ff56eba10969",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "6dbc0c53d87675a7f90513e7",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "ALL",
-      "name": "Allstate",
-      "title": "2 social mentions on ApeWisdom (down from 9 a day ago)",
-      "url": "https://apewisdom.io/stocks/ALL/",
+      "ticker": "ES",
+      "name": "Eversource Energy",
+      "title": "2 social mentions on ApeWisdom (down from 11 a day ago)",
+      "url": "https://apewisdom.io/stocks/ES/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16517,15 +16568,49 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "c9b9df188557b3475ac68766",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "084d153463590681568b7afd",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "GM",
+      "name": "General Motors",
+      "title": "2 social mentions on ApeWisdom (down from 6 a day ago)",
+      "url": "https://apewisdom.io/stocks/GM/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "d249f16c0d463f876d85983e",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "NKE",
+      "name": "Nike",
+      "title": "2 social mentions on ApeWisdom (down from 15 a day ago)",
+      "url": "https://apewisdom.io/stocks/NKE/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "bcbc909757f8ba8e60d9422c",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "NOW",
       "name": "ServiceNow",
-      "title": "2 social mentions on ApeWisdom (down from 8 a day ago)",
+      "title": "2 social mentions on ApeWisdom (down from 7 a day ago)",
       "url": "https://apewisdom.io/stocks/NOW/",
       "mentions": 1,
       "sentiment": 0,
@@ -16534,33 +16619,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "8598a723964e59af2da6a09c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "WEN",
-      "name": "Wendy’s Company",
-      "title": "2 social mentions on ApeWisdom (down from 7 a day ago)",
-      "url": "https://apewisdom.io/stocks/WEN/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "6ff060480d4c9a470f7db344",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "OTLK",
-      "name": "Outlook Therapeutics",
+      "ticker": "REAL",
+      "name": "The RealReal",
       "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/OTLK/",
+      "url": "https://apewisdom.io/stocks/REAL/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16568,101 +16636,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "53572793a4821d9a5ec73a81",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "3462a107762d21e4413c2948",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "NYT",
-      "name": "New York Times",
-      "title": "2 social mentions on ApeWisdom (down from 8 a day ago)",
-      "url": "https://apewisdom.io/stocks/NYT/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "d64e835ff9c5c3923d0e9f81",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "WTI",
-      "name": "W&amp;T Offshore",
-      "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/WTI/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "3780e4a5339000684500d304",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "IBKR",
-      "name": "Interactive Brokers",
-      "title": "2 social mentions on ApeWisdom (down from 2 a day ago)",
-      "url": "https://apewisdom.io/stocks/IBKR/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "4333b110823685521209845a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "title": "2 social mentions on ApeWisdom (down from 11 a day ago)",
-      "url": "https://apewisdom.io/stocks/CRWD/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "669c42daadd159ed797a8219",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "title": "2 social mentions on ApeWisdom (down from 28 a day ago)",
-      "url": "https://apewisdom.io/stocks/PANW/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "8782801aac4daeeaeaea001c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "HBM",
-      "name": "Hudbay Minerals",
+      "ticker": "OC",
+      "name": "Owens Corning",
       "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/HBM/",
+      "url": "https://apewisdom.io/stocks/OC/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16670,16 +16653,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "5915ece0a1e30d22e9aad050",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "d4e7d1733fb09f6c82b9726d",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "BE",
-      "name": "Bloom Energy",
-      "title": "2 social mentions on ApeWisdom (down from 6 a day ago)",
-      "url": "https://apewisdom.io/stocks/BE/",
+      "ticker": "OR",
+      "name": "Osisko Gold Royalties",
+      "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
+      "url": "https://apewisdom.io/stocks/OR/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16687,9 +16670,43 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "6643ba3c05b7e1d85f429187",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "59a6e1c622d11b3f203ffd44",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "ET",
+      "name": "Energy Transfer Partners",
+      "title": "2 social mentions on ApeWisdom (down from 13 a day ago)",
+      "url": "https://apewisdom.io/stocks/ET/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "75d046e481090c6c61ae07fa",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "DEI",
+      "name": "Douglas Emmett",
+      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
+      "url": "https://apewisdom.io/stocks/DEI/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "7713beb1099f89c2156ca449",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16704,16 +16721,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "baac4a5928f775a43223f18f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "MAGA",
-      "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
-      "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/MAGA/",
+      "ticker": "GLD",
+      "name": "SSgA SPDR Gold Shares",
+      "title": "2 social mentions on ApeWisdom (down from 6 a day ago)",
+      "url": "https://apewisdom.io/stocks/GLD/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16721,16 +16738,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "89b13ebcdee7b3686394915c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "630e5e6205861ccdc3a948d1",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "CIBR",
-      "name": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurit",
-      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/CIBR/",
+      "ticker": "YOU",
+      "name": "CLEAR Secure",
+      "title": "2 social mentions on ApeWisdom (down from 9 a day ago)",
+      "url": "https://apewisdom.io/stocks/YOU/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16738,16 +16755,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "ae515bf17e0d8f3e0d88deef",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "882be5fae322a23ff31cbd97",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "KW",
-      "name": "Kennedy Wilson",
-      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/KW/",
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "title": "2 social mentions on ApeWisdom (down from 5 a day ago)",
+      "url": "https://apewisdom.io/stocks/ASTS/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -16755,32 +16772,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "f85c469aa24bde63835aae07",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "OG",
-      "name": "Onion Global",
-      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
-      "url": "https://apewisdom.io/stocks/OG/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "0d85adf02f3b429417ee20d5",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "e4669baed6059da83f70ee94",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "CD",
       "name": "Chindata",
-      "title": "2 social mentions on ApeWisdom (down from 15 a day ago)",
+      "title": "2 social mentions on ApeWisdom (down from 10 a day ago)",
       "url": "https://apewisdom.io/stocks/CD/",
       "mentions": 1,
       "sentiment": 0,
@@ -16789,15 +16789,49 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "0dc909f3a3bbad1b36c65eeb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "NEXT",
+      "name": "NextDecade Corp",
+      "title": "2 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/NEXT/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "b43dc35fb4e61db9ee278bb3",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "LOT",
+      "name": "Lotus Technology",
+      "title": "2 social mentions on ApeWisdom (down from 3 a day ago)",
+      "url": "https://apewisdom.io/stocks/LOT/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "e312dd395dd18e4b789b7f83",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "DJT",
       "name": "Trump Media &amp; Technology Group",
-      "title": "2 social mentions on ApeWisdom (down from 9 a day ago)",
+      "title": "2 social mentions on ApeWisdom (down from 7 a day ago)",
       "url": "https://apewisdom.io/stocks/DJT/",
       "mentions": 1,
       "sentiment": 0,
@@ -16806,26 +16840,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "eb528111784b39bd1142a34e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "RBRK",
-      "name": "Rubrik",
-      "title": "2 social mentions on ApeWisdom (up from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/RBRK/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "e1b66efab423c7f7fa6260fd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16840,15 +16857,49 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "92b7840bdf1030124a6ce93f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "title": "2 social mentions on ApeWisdom (down from 9 a day ago)",
+      "url": "https://apewisdom.io/stocks/NBIS/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "8555180e5d813e404735c0e1",
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "title": "1 social mentions on ApeWisdom (down from 13 a day ago)",
+      "url": "https://apewisdom.io/stocks/AAPL/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "9696f4b3fafd6ee19e186580",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "WMT",
       "name": "Walmart",
-      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 4 a day ago)",
       "url": "https://apewisdom.io/stocks/WMT/",
       "mentions": 1,
       "sentiment": 0,
@@ -16857,9 +16908,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "be5fdd49f0a31bbb1fff9ce3",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16874,9 +16925,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "52bf5d9633fb92954b41d3d8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16891,9 +16942,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "edaf5814507aa2bc6ba21b14",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16908,9 +16959,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "37bc9e2affcc300c6a3b7002",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "title": "1 social mentions on ApeWisdom (down from 46 a day ago)",
+      "url": "https://apewisdom.io/stocks/TSLA/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "a5736031728384dd8ffac115",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16925,9 +16993,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "4d968a3d52ffdb7f75086474",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16942,9 +17010,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "ab67ac8ea32c072fa47aa078",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "DIS",
+      "name": "Walt Disney",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/DIS/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "3bd58df369f1c0b59d79c297",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16959,9 +17044,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "3ec0a6dd2fb5d94dd9c76bb1",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16976,9 +17061,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "6833ea169ee139737324b082",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -16993,9 +17078,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "2e4e14f1a765c3eb4bea0662",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17010,9 +17095,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "a658c6dcedaf4714d924f3aa",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17027,16 +17112,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "fb2016a8ea2a800cebe12ddb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/NFLX/",
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "title": "1 social mentions on ApeWisdom (down from 4 a day ago)",
+      "url": "https://apewisdom.io/stocks/ORCL/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -17044,9 +17129,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
-      "eventId": "5e068e75d37a7c6a6122fd51",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "1abf639665727d3de1c858cb",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17061,9 +17146,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "7b00959bfba7507cd513cf3c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17078,9 +17163,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "1189ba9eebecf4ec60074b0b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17095,15 +17180,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "773edec4c2b629ea57642e05",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/LLY/",
       "mentions": 1,
       "sentiment": 0,
@@ -17112,9 +17197,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "52789afd9a477e24893c8480",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17129,9 +17214,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "10899ec2070d63905cf8922a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17146,9 +17231,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "d1d70d009bb900bb763472ee",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17163,9 +17248,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "5049de813c7b9ddb661d4867",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "title": "1 social mentions on ApeWisdom (down from 3 a day ago)",
+      "url": "https://apewisdom.io/stocks/CHTR/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "d85735561ce1ff56eba10969",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17180,9 +17282,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "0bb6c59e74fe1ce3b7826e11",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "AMT",
+      "name": "American Tower",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/AMT/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.513Z",
+      "eventId": "8b3773ceb50e9cc73b231065",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17197,9 +17316,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.513Z",
       "eventId": "60c7f0e02c9a19181a3adbaf",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17214,15 +17333,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "115ea1a699a7350b160c075f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "AXP",
       "name": "American Express",
-      "title": "1 social mentions on ApeWisdom",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/AXP/",
       "mentions": 1,
       "sentiment": 0,
@@ -17231,9 +17350,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "f52fce6ff9fff8736b955604",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17248,9 +17367,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.595Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "c10a7a74c6d61ce1a3e17ee6",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17265,9 +17384,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "b3661f1930e8b2bb156c3fe0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17282,9 +17401,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "69aa4281b748932bedd84118",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17299,26 +17418,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "0ef964a4445f6e6f75292d97",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "BLK",
-      "name": "BlackRock",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/BLK/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "7caf78b9809d97f137a177f2",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17333,9 +17435,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "09ad45dd59855ec82a27fd92",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17350,9 +17452,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "454f0702b173ae511b177895",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17367,9 +17469,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "a81eeb2df5859940221f65c7",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17384,9 +17486,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "d6e2f7ef8bc21710a8cf8d71",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17401,9 +17503,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "fe9bb62b5d728af3bb41e4bf",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17418,9 +17520,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "1408076a1a21d1f9adfaaa35",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17435,15 +17537,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "3c7b3c418719981ea2c78ccd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "DAL",
       "name": "Delta Air Lines",
-      "title": "1 social mentions on ApeWisdom",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/DAL/",
       "mentions": 1,
       "sentiment": 0,
@@ -17452,9 +17554,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "5c6881de430c35948a99e35d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17469,15 +17571,32 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "a187d92137606ea8ed5db361",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "DOW",
+      "name": "Dow",
+      "title": "1 social mentions on ApeWisdom (down from 10 a day ago)",
+      "url": "https://apewisdom.io/stocks/DOW/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "7286e4b5a2e1aca758467fc4",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "EBAY",
       "name": "eBay",
-      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/EBAY/",
       "mentions": 1,
       "sentiment": 0,
@@ -17486,9 +17605,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "8475b4cbb447888abb5a50ff",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17503,9 +17622,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "fcf7a8cff0fbb7c7ba12b72b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17520,9 +17639,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "437ca0663723cadcf2a2e61f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17537,9 +17656,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "b79dd57acb41f9d08c6df73e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "FOX",
+      "name": "Fox Corporation",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/FOX/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "ab029add9cc13d4211ddb922",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17554,9 +17690,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "6c0cccaf5ba4e2edafd9992d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "GPS",
+      "name": "Gap Inc.",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/GPS/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "d3e5b66836f36d36beb9fa3a",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17571,9 +17724,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "ca944fc13b4d7c8189bbf35c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17588,32 +17741,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "55b19bc57cc0e4613be81cfc",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "GM",
-      "name": "General Motors",
-      "title": "1 social mentions on ApeWisdom (down from 6 a day ago)",
-      "url": "https://apewisdom.io/stocks/GM/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "d249f16c0d463f876d85983e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "GL",
       "name": "Globe Life",
-      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/GL/",
       "mentions": 1,
       "sentiment": 0,
@@ -17622,9 +17758,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "acc513b4f62625b2aea5b80f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17639,9 +17775,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "03c28d018a7baaf4603f3182",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17656,9 +17792,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "b72673afe3c51c5d891fbcb5",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17673,9 +17809,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "4478c5b3eb3425d6e7ca791f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17690,26 +17826,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "f63ddcd33b305d71d430d9d9",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "IP",
-      "name": "International Paper",
-      "title": "1 social mentions on ApeWisdom (down from 10 a day ago)",
-      "url": "https://apewisdom.io/stocks/IP/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "42bd40a0307ea4ba19297a7e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17724,9 +17843,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "154b2374fa4a7332be66ae91",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17741,9 +17860,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "e9c86d3f98a9260547f2374f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17758,9 +17877,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "eb77693d0910f31cde295ce1",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17775,15 +17894,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "507d6dd519a0d69180fe17f4",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "LEN",
       "name": "Lennar",
-      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 4 a day ago)",
       "url": "https://apewisdom.io/stocks/LEN/",
       "mentions": 1,
       "sentiment": 0,
@@ -17792,9 +17911,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "df63f755d5dad921dbfa24ed",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17809,9 +17928,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "6b052465d0bd998e31baa961",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17826,9 +17945,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "4b6d47a552664cfac7d70862",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17843,9 +17962,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "e09b6046c4518b357a7e2b08",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "NOC",
+      "name": "Northrop Grumman",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/NOC/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "2a2de2bbaee62fa79d1b793b",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17860,9 +17996,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "2d7c8ec8f1381d09e7d88567",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17877,15 +18013,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "3c11b529c74adca3590f7dab",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "PNC",
       "name": "PNC Financial Services",
-      "title": "1 social mentions on ApeWisdom",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/PNC/",
       "mentions": 1,
       "sentiment": 0,
@@ -17894,9 +18030,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "da70945d7f27998f117f7303",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17911,15 +18047,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "464220ab91f73e8e049825b6",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "PSA",
       "name": "Public Storage",
-      "title": "1 social mentions on ApeWisdom (down from 7 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 8 a day ago)",
       "url": "https://apewisdom.io/stocks/PSA/",
       "mentions": 1,
       "sentiment": 0,
@@ -17928,9 +18064,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "1b4c41b242f0ea846791e86f",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17945,15 +18081,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "bb35785216c7eccbe21b081d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "DGX",
       "name": "Quest Diagnostics",
-      "title": "1 social mentions on ApeWisdom",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/DGX/",
       "mentions": 1,
       "sentiment": 0,
@@ -17962,9 +18098,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "a79f4250fb292ebe77f9bee0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17979,9 +18115,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "16002c1c9b80257cfdfff769",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -17996,9 +18132,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "3623be869d1d858bae16b9fe",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18013,15 +18149,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "142feb3a7226a3fe76e00d9d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "SO",
       "name": "Southern Company",
-      "title": "1 social mentions on ApeWisdom (down from 7 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 5 a day ago)",
       "url": "https://apewisdom.io/stocks/SO/",
       "mentions": 1,
       "sentiment": 0,
@@ -18030,9 +18166,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "b67a498c6ea8cbc9dc591204",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18047,9 +18183,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "88817e737b912f8c41462789",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18064,9 +18200,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "6ba896d8e677d2491c041733",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18081,15 +18217,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "da317a7be06d3bf05c56e436",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "UA",
       "name": "Under Armour",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 3 a day ago)",
       "url": "https://apewisdom.io/stocks/UA/",
       "mentions": 1,
       "sentiment": 0,
@@ -18098,9 +18234,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "23428d824e64b874fda12604",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18115,9 +18251,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "7cba4fb8bc36b791be228984",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18132,15 +18268,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "798e94468765fa015631676c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "WY",
       "name": "Weyerhaeuser",
-      "title": "1 social mentions on ApeWisdom",
+      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
       "url": "https://apewisdom.io/stocks/WY/",
       "mentions": 1,
       "sentiment": 0,
@@ -18149,9 +18285,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "0f09149626259ce7743b9a34",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18166,15 +18302,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "983317d6c28b12d855e7503d",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "JPM",
       "name": "JPMorgan Chase",
-      "title": "1 social mentions on ApeWisdom (down from 6 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 7 a day ago)",
       "url": "https://apewisdom.io/stocks/JPM/",
       "mentions": 1,
       "sentiment": 0,
@@ -18183,9 +18319,26 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "cdfbacea91e73c51902520a8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
+    },
+    {
+      "source": "ApeWisdom",
+      "ticker": "UNH",
+      "name": "UnitedHealth",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/UNH/",
+      "mentions": 1,
+      "sentiment": 0,
+      "priceMove": 0,
+      "relativeVolume": 1,
+      "lastPrice": null,
+      "quoteAsOf": null,
+      "quoteSource": null,
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "9decf7075754e2f98cc40afd",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18200,9 +18353,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "fa1f2d3eb09eb8eadb9ce6cc",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18217,15 +18370,15 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "86e5b76c91049743cc64489c",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
       "ticker": "CRM",
       "name": "Salesforce",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
+      "title": "1 social mentions on ApeWisdom (down from 2 a day ago)",
       "url": "https://apewisdom.io/stocks/CRM/",
       "mentions": 1,
       "sentiment": 0,
@@ -18234,26 +18387,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "36194a9b8db8b19fe2ceaae3",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "BK",
-      "name": "Bank of New York Mellon",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/BK/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "9d7b539ed324bc94eb7c8c92",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18268,9 +18404,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "326fc75c08fa27fb4f3faa4a",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18285,9 +18421,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "2b5fffe5ed5b044d62eb64d0",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18302,9 +18438,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "81b4f40d009a1fcf7fc0ced8",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18319,26 +18455,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "7e43440380c1897e881e0590",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "FMC",
-      "name": "FMC",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/FMC/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "b288b513d222eb119f512457",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18353,9 +18472,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "a1fb7eb948583b3fa0c40489",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18370,9 +18489,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "f0b2bcf28cc127440f38c5c6",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18387,9 +18506,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "c585c70f2b39e7df8fd58103",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18404,9 +18523,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "e1dd9347c009d4729b4488bc",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18421,9 +18540,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "62367cca3999bdfb0b1c1fbd",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
@@ -18438,16 +18557,16 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
+      "published": "2027-01-02T02:41:34.878Z",
       "eventId": "a105a356987812e04f7960ae",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "observedAt": "2027-01-02T02:44:22.078Z"
     },
     {
       "source": "ApeWisdom",
-      "ticker": "USB",
-      "name": "U.S. Bancorp",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/USB/",
+      "ticker": "TEL",
+      "name": "TE Connectivity",
+      "title": "1 social mentions on ApeWisdom",
+      "url": "https://apewisdom.io/stocks/TEL/",
       "mentions": 1,
       "sentiment": 0,
       "priceMove": 0,
@@ -18455,94 +18574,9 @@ window.SIGNALDESK_DATA = {
       "lastPrice": null,
       "quoteAsOf": null,
       "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "602a54e1da7f981d236b17cc",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "WM",
-      "name": "Waste Management",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/WM/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "b5dc0199ca45f0c00a6c812b",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "WELL",
-      "name": "Welltower",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/WELL/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "0895790c8123b1b510576763",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "ASML",
-      "name": "ASML",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/ASML/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "e4aa5cb8cb62449df60e2c4e",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "TD",
-      "name": "Toronto Dominion Bank",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/TD/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "6fb08d8f058e1143bf703bb3",
-      "observedAt": "2027-01-01T21:22:46.370Z"
-    },
-    {
-      "source": "ApeWisdom",
-      "ticker": "MT",
-      "name": "ArcelorMittal",
-      "title": "1 social mentions on ApeWisdom (down from 1 a day ago)",
-      "url": "https://apewisdom.io/stocks/MT/",
-      "mentions": 1,
-      "sentiment": 0,
-      "priceMove": 0,
-      "relativeVolume": 1,
-      "lastPrice": null,
-      "quoteAsOf": null,
-      "quoteSource": null,
-      "published": "2027-01-01T21:19:54.772Z",
-      "eventId": "89d1f67c8f5b54113eaa9bcb",
-      "observedAt": "2027-01-01T21:22:46.370Z"
+      "published": "2027-01-02T02:41:34.878Z",
+      "eventId": "e7d62bb76565afcd251aa1c5",
+      "observedAt": "2027-01-02T02:44:22.078Z"
     }
   ]
 };
